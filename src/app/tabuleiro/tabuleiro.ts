@@ -59,8 +59,7 @@ export class Tabuleiro {
       ano: '1',
       organizacao: '2 jogadores',
       material: 'Tabuleiro e peças de damas',
-      descricao:
-        'Os dois jogadores movem as peças na diagonal e tentam capturar as do adversário.',
+      descricao: 'Os dois jogadores movem as peças na diagonal e tentam capturar as do adversário.',
       objetivo:
         'Desenvolver o raciocínio lógico e o planeamento, incentivando a criança a pensar nas consequências de cada jogada.',
       desenvolve: [
@@ -139,6 +138,66 @@ export class Tabuleiro {
         'Pedir perguntas completas: "A tua personagem usa óculos?"',
         'Perguntar: "Que pergunta elimina mais personagens?"',
         'Depois do jogo, pedir 2 ou 3 frases escritas a descrever uma personagem.',
+      ],
+    },
+
+    // 3.º ano
+    {
+      nome: 'Batalha Naval',
+      ano: '3',
+      organizacao: '2 jogadores',
+      material: 'Papel quadriculado e lápis, ou o jogo de tabuleiro',
+      descricao:
+        'Cada jogador esconde navios numa grelha e tenta descobrir os do outro, dizendo posições como "B4".',
+      objetivo: 'Desenvolver a localização no espaço através da leitura de coordenadas.',
+      desenvolve: [
+        'Matemática: coordenadas (letra e número que indicam um lugar), linhas e colunas',
+        'Raciocínio lógico: usar os acertos para escolher a próxima jogada',
+        'Atenção: registar cada tentativa',
+      ],
+      tituloExemplos: 'Dicas para trabalhar',
+      exemplos: [
+        'Jogar em papel quadriculado, com uma grelha mais pequena, de 6 × 6.',
+        'Perguntar: "Se acertaste em B4, onde pode estar o resto do navio?"',
+      ],
+    },
+    {
+      nome: 'Xadrez',
+      ano: '3',
+      organizacao: '2 jogadores',
+      material: 'Tabuleiro e peças de xadrez',
+      descricao:
+        'Cada peça move-se de uma maneira, e o objetivo é dar xeque-mate, ou seja, atacar o rei sem que ele possa escapar.',
+      objetivo:
+        'Desenvolver o planeamento e a concentração, levando a criança a avaliar as consequências antes de agir.',
+      desenvolve: [
+        'Raciocínio lógico: planear e prever jogadas',
+        'Matemática: noção de direção e de espaço',
+        'Socioemocional: paciência e concentração',
+      ],
+      tituloExemplos: 'Dicas para trabalhar',
+      exemplos: [
+        'Ensinar uma peça por aula e começar com um jogo só de peões.',
+        'Perguntar: "O que é que o teu adversário pode fazer a seguir?"',
+      ],
+    },
+    {
+      nome: 'Cluedo Júnior',
+      ano: '3',
+      organizacao: 'O número de jogadores varia conforme a edição',
+      material: 'Jogo Cluedo Júnior, papel e lápis',
+      descricao: 'Os jogadores andam pelo tabuleiro e juntam pistas para resolver um mistério.',
+      objetivo:
+        'Desenvolver a interpretação e o pensamento dedutivo (chegar à resposta juntando pistas).',
+      desenvolve: [
+        'Português: leitura, interpretação e formulação de perguntas',
+        'Raciocínio lógico: eliminar opções e tirar conclusões',
+        'Organização: anotar as pistas',
+      ],
+      tituloExemplos: 'Dicas para trabalhar',
+      exemplos: [
+        'Pedir para explicar a conclusão: "Como descobriste?"',
+        'Depois, cada criança escreve um pequeno texto a contar o mistério.',
       ],
     },
   ];
