@@ -282,6 +282,63 @@ export class ArLivre {
       ],
       professor: 'Vai trocando quem segura o elástico e incentiva todos a participar.',
     },
+
+    // 5.º ano
+    {
+      nome: 'Rouba a cauda',
+      ano: '5',
+      organizacao: 'Todos juntos',
+      material: 'Uma tira de tecido por criança e giz',
+      objetivo: 'Desenvolver a agilidade e a atenção, combinando ataque e defesa.',
+      desenvolve: ['Velocidade e mudança de direção', 'Perceção do espaço', 'Autocontrolo'],
+      passos: [
+        'Cada criança prende a tira na parte de trás da cintura, como uma cauda.',
+        'Ao sinal, todos tentam apanhar as tiras dos outros e proteger a sua.',
+        'Não vale segurar a própria tira nem agarrar os colegas.',
+        'Quem perder a tira continua a jogar e pode apanhar outras.',
+        'Após 3 minutos, cada um conta as tiras que apanhou.',
+      ],
+      professor: 'Marca o espaço e confirma se as tiras se soltam com facilidade.',
+    },
+    {
+      nome: 'Golfe com disco',
+      ano: '5',
+      organizacao: 'Grupos de 3 ou 4',
+      material: 'Um disco macio por grupo e arcos ou caixas',
+      objetivo: 'Desenvolver a pontaria e o controlo do movimento, com registo de resultados.',
+      desenvolve: [
+        'Precisão e controlo da força',
+        'Soma e comparação de resultados',
+        'Honestidade ao marcar pontos',
+      ],
+      passos: [
+        'O professor espalha 5 alvos pelo recreio e numera-os.',
+        'Cada criança lança o disco em direção ao alvo.',
+        'O lançamento seguinte é feito de onde o disco caiu.',
+        'O grupo anota quantos lançamentos foram precisos em cada alvo.',
+        'Vence quem terminar com o menor total.',
+      ],
+      professor:
+        'Faz cada grupo começar num alvo diferente e só permite lançar com o caminho livre.',
+    },
+    {
+      nome: 'Medidores do recreio',
+      ano: '5',
+      organizacao: 'Grupos de 3 ou 4',
+      material: 'Fita métrica, papel e lápis',
+      objetivo: 'Compreender as medidas de comprimento através da estimativa e da medição real.',
+      desenvolve: ['Estimativa e medição', 'Conversão de unidades', 'Números decimais'],
+      passos: [
+        'O professor indica algo para medir, como o comprimento de um banco.',
+        'Cada grupo anota uma estimativa (um palpite pensado).',
+        'Depois, mede e calcula a diferença.',
+        'O palpite mais próximo ganha 1 ponto.',
+        'No fim, cada grupo propõe um objeto para os outros medirem.',
+      ],
+      professor: 'Pede o resultado em metros e em centímetros.',
+      tituloExemplos: 'Outras medidas',
+      exemplos: ['largura do portão', 'volta de uma árvore', 'distância de 10 passos'],
+    },
   ];
 
   // Só os jogos do ano escolhido, ou todos se não houver ano
