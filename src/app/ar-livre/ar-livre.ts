@@ -171,6 +171,67 @@ export class ArLivre {
       professor:
         'Escolhe um espaço plano e sem obstáculos e lembra: não puxar, não empurrar e não largar as mãos de repente.',
     },
+
+    // 3.º ano
+    {
+      nome: 'Corda da tabuada',
+      ano: '3',
+      organizacao: 'Grupos de 5 ou 6',
+      material: 'Uma corda grande por grupo',
+      objetivo: 'Desenvolver o ritmo e a coordenação, reforçando as sequências da tabuada.',
+      desenvolve: ['Coordenação, ritmo e resistência', 'Contagem em sequência', 'Cooperação'],
+      passos: [
+        'Duas crianças dão à corda, e uma salta.',
+        'A cada salto, o grupo conta de 2 em 2: "2, 4, 6, 8..."',
+        'Se a corda parar, troca quem salta.',
+        'Na ronda seguinte, contam de 3 em 3, de 5 em 5 ou de 10 em 10.',
+      ],
+      professor:
+        'Vai trocando quem dá à corda e deixa a corda parada no chão para quem ainda não consegue saltar.',
+    },
+    {
+      nome: 'Coelhinho, sai da toca',
+      ano: '3',
+      organizacao: 'Todos juntos',
+      material: 'Nenhum',
+      objetivo: 'Desenvolver a agilidade, a atenção e a noção de espaço numa brincadeira coletiva.',
+      desenvolve: ['Agilidade e reação rápida', 'Atenção às ordens', 'Convivência'],
+      passos: [
+        'Formam-se trios: duas crianças de mãos dadas são a "toca", e a terceira, lá dentro, é o "coelho".',
+        'Uma ou duas crianças ficam sem toca.',
+        'Ao ouvir "Coelhinho, sai da toca!", todos os coelhos trocam de toca, e quem está sem toca tenta entrar numa.',
+        'Com "Toca!", só as tocas mudam de lugar.',
+        'Quem sobrar dá a próxima ordem.',
+      ],
+      professor: 'Troca os papéis, para todos serem coelho e toca.',
+    },
+    {
+      nome: 'Detetives da natureza',
+      ano: '3',
+      organizacao: 'Pares ou trios',
+      material: 'Uma lista, lápis e papel',
+      objetivo:
+        'Estimular a curiosidade científica através da observação e do registo do ambiente.',
+      desenvolve: [
+        'Observação e comparação',
+        'Registo por escrito e desenho',
+        'Cuidado com a natureza',
+      ],
+      passos: [
+        'Cada grupo recebe uma lista do que deve observar.',
+        'Tem 10 minutos para encontrar, desenhar ou anotar.',
+        'No fim, cada grupo apresenta a descoberta mais interessante.',
+      ],
+      professor: 'Orienta para observar sem arrancar plantas nem tocar em animais.',
+      tituloExemplos: 'Lista',
+      exemplos: [
+        'duas folhas de formatos diferentes',
+        'um inseto',
+        'uma sombra',
+        'algo que já foi vivo',
+        'algo feito pelo ser humano',
+      ],
+    },
   ];
 
   // Só os jogos do ano escolhido, ou todos se não houver ano
