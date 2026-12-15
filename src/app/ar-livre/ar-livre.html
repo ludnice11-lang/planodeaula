@@ -1,0 +1,25 @@
+<a routerLink="..">Voltar aos jogos</a>
+<h2>
+  Jogos ao ar livre
+  @if (ano()) {
+    do {{ ano() }}.º ano
+  }
+</h2>
+
+<!-- Lista de jogos -->
+@for (jogo of jogosDoAno(); track jogo.nome) {
+  <app-cartao-jogo [jogo]="jogo" />
+} @empty {
+  <p>Ainda não há jogos para esta turma.</p>
+}
+
+<!-- Dicas: não aparecem nas turmas do 2.º ao 5.º ano -->
+@if (!ano() || ano() === '1') {
+  <h3>Dicas para o recreio</h3>
+  <p><strong>Objetivo geral:</strong> {{ objetivoGeral }}</p>
+  <ul>
+    @for (dica of dicas; track dica) {
+      <li>{{ dica }}</li>
+    }
+  </ul>
+}

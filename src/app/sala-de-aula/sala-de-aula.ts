@@ -1,10 +1,10 @@
 import { Component, computed, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { CartaoJogo, Jogo } from '../cartao-jogo/cartao-jogo';
 
 @Component({
-  imports: [RouterLink],
+  imports: [CartaoJogo, RouterLink],
   selector: 'app-sala-de-aula',
-  styleUrl: './sala-de-aula.css',
   templateUrl: './sala-de-aula.html',
 })
 export class SalaDeAula {
@@ -12,7 +12,7 @@ export class SalaDeAula {
   ano = input<string>();
 
   // Todos os jogos de sala de aula
-  jogos = [
+  jogos: Jogo[] = [
     {
       nome: 'Que bicho sou eu?',
       ano: '1',

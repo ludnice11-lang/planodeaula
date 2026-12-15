@@ -18,7 +18,11 @@ export class Jogos {
       descricao: 'Para jogar dentro da sala.',
       link: 'sala-de-aula',
     },
-    { nome: 'Jogos ao ar livre', descricao: 'Para o recreio e outros espaços abertos.' },
+    {
+      nome: 'Jogos ao ar livre',
+      descricao: 'Para o recreio e outros espaços abertos.',
+      link: 'ar-livre',
+    },
     { nome: 'Jogos de grupo', descricao: 'Para jogar em equipa.' },
     { nome: 'Jogos de tabuleiro', descricao: 'Para jogar à mesa, com peças ou dados.' },
     { nome: 'Constrói o teu próprio jogo', descricao: 'Ideias para os alunos criarem um jogo.' },
