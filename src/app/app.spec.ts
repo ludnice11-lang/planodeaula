@@ -310,4 +310,23 @@ describe('App', () => {
       expect(main?.textContent).toContain(exemplo);
     }
   });
+
+  // Cada ano tem 5 atividades de Matemática
+  it('should show the maths activities of each year', async () => {
+    const fixture = TestBed.createComponent(App);
+    const main = (fixture.nativeElement as HTMLElement).querySelector('main');
+    const exemplos = [
+      'Caixa do 10',
+      'Fábrica de dezenas',
+      'Arquitetos da tabuada',
+      'Casa dos sonhos',
+      'Escape room da matemática',
+    ];
+    for (const [i, exemplo] of exemplos.entries()) {
+      await TestBed.inject(Router).navigateByUrl('/turma/' + (i + 1) + '/matematica');
+      await fixture.whenStable();
+      expect(main?.querySelectorAll('.jogo').length).toBe(5);
+      expect(main?.textContent).toContain(exemplo);
+    }
+  });
 });

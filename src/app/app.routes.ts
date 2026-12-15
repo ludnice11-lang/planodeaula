@@ -8,6 +8,7 @@ import { Expressoes } from './expressoes/expressoes';
 import { Grupo } from './grupo/grupo';
 import { Inicio } from './inicio/inicio';
 import { Jogos } from './jogos/jogos';
+import { Matematica } from './matematica/matematica';
 import { SalaDeAula } from './sala-de-aula/sala-de-aula';
 import { Tabuleiro } from './tabuleiro/tabuleiro';
 import { Turma } from './turma/turma';
@@ -27,6 +28,7 @@ export const routes: Routes = [
   { path: 'turma/:ano', component: Turma },
   { path: 'turma/:ano/expressoes', component: Expressoes },
   { path: 'turma/:ano/artes', component: Artes },
+  { path: 'turma/:ano/matematica', component: Matematica },
   { path: 'turma/:ano/jogos', component: Jogos },
   { path: 'turma/:ano/jogos/sala-de-aula', component: SalaDeAula },
   { path: 'turma/:ano/jogos/ar-livre', component: ArLivre },
