@@ -1,4 +1,4 @@
-import { Component, input } from '@angular/core';
+import { Component, computed, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
 
 @Component({
@@ -30,4 +30,22 @@ export class Jogos {
       link: 'tabuleiro',
     },
   ];
+
+  // Objetivo geral e dicas que servem para todos os jogos de um ano
+  notas = [
+    {
+      ano: '3',
+      objetivoGeral:
+        'Consolidar a leitura, a escrita, a multiplicação e o raciocínio lógico através de jogos, promovendo o movimento, a autonomia, a cooperação e o respeito pelas regras, com a mediação do professor.',
+      dicas: [
+        'Autonomia: deixar as crianças explicarem as regras e marcarem os pontos.',
+        'Tempo: reservar 20 a 30 minutos. O xadrez pode continuar noutro dia.',
+        'Dificuldade: começar pelas tabuadas do 2, 5 e 10 e depois avançar.',
+        'Conversa final: perguntar "Que estratégia funcionou? O que fariam de maneira diferente?"',
+      ],
+    },
+  ];
+
+  // Só as notas do ano escolhido
+  notasDoAno = computed(() => this.notas.filter((nota) => nota.ano === this.ano()));
 }

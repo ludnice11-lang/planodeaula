@@ -45,7 +45,7 @@ describe('App', () => {
     compiled.querySelector<HTMLAnchorElement>('.tipos a')?.click();
     await fixture.whenStable();
     expect(TestBed.inject(Router).url).toBe('/jogos/sala-de-aula');
-    expect(compiled.querySelectorAll('.jogo').length).toBe(6);
+    expect(compiled.querySelectorAll('.jogo').length).toBe(9);
 
     // O link de voltar regressa à página de Jogos
     compiled.querySelector<HTMLAnchorElement>('main a')?.click();
@@ -75,7 +75,7 @@ describe('App', () => {
   // As turmas sem jogos mostram um aviso
   it('should show a message when there are no games', async () => {
     const fixture = TestBed.createComponent(App);
-    await TestBed.inject(Router).navigateByUrl('/turma/3/jogos/sala-de-aula');
+    await TestBed.inject(Router).navigateByUrl('/turma/4/jogos/sala-de-aula');
     await fixture.whenStable();
     const compiled = fixture.nativeElement as HTMLElement;
     expect(compiled.querySelectorAll('.jogo').length).toBe(0);
@@ -188,5 +188,35 @@ describe('App', () => {
     expect(main?.textContent).toContain('Dominó');
     expect(main?.textContent).toContain('Dicas para organizar a turma do 2.º ano');
     expect(main?.textContent).not.toContain('Dicas para organizar a turma do 1.º ano');
+  });
+
+  // O 3.º ano tem 3 jogos de cada tipo
+  it('should show the 3rd year games', async () => {
+    const fixture = TestBed.createComponent(App);
+    const main = (fixture.nativeElement as HTMLElement).querySelector('main');
+    const paginas = [
+      ['sala-de-aula', 'Debate divertido'],
+      ['ar-livre', 'Corda da tabuada'],
+      ['grupo', 'Estafeta da frase'],
+      ['tabuleiro', 'Batalha Naval'],
+    ];
+    for (const [tipo, jogo] of paginas) {
+      await TestBed.inject(Router).navigateByUrl('/turma/3/jogos/' + tipo);
+      await fixture.whenStable();
+      expect(main?.querySelectorAll('.jogo').length).toBe(3);
+      expect(main?.textContent).toContain(jogo);
+    }
+  });
+
+  // As dicas do 3.º ano aparecem só na página de Jogos desse ano
+  it('should show the 3rd year tips', async () => {
+    const fixture = TestBed.createComponent(App);
+    const main = (fixture.nativeElement as HTMLElement).querySelector('main');
+    await TestBed.inject(Router).navigateByUrl('/turma/3/jogos');
+    await fixture.whenStable();
+    expect(main?.textContent).toContain('Dicas para o 3.º ano');
+    await TestBed.inject(Router).navigateByUrl('/turma/2/jogos');
+    await fixture.whenStable();
+    expect(main?.textContent).not.toContain('Dicas para o 3.º ano');
   });
 });

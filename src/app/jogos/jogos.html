@@ -22,3 +22,14 @@
     </li>
   }
 </ul>
+
+<!-- Objetivo geral e dicas do ano -->
+@for (nota of notasDoAno(); track nota.ano) {
+  <h3>Dicas para o {{ nota.ano }}.º ano</h3>
+  <p><strong>Objetivo geral:</strong> {{ nota.objetivoGeral }}</p>
+  <ul>
+    @for (dica of nota.dicas; track dica) {
+      <li>{{ dica }}</li>
+    }
+  </ul>
+}
