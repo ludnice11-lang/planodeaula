@@ -1,37 +1,40 @@
-<h2>Bem-vindo!</h2>
-<p>Ideias de aulas e jogos do 1.º ao 5.º ano.</p>
+<!-- Tudo ao centro -->
+<div class="centro">
+  <h2>Bem-vindo!</h2>
+  <p>Ideias de aulas e jogos do 1.º ao 5.º ano.</p>
 
-<!-- Introdução -->
-<section class="introducao">
-  <h3>Planear com tempo, ensinar com alegria</h3>
-  <p>
-    Uma boa aula começa antes de os alunos entrarem na sala. Planear ajuda a definir o que queremos
-    ensinar, a preparar os materiais e a pensar nas necessidades de cada criança. Com um plano,
-    sobra mais tempo para o que importa: ouvir, brincar e aprender em conjunto.
-  </p>
-  <p>
-    Na internet há muitas ideias, mas nem todas são de confiança. Vale a pena procurar sites
-    seguros, ver quem escreveu os textos e confirmar se a atividade é adequada à idade dos alunos.
-  </p>
-  <p>
-    Criei este espaço para reunir propostas criativas e simples de pôr em prática. Cada professor
-    pode adaptá-las à sua turma e juntar-lhes as suas próprias ideias.
-  </p>
-</section>
+  <!-- Introdução -->
+  <section class="introducao">
+    <h3>Planear com tempo, ensinar com alegria</h3>
+    <p>
+      Uma boa aula começa antes de os alunos entrarem na sala. Planear ajuda a definir o que
+      queremos ensinar, a preparar os materiais e a pensar nas necessidades de cada criança. Com um
+      plano, sobra mais tempo para o que importa: ouvir, brincar e aprender em conjunto.
+    </p>
+    <p>
+      Na internet há muitas ideias, mas nem todas são de confiança. Vale a pena procurar sites
+      seguros, ver quem escreveu os textos e confirmar se a atividade é adequada à idade dos alunos.
+    </p>
+    <p>
+      Criei este espaço para reunir propostas criativas e simples de pôr em prática. Cada professor
+      pode adaptá-las à sua turma e juntar-lhes as suas próprias ideias.
+    </p>
+  </section>
 
-<!-- Lista de turmas -->
-<h3>Escolhe a turma</h3>
-<ul class="turmas">
-  @for (turma of turmas; track turma) {
-    <li>
-      <a [routerLink]="['/turma', turma]">{{ turma }}.º ano</a>
-    </li>
-  }
-</ul>
+  <!-- Lista de turmas -->
+  <h3>Escolhe a turma</h3>
+  <ul class="turmas">
+    @for (turma of turmas; track turma) {
+      <li>
+        <a [routerLink]="['/turma', turma]">{{ turma }}.º ano</a>
+      </li>
+    }
+  </ul>
 
-<!-- Fotografias -->
-<div class="galeria">
-  <img src="imagens/teatro.jpg" alt="Crianças a representar uma peça de teatro" />
-  <img src="imagens/tabuleiro.jpg" alt="Crianças a jogar um jogo de tabuleiro" />
-  <img src="imagens/futebol.jpg" alt="Crianças a jogar futebol" />
+  <!-- Fotografias -->
+  <div class="galeria">
+    <img src="imagens/teatro.jpg" alt="Crianças a representar uma peça de teatro" />
+    <img src="imagens/tabuleiro.jpg" alt="Crianças a jogar um jogo de tabuleiro" />
+    <img src="imagens/futebol.jpg" alt="Crianças a jogar futebol" />
+  </div>
 </div>

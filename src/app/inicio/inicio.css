@@ -1,6 +1,17 @@
+/* Põe os textos e os botões ao centro */
+.centro {
+  text-align: center;
+}
+
+.centro .turmas {
+  justify-content: center;
+}
+
 /* Cartão da introdução */
 .introducao {
   max-width: 700px;
+  /* auto: espaço igual à esquerda e à direita */
+  margin: 24px auto;
   padding: 24px;
   border-radius: 24px;
   background-color: white;
@@ -9,6 +20,11 @@
 
 .introducao h3 {
   margin-top: 0;
+}
+
+/* Os parágrafos leem-se melhor alinhados à esquerda */
+.introducao p {
+  text-align: left;
 }
 
 .introducao p:last-child {
