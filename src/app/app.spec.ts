@@ -30,7 +30,7 @@ describe('App', () => {
     const fixture = TestBed.createComponent(App);
     await fixture.whenStable();
     const compiled = fixture.nativeElement as HTMLElement;
-    compiled.querySelector<HTMLAnchorElement>('.menu a')?.click();
+    compiled.querySelector<HTMLAnchorElement>('.menu a[href="/jogos"]')?.click();
     await fixture.whenStable();
     expect(TestBed.inject(Router).url).toBe('/jogos');
     expect(compiled.querySelector('main h2')?.textContent).toBe('Jogos');
@@ -59,7 +59,7 @@ describe('App', () => {
     await TestBed.inject(Router).navigateByUrl('/');
     await fixture.whenStable();
     const compiled = fixture.nativeElement as HTMLElement;
-    for (const link of ['.turmas a', '.categorias a', '.tipos a']) {
+    for (const link of ['.turmas a', '.categorias a[href$="jogos"]', '.tipos a']) {
       compiled.querySelector<HTMLAnchorElement>(link)?.click();
       await fixture.whenStable();
     }
@@ -122,5 +122,23 @@ describe('App', () => {
     // Estes jogos têm descrição em vez de passos
     expect(compiled.querySelector('main')?.textContent).toContain('Como é:');
     expect(compiled.querySelector('main')?.textContent).not.toContain('Como jogar');
+  });
+
+  // Abre Artes pelo menu e pela turma
+  it('should open the Artes page', async () => {
+    const fixture = TestBed.createComponent(App);
+    await fixture.whenStable();
+    const compiled = fixture.nativeElement as HTMLElement;
+    compiled.querySelector<HTMLAnchorElement>('.menu a[href="/artes"]')?.click();
+    await fixture.whenStable();
+    expect(compiled.querySelector('main h2')?.textContent).toBe('Artes');
+    expect(compiled.querySelector('main')?.textContent).toContain('Constrói o teu próprio jogo');
+
+    await TestBed.inject(Router).navigateByUrl('/turma/1');
+    await fixture.whenStable();
+    compiled.querySelector<HTMLAnchorElement>('.categorias a[href$="artes"]')?.click();
+    await fixture.whenStable();
+    expect(TestBed.inject(Router).url).toBe('/turma/1/artes');
+    expect(compiled.querySelector('main h2')?.textContent).toBe('Artes do 1.º ano');
   });
 });

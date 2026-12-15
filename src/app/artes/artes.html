@@ -1,0 +1,17 @@
+@if (ano()) {
+  <a [routerLink]="['/turma', ano()]">Voltar ao {{ ano() }}.º ano</a>
+  <h2>Artes do {{ ano() }}.º ano</h2>
+} @else {
+  <h2>Artes</h2>
+}
+<p>Escolhe a atividade.</p>
+
+<!-- Lista de atividades -->
+<ul class="tipos">
+  @for (atividade of atividades; track atividade.nome) {
+    <li>
+      <h3>{{ atividade.nome }}</h3>
+      <p>{{ atividade.descricao }}</p>
+    </li>
+  }
+</ul>

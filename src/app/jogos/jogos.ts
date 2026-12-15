@@ -29,6 +29,5 @@ export class Jogos {
       descricao: 'Para jogar à mesa, com peças ou dados.',
       link: 'tabuleiro',
     },
-    { nome: 'Constrói o teu próprio jogo', descricao: 'Ideias para os alunos criarem um jogo.' },
   ];
 }
