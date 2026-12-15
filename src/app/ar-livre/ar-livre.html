@@ -13,12 +13,12 @@
   <p>Ainda não há jogos para esta turma.</p>
 }
 
-<!-- Dicas: não aparecem nas turmas do 2.º ao 5.º ano -->
-@if (!ano() || ano() === '1') {
-  <h3>Dicas para o recreio</h3>
-  <p><strong>Objetivo geral:</strong> {{ objetivoGeral }}</p>
+<!-- Objetivo geral e dicas do ano -->
+@for (nota of notasDoAno(); track nota.ano) {
+  <h3>Dicas para o recreio do {{ nota.ano }}.º ano</h3>
+  <p><strong>Objetivo geral:</strong> {{ nota.objetivoGeral }}</p>
   <ul>
-    @for (dica of dicas; track dica) {
+    @for (dica of nota.dicas; track dica) {
       <li>{{ dica }}</li>
     }
   </ul>

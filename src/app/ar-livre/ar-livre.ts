@@ -13,6 +13,7 @@ export class ArLivre {
 
   // Todos os jogos ao ar livre
   jogos: Jogo[] = [
+    // 1.º ano
     {
       nome: 'Cores no jardim',
       ano: '1',
@@ -91,20 +92,116 @@ export class ArLivre {
       tituloExemplos: 'Animais',
       exemplos: ['sapo', 'gato', 'elefante', 'macaco', 'borboleta', 'leão', 'pinguim', 'cobra'],
     },
+
+    // 2.º ano
+    {
+      nome: 'Macaca das contas',
+      ano: '2',
+      organizacao: 'Grupos de 4 ou 5',
+      material: 'Giz e uma pedrinha por grupo',
+      objetivo:
+        'Desenvolver o equilíbrio e a coordenação motora, exercitando o cálculo mental em movimento.',
+      desenvolve: [
+        'Equilíbrio e motricidade global (movimentos do corpo todo)',
+        'Adição e subtração',
+        'Noção de espaço',
+        'Espera pela vez',
+      ],
+      passos: [
+        'O professor desenha no chão uma macaca com casas de 1 a 10.',
+        'A criança atira a pedrinha para uma casa e salta até ao fim, sem pisar a casa da pedrinha.',
+        'Na volta, apanha a pedrinha e diz uma conta com aquele número. Se calhou no 6, pode ser "6 + 2 = 8".',
+        'O grupo confirma a resposta, e vai o seguinte.',
+        'Quem errar a conta pode pedir ajuda a um colega.',
+      ],
+      professor:
+        'Desenha uma macaca por grupo, para ninguém esperar muito, e varia o desafio: somar 10, tirar 1 ou dizer o dobro.',
+    },
+    {
+      nome: 'Caça ao tesouro',
+      ano: '2',
+      organizacao: 'Equipas de 4 ou 5',
+      material:
+        'Pistas escritas em papel e um "tesouro", como autocolantes ou um livro para a turma',
+      objetivo:
+        'Exercitar a leitura e a interpretação de texto, incentivando a criança a resolver problemas em grupo.',
+      desenvolve: [
+        'Leitura e interpretação',
+        'Raciocínio lógico',
+        'Orientação no espaço',
+        'Cooperação e comunicação',
+      ],
+      passos: [
+        'Antes do jogo, o professor esconde as pistas pelo recreio.',
+        'Cada equipa recebe a primeira pista, lê-a e descobre o lugar.',
+        'Lá, encontra a pista seguinte.',
+        'Em cada pista, é outra criança a ler.',
+        'A última leva ao tesouro, que é dividido entre todos.',
+      ],
+      professor:
+        'Usa uma cor de pista por equipa, muda a ordem dos lugares e combina os limites do espaço.',
+      tituloExemplos: 'Pistas',
+      exemplos: [
+        '"Tenho folhas, mas não sou caderno." (árvore)',
+        '"Em mim descansas, mas não sou cama." (banco)',
+        '"De mim sai água para matar a sede." (bebedouro)',
+        '"Abro e fecho para tu passares." (portão ou porta)',
+      ],
+    },
+    {
+      nome: 'Apanhada em corrente',
+      ano: '2',
+      organizacao: 'Todos juntos',
+      material: 'Giz ou cones para marcar o espaço',
+      objetivo:
+        'Desenvolver a agilidade e a cooperação, levando a criança a ajustar os seus movimentos aos dos colegas.',
+      desenvolve: [
+        'Agilidade e resistência',
+        'Coordenação em grupo',
+        'Planeamento de estratégias',
+        'Respeito pelas regras e pelo corpo do outro',
+      ],
+      passos: [
+        'Uma criança começa a apanhar.',
+        'Quem for apanhado dá-lhe a mão, e os dois correm juntos.',
+        'A corrente cresce com cada criança apanhada.',
+        'Quando chegar a 4 crianças, divide-se em dois pares.',
+        'O jogo termina quando todos fizerem parte de uma corrente.',
+      ],
+      professor:
+        'Escolhe um espaço plano e sem obstáculos e lembra: não puxar, não empurrar e não largar as mãos de repente.',
+    },
   ];
 
   // Só os jogos do ano escolhido, ou todos se não houver ano
   jogosDoAno = computed(() => this.jogos.filter((jogo) => !this.ano() || jogo.ano === this.ano()));
 
-  // Objetivo geral para o plano de aula
-  objetivoGeral =
-    'Promover o desenvolvimento físico, social e emocional das crianças através de brincadeiras ao ar livre, estimulando o movimento, a criatividade, a cooperação e o respeito pelas regras, com a mediação do professor.';
-
-  // Dicas para o professor
-  dicas = [
-    'Espaço: ver antes se há buracos, pedras ou piso molhado.',
-    'Tempo: jogar 10 a 15 minutos e deixar tempo para o lanche e o descanso.',
-    'Sol: preferir a sombra e fazer pausas para beber água.',
-    'Participação: convidar todos, mas deixar entrar e sair quem quiser, porque o recreio também é um momento livre.',
+  // Objetivo geral e dicas de cada ano
+  notas = [
+    {
+      ano: '1',
+      objetivoGeral:
+        'Promover o desenvolvimento físico, social e emocional das crianças através de brincadeiras ao ar livre, estimulando o movimento, a criatividade, a cooperação e o respeito pelas regras, com a mediação do professor.',
+      dicas: [
+        'Espaço: ver antes se há buracos, pedras ou piso molhado.',
+        'Tempo: jogar 10 a 15 minutos e deixar tempo para o lanche e o descanso.',
+        'Sol: preferir a sombra e fazer pausas para beber água.',
+        'Participação: convidar todos, mas deixar entrar e sair quem quiser, porque o recreio também é um momento livre.',
+      ],
+    },
+    {
+      ano: '2',
+      objetivoGeral:
+        'Promover o desenvolvimento físico, social e cognitivo (do pensamento) através de brincadeiras ao ar livre, unindo movimento, leitura, matemática e cooperação, com a mediação do professor.',
+      dicas: [
+        'Tempo: a macaca e a apanhada cabem em 10 a 15 minutos. Para a caça ao tesouro, reservar uns 20 a 30.',
+        'Autonomia: depois de ensinar, deixar as crianças organizarem a macaca sozinhas.',
+        'Cuidados: preferir a sombra, fazer pausas para beber água e verificar o piso antes.',
+        'Inclusão: adaptar quando for preciso, trocando o salto por passos ou a corrida por caminhada rápida.',
+      ],
+    },
   ];
+
+  // Só as notas do ano escolhido, ou todas se não houver ano
+  notasDoAno = computed(() => this.notas.filter((nota) => !this.ano() || nota.ano === this.ano()));
 }

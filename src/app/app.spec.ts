@@ -153,4 +153,16 @@ describe('App', () => {
     expect(main?.textContent).toContain('Dicas para o 2.º ano');
     expect(main?.textContent).not.toContain('Dicas para o 1.º ano');
   });
+
+  // O 2.º ano mostra só os seus jogos ao ar livre
+  it('should show only the 2nd year outdoor games', async () => {
+    const fixture = TestBed.createComponent(App);
+    await TestBed.inject(Router).navigateByUrl('/turma/2/jogos/ar-livre');
+    await fixture.whenStable();
+    const main = (fixture.nativeElement as HTMLElement).querySelector('main');
+    expect(main?.querySelectorAll('.jogo').length).toBe(3);
+    expect(main?.textContent).toContain('Macaca das contas');
+    expect(main?.textContent).toContain('Dicas para o recreio do 2.º ano');
+    expect(main?.textContent).not.toContain('Dicas para o recreio do 1.º ano');
+  });
 });
