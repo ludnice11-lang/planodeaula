@@ -224,6 +224,70 @@ export class Grupo {
       tituloExemplos: 'Frases',
       exemplos: ['O menino leu um livro na biblioteca.', 'As crianças plantaram flores no jardim.'],
     },
+
+    // 4.º ano
+    {
+      nome: 'Bola ao capitão',
+      ano: '4',
+      organizacao: 'Duas equipas',
+      material: 'Uma bola macia, coletes e giz',
+      objetivo:
+        'Desenvolver o passe e a cooperação, mostrando a importância de cada jogador na equipa.',
+      desenvolve: ['Passar e receber', 'Ocupação do espaço', 'Estratégia e comunicação'],
+      passos: [
+        'Cada equipa tem um capitão, dentro de uma área no fundo do campo adversário.',
+        'As equipas passam a bola com as mãos até chegar ao seu capitão.',
+        'Quem tem a bola não pode correr e tem 5 segundos para a passar.',
+        'Cada bola que o capitão agarra vale 1 ponto.',
+        'O capitão muda a cada ponto.',
+      ],
+      professor: 'Não permite contacto físico e pode exigir 3 passes antes de marcar.',
+    },
+    {
+      nome: 'Corrida do verdadeiro ou falso',
+      ano: '4',
+      organizacao: 'Duas equipas',
+      material: 'Giz e uma lista de frases',
+      objetivo:
+        'Rever conteúdos de várias disciplinas, estimulando a decisão rápida e a justificação das respostas.',
+      desenvolve: ['Compreensão oral', 'Argumentação', 'Agilidade'],
+      passos: [
+        'O professor marca no chão uma área "Verdadeiro" e outra "Falso".',
+        'Cada equipa forma uma fila, e o professor lê uma frase.',
+        'O primeiro de cada fila corre para a área que acha certa.',
+        'Quem acertar ganha 1 ponto. Quem explicar o motivo ganha mais 1.',
+      ],
+      professor: 'Marca áreas largas, para evitar choques, e deixa a equipa ajudar na explicação.',
+      tituloExemplos: 'Frases',
+      exemplos: [
+        'Metade de 50 é 25. (verdadeiro)',
+        'A baleia é um peixe. (falso: é um mamífero)',
+        '7 × 8 é igual a 54. (falso: é 56)',
+        'A Terra gira em torno do Sol. (verdadeiro)',
+      ],
+    },
+    {
+      nome: 'Puzzle das frações',
+      ano: '4',
+      organizacao: 'Equipas de 4 ou 5',
+      material: 'Círculos de papel cortados em metades, quartos e oitavos',
+      objetivo: 'Compreender as frações como partes de um inteiro, de forma concreta.',
+      desenvolve: [
+        'Noção e comparação de frações',
+        'Resolução de problemas',
+        'Organização em equipa',
+      ],
+      passos: [
+        'O professor espalha as peças a uns 5 metros das equipas.',
+        'Uma criança de cada vez corre, apanha uma peça e volta.',
+        'A equipa junta as peças para formar círculos inteiros.',
+        'As peças que não servem podem ser devolvidas na vez do seguinte.',
+        'Após 5 minutos, cada círculo completo vale 1 ponto. Se usar peças de tamanhos diferentes, vale 2.',
+      ],
+      professor: 'Escreve a fração em cada peça e pede que a equipa explique o que formou.',
+      tituloExemplos: 'Exemplo',
+      exemplos: ['1/2 + 1/4 + 1/4 = 1 inteiro'],
+    },
   ];
 
   // Só os jogos do ano escolhido, ou todos se não houver ano
