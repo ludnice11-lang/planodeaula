@@ -1,6 +1,6 @@
 <!-- Topo do site -->
 <header class="topo">
-  <h1>Planos de Aula</h1>
+  <h1><a routerLink="/">Planos de Aula</a></h1>
 </header>
 
 <div class="pagina">
@@ -10,23 +10,12 @@
     <ul>
       <li>Expressões Dramáticas</li>
       <li>Artes</li>
-      <li>Jogos</li>
+      <li><a routerLink="/jogos">Jogos</a></li>
     </ul>
   </nav>
 
-  <!-- Área principal -->
+  <!-- Área principal: mostra a página escolhida -->
   <main class="conteudo">
-    <h2>Bem-vindo!</h2>
-    <p>Ideias de aulas e jogos do 1.º ao 5.º ano.</p>
-
-    <!-- Lista de turmas -->
-    <h3>Escolhe a turma</h3>
-    <ul class="turmas">
-      @for (turma of turmas; track turma) {
-        <li>{{ turma }}</li>
-      }
-    </ul>
-
     <router-outlet />
   </main>
 </div>

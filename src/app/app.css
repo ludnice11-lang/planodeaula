@@ -5,6 +5,12 @@
   color: white;
 }
 
+/* O título leva ao início */
+.topo a {
+  color: white;
+  text-decoration: none;
+}
+
 /* Menu e conteúdo lado a lado */
 .pagina {
   display: flex;
@@ -26,23 +32,12 @@
   padding: 8px 0;
 }
 
+.menu a {
+  color: #2f6f5e;
+}
+
 /* Área principal: ocupa o resto do espaço */
 .conteudo {
   flex: 1;
   padding: 24px;
-}
-
-/* Cartões das turmas */
-.turmas {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 16px;
-  padding: 0;
-  list-style: none;
-}
-
-.turmas li {
-  padding: 24px;
-  border-radius: 8px;
-  background-color: #fbe3b5;
 }
