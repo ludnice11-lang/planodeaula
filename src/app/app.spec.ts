@@ -329,4 +329,23 @@ describe('App', () => {
       expect(main?.textContent).toContain(exemplo);
     }
   });
+
+  // Cada ano tem 5 atividades de Estudo do Meio
+  it('should show the environment studies activities of each year', async () => {
+    const fixture = TestBed.createComponent(App);
+    const main = (fixture.nativeElement as HTMLElement).querySelector('main');
+    const exemplos = [
+      'O feijão viajante',
+      'Hotel dos insetos',
+      'Flutua ou afunda?',
+      'Circuito brilhante',
+      'Passeio pelo Sistema Solar',
+    ];
+    for (const [i, exemplo] of exemplos.entries()) {
+      await TestBed.inject(Router).navigateByUrl('/turma/' + (i + 1) + '/estudo-do-meio');
+      await fixture.whenStable();
+      expect(main?.querySelectorAll('.jogo').length).toBe(5);
+      expect(main?.textContent).toContain(exemplo);
+    }
+  });
 });

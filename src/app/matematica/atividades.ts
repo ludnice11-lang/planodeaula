@@ -6,6 +6,7 @@ export const atividades: Jogo[] = [
   {
     nome: 'Mercadinho da turma',
     ano: '1',
+    tipo: 'Números e dinheiro',
     organizacao: 'Turma toda',
     material: 'Embalagens vazias, etiquetas e moedas de papel de 1 euro',
     objetivo: 'Usar a contagem e a adição numa situação do dia a dia.',
@@ -21,6 +22,7 @@ export const atividades: Jogo[] = [
   {
     nome: 'Caixa do 10',
     ano: '1',
+    tipo: 'Adição',
     organizacao: 'Individual ou a pares',
     material: 'Caixa de ovos com 10 espaços e tampinhas',
     objetivo: 'Compreender as diferentes formas de compor o número 10.',
@@ -34,6 +36,7 @@ export const atividades: Jogo[] = [
   {
     nome: 'Caça às formas',
     ano: '1',
+    tipo: 'Geometria',
     organizacao: 'Individual ou em grupos',
     material: 'Papel e lápis',
     objetivo: 'Reconhecer figuras geométricas no ambiente.',
@@ -47,6 +50,7 @@ export const atividades: Jogo[] = [
   {
     nome: 'Colar de padrões',
     ano: '1',
+    tipo: 'Sequências',
     organizacao: 'Individual e depois a pares',
     material: 'Cordel e palhinhas ou massa colorida',
     objetivo: 'Identificar, continuar e criar sequências.',
@@ -60,6 +64,7 @@ export const atividades: Jogo[] = [
   {
     nome: 'Gráfico das frutas',
     ano: '1',
+    tipo: 'Dados',
     organizacao: 'Turma toda',
     material: 'Quadrados de papel e cartolina',
     objetivo: 'Organizar e ler informações num gráfico simples.',
@@ -75,6 +80,7 @@ export const atividades: Jogo[] = [
   {
     nome: 'Fábrica de dezenas',
     ano: '2',
+    tipo: 'Valor posicional',
     organizacao: 'A pares',
     material: 'Palitos e elásticos',
     objetivo: 'Compreender dezenas e unidades de forma concreta.',
@@ -90,6 +96,7 @@ export const atividades: Jogo[] = [
   {
     nome: 'Reta numérica gigante',
     ano: '2',
+    tipo: 'Adição e subtração',
     organizacao: 'Turma toda',
     material: 'Fita-cola ou giz',
     objetivo: 'Representar a adição e a subtração como movimentos.',
@@ -104,6 +111,7 @@ export const atividades: Jogo[] = [
   {
     nome: 'O meu dia no relógio',
     ano: '2',
+    tipo: 'Tempo',
     organizacao: 'Individual',
     material: 'Prato de papel e ponteiros de cartão',
     objetivo: 'Ler horas e meias horas e organizar acontecimentos no tempo.',
@@ -118,6 +126,7 @@ export const atividades: Jogo[] = [
   {
     nome: 'Piquenique da partilha',
     ano: '2',
+    tipo: 'Multiplicação e divisão',
     organizacao: 'Individual ou a pares',
     material: 'Pratos e tampinhas',
     objetivo: 'Introduzir a multiplicação como grupos iguais e a divisão como partilha.',
@@ -131,6 +140,7 @@ export const atividades: Jogo[] = [
   {
     nome: 'Quantos palmos tem?',
     ano: '2',
+    tipo: 'Medidas',
     organizacao: 'Individual',
     material: 'Lápis e régua',
     objetivo: 'Compreender porque usamos medidas padronizadas, iguais para todos.',
@@ -146,6 +156,7 @@ export const atividades: Jogo[] = [
   {
     nome: 'Arquitetos da tabuada',
     ano: '3',
+    tipo: 'Multiplicação',
     organizacao: 'Individual',
     material: 'Papel quadriculado e lápis de cor',
     objetivo: 'Visualizar a multiplicação em linhas e colunas.',
@@ -160,6 +171,7 @@ export const atividades: Jogo[] = [
   {
     nome: 'Pizaria das frações',
     ano: '3',
+    tipo: 'Frações',
     organizacao: 'Grupos',
     material: 'Círculos de cartão e papéis coloridos',
     objetivo: 'Reconhecer frações como partes iguais de um inteiro.',
@@ -173,6 +185,7 @@ export const atividades: Jogo[] = [
   {
     nome: 'Restaurante dos restos',
     ano: '3',
+    tipo: 'Divisão',
     organizacao: 'A pares',
     material: 'Tampinhas e um dado',
     objetivo: 'Compreender a divisão e o significado do resto.',
@@ -187,6 +200,7 @@ export const atividades: Jogo[] = [
   {
     nome: 'Metade secreta',
     ano: '3',
+    tipo: 'Simetria',
     organizacao: 'Individual',
     material: 'Papel, tinta e figuras cortadas ao meio',
     objetivo: 'Reconhecer e criar figuras simétricas.',
@@ -200,6 +214,7 @@ export const atividades: Jogo[] = [
   {
     nome: 'Escritores de problemas',
     ano: '3',
+    tipo: 'As 4 operações',
     organizacao: 'Grupos',
     material: 'Cartões com personagens, lugares e números',
     objetivo: 'Compreender a estrutura dos problemas, criando e resolvendo.',
@@ -215,6 +230,7 @@ export const atividades: Jogo[] = [
   {
     nome: 'Planeadores de festas',
     ano: '4',
+    tipo: 'Operações e dinheiro',
     organizacao: 'Grupos',
     material: 'Folhetos de supermercado, papel e calculadora para confirmar',
     objetivo: 'Usar as quatro operações para planear um orçamento.',
@@ -228,6 +244,7 @@ export const atividades: Jogo[] = [
   {
     nome: 'Casa dos sonhos',
     ano: '4',
+    tipo: 'Área e perímetro',
     organizacao: 'Individual',
     material: 'Papel quadriculado, régua e lápis',
     objetivo: 'Diferenciar e calcular área e perímetro.',
@@ -242,6 +259,7 @@ export const atividades: Jogo[] = [
   {
     nome: 'Muro das frações',
     ano: '4',
+    tipo: 'Frações equivalentes',
     organizacao: 'Individual ou a pares',
     material: 'Tiras de papel do mesmo tamanho',
     objetivo: 'Descobrir frações equivalentes, que têm o mesmo valor com números diferentes.',
@@ -255,6 +273,7 @@ export const atividades: Jogo[] = [
   {
     nome: 'Caçadores de ângulos',
     ano: '4',
+    tipo: 'Geometria',
     organizacao: 'Individual ou a pares',
     material: 'Dois palitos presos numa ponta e um canto de folha',
     objetivo: 'Identificar e comparar ângulos no ambiente.',
@@ -268,6 +287,7 @@ export const atividades: Jogo[] = [
   {
     nome: 'Repórteres dos dados',
     ano: '4',
+    tipo: 'Estatística',
     organizacao: 'Grupos',
     material: 'Papel, régua e lápis de cor',
     objetivo: 'Recolher, representar e interpretar dados.',
@@ -284,6 +304,7 @@ export const atividades: Jogo[] = [
   {
     nome: 'Agência de viagens',
     ano: '5',
+    tipo: 'Decimais e planeamento',
     organizacao: 'Grupos',
     material: 'Mapas, preços e papel',
     objetivo: 'Aplicar operações com decimais num projeto real.',
@@ -298,6 +319,7 @@ export const atividades: Jogo[] = [
   {
     nome: 'Loja dos descontos',
     ano: '5',
+    tipo: 'Percentagem',
     organizacao: 'Grupos',
     material: 'Etiquetas e produtos de faz de conta',
     objetivo: 'Compreender a percentagem em situações de compra.',
@@ -313,6 +335,7 @@ export const atividades: Jogo[] = [
   {
     nome: 'Laboratório da sorte',
     ano: '5',
+    tipo: 'Probabilidade',
     organizacao: 'Grupos',
     material: 'Um saquinho, 5 tampinhas vermelhas, 3 azuis e 2 verdes',
     objetivo: 'Investigar a probabilidade de um acontecimento através da experiência.',
@@ -326,6 +349,7 @@ export const atividades: Jogo[] = [
   {
     nome: 'Desafio da embalagem',
     ano: '5',
+    tipo: 'Volume',
     organizacao: 'Grupos',
     material: '24 cubos iguais ou caixinhas, papel e régua',
     objetivo: 'Compreender o volume e relacioná-lo com a superfície.',
@@ -340,6 +364,7 @@ export const atividades: Jogo[] = [
   {
     nome: 'Escape room da matemática',
     ano: '5',
+    tipo: 'Revisão',
     organizacao: 'Grupos',
     material: 'Envelopes com enigmas e uma caixa com cadeado de 4 números',
     objetivo: 'Rever diferentes conteúdos através da resolução de enigmas.',
