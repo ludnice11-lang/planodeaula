@@ -5,7 +5,14 @@
 <ul class="tipos">
   @for (tipo of tipos; track tipo.nome) {
     <li>
-      <h3>{{ tipo.nome }}</h3>
+      <h3>
+        <!-- Só é clicável se já tiver página -->
+        @if (tipo.link) {
+          <a [routerLink]="tipo.link">{{ tipo.nome }}</a>
+        } @else {
+          {{ tipo.nome }}
+        }
+      </h3>
       <p>{{ tipo.descricao }}</p>
     </li>
   }

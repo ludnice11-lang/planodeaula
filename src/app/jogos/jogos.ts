@@ -1,6 +1,8 @@
 import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
 
 @Component({
+  imports: [RouterLink],
   selector: 'app-jogos',
   styleUrl: './jogos.css',
   templateUrl: './jogos.html',
@@ -8,7 +10,11 @@ import { Component } from '@angular/core';
 export class Jogos {
   // Tipos de jogos que aparecem na página
   tipos = [
-    { nome: 'Jogos de sala de aula', descricao: 'Para jogar dentro da sala.' },
+    {
+      nome: 'Jogos de sala de aula',
+      descricao: 'Para jogar dentro da sala.',
+      link: '/jogos/sala-de-aula',
+    },
     { nome: 'Jogos ao ar livre', descricao: 'Para o recreio e outros espaços abertos.' },
     { nome: 'Jogos de grupo', descricao: 'Para jogar em equipa.' },
     { nome: 'Jogos de tabuleiro', descricao: 'Para jogar à mesa, com peças ou dados.' },

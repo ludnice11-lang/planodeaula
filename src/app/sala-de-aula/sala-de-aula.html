@@ -1,0 +1,39 @@
+<a routerLink="/jogos">Voltar aos jogos</a>
+<h2>Jogos de sala de aula</h2>
+
+<!-- Lista de jogos -->
+@for (jogo of jogos; track jogo.nome) {
+  <article class="jogo">
+    <h3>{{ jogo.nome }}</h3>
+    <p><strong>Turma:</strong> {{ jogo.turma }}</p>
+    <p><strong>Organização:</strong> {{ jogo.organizacao }}</p>
+    <p><strong>Material:</strong> {{ jogo.material }}</p>
+
+    <h4>Como jogar</h4>
+    <ol>
+      @for (passo of jogo.passos; track passo) {
+        <li>{{ passo }}</li>
+      }
+    </ol>
+
+    <!-- Só aparece se o jogo tiver esta nota -->
+    @if (jogo.professor) {
+      <p><strong>Professor:</strong> {{ jogo.professor }}</p>
+    }
+
+    <h4>{{ jogo.tituloExemplos }}</h4>
+    <ul>
+      @for (exemplo of jogo.exemplos; track exemplo) {
+        <li>{{ exemplo }}</li>
+      }
+    </ul>
+  </article>
+}
+
+<!-- Dicas para o professor -->
+<h3>Dicas para o 1.º ano</h3>
+<ul>
+  @for (dica of dicas; track dica) {
+    <li>{{ dica }}</li>
+  }
+</ul>

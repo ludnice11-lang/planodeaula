@@ -1,0 +1,12 @@
+/* Cartão de cada jogo */
+.jogo {
+  max-width: 700px;
+  margin-bottom: 16px;
+  padding: 16px;
+  border-radius: 8px;
+  background-color: #fbe3b5;
+}
+
+.jogo h3 {
+  margin-top: 0;
+}
