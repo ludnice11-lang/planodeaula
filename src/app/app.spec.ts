@@ -291,4 +291,23 @@ describe('App', () => {
       expect(main?.textContent).toContain('Como fazer');
     }
   });
+
+  // Cada ano tem 5 atividades de Artes
+  it('should show the art activities of each year', async () => {
+    const fixture = TestBed.createComponent(App);
+    const main = (fixture.nativeElement as HTMLElement).querySelector('main');
+    const exemplos = [
+      'Carimbos surpresa',
+      'Cidade reciclada',
+      'Mosaico de tampinhas',
+      'Teatro de sombras',
+      'Retrato do lixo',
+    ];
+    for (const [i, exemplo] of exemplos.entries()) {
+      await TestBed.inject(Router).navigateByUrl('/turma/' + (i + 1) + '/artes');
+      await fixture.whenStable();
+      expect(main?.querySelectorAll('.jogo').length).toBe(5);
+      expect(main?.textContent).toContain(exemplo);
+    }
+  });
 });

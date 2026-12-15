@@ -1,13 +1,27 @@
 <a [routerLink]="['/turma', ano()]">Voltar ao {{ ano() }}.º ano</a>
 <h2>Artes do {{ ano() }}.º ano</h2>
-<p>Escolhe a atividade.</p>
+<p>{{ tema() }}</p>
 
 <!-- Lista de atividades -->
+@for (atividade of atividadesDoAno(); track atividade.nome) {
+  <app-cartao-jogo [jogo]="atividade" tituloPassos="Como fazer" />
+} @empty {
+  <p>Ainda não há atividades para esta turma.</p>
+}
+
+<!-- Ainda sem conteúdo -->
 <ul class="tipos">
-  @for (atividade of atividades; track atividade.nome) {
-    <li>
-      <h3>{{ atividade.nome }}</h3>
-      <p>{{ atividade.descricao }}</p>
-    </li>
+  <li>
+    <h3>Constrói o teu próprio jogo</h3>
+    <p>Em breve, ideias para os alunos criarem um jogo com material reciclado.</p>
+  </li>
+</ul>
+
+<!-- Objetivo geral e dicas -->
+<h3>Dicas para as aulas</h3>
+<p><strong>Objetivo geral:</strong> {{ objetivoGeral }}</p>
+<ul>
+  @for (dica of dicas; track dica) {
+    <li>{{ dica }}</li>
   }
 </ul>
