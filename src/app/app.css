@@ -1,0 +1,33 @@
+/* Topo do site */
+.topo {
+  padding: 16px 24px;
+  background-color: #2f6f5e;
+  color: white;
+}
+
+/* Menu e conteúdo lado a lado */
+.pagina {
+  display: flex;
+}
+
+/* Coluna da esquerda */
+.menu {
+  width: 220px;
+  padding: 24px;
+  background-color: #eef4f1;
+}
+
+.menu ul {
+  padding: 0;
+  list-style: none;
+}
+
+.menu li {
+  padding: 8px 0;
+}
+
+/* Área principal: ocupa o resto do espaço */
+.conteudo {
+  flex: 1;
+  padding: 24px;
+}
