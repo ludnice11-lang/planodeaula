@@ -44,6 +44,17 @@ export class Jogos {
         'Conversa final: perguntar "Que estratégia funcionou? O que fariam de maneira diferente?"',
       ],
     },
+    {
+      ano: '4',
+      objetivoGeral:
+        'Aprofundar a leitura, o cálculo e o pensamento estratégico através de jogos, promovendo a autonomia, a argumentação, a cooperação e o respeito pelas diferenças, com a mediação do professor.',
+      dicas: [
+        'Autoria: deixar os alunos criarem perguntas, cartões e variações das regras.',
+        'Funções: em cada equipa, escolher quem lê, quem anota e quem controla o tempo.',
+        'Tempo: reservar 25 a 35 minutos.',
+        'Conflitos: incentivar o grupo a conversar e a resolver antes de o professor decidir.',
+      ],
+    },
   ];
 
   // Só as notas do ano escolhido
