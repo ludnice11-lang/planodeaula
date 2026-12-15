@@ -85,6 +85,10 @@
 .conteudo {
   flex: 1;
   padding: 24px;
+  /* Fotografias no fundo, com uma camada clara por cima (0.87 = 87%) */
+  background-image:
+    linear-gradient(rgb(247 239 230 / 0.87), rgb(247 239 230 / 0.87)), url('/imagens/fundo.jpg');
+  background-size: 100% auto;
 }
 
 /* Ecrãs pequenos: cabeçalho mais baixo */
