@@ -404,4 +404,23 @@ describe('App', () => {
       expect(main?.textContent).toContain(exemplo);
     }
   });
+
+  // Cada ano tem 5 atividades de Educação Moral e Religiosa Católica
+  it('should show the Catholic moral education activities of each year', async () => {
+    const fixture = TestBed.createComponent(App);
+    const main = (fixture.nativeElement as HTMLElement).querySelector('main');
+    const exemplos = [
+      'O jardim da Criação',
+      'Cinco pães e dois peixes',
+      'A biblioteca chamada Bíblia',
+      'A bússola das escolhas',
+      'Repórteres em Belém',
+    ];
+    for (const [i, exemplo] of exemplos.entries()) {
+      await TestBed.inject(Router).navigateByUrl('/turma/' + (i + 1) + '/moral-catolica');
+      await fixture.whenStable();
+      expect(main?.querySelectorAll('.jogo').length).toBe(5);
+      expect(main?.textContent).toContain(exemplo);
+    }
+  });
 });
