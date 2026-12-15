@@ -318,6 +318,72 @@ export class SalaDeAula {
       tituloExemplos: 'Palavras',
       exemplos: ['vulcão', 'chuva', 'coração', 'fotossíntese', 'rio', 'planeta', 'agricultor'],
     },
+
+    // 5.º ano
+    {
+      nome: 'Palavra proibida',
+      ano: '5',
+      organizacao: 'Duas equipas',
+      material: 'Cartões com uma palavra principal e 3 proibidas',
+      objetivo: 'Ampliar o vocabulário e a capacidade de explicar ideias com palavras diferentes.',
+      desenvolve: ['Expressão oral', 'Uso de sinónimos', 'Pensamento rápido'],
+      passos: [
+        'Uma criança tira um cartão e explica a palavra à sua equipa.',
+        'Não pode dizer a palavra principal nem as proibidas, nem fazer gestos.',
+        'Cada acerto em 1 minuto vale 1 ponto.',
+        'Se disser uma palavra proibida, perde o cartão, e a equipa adversária ganha 1 ponto.',
+      ],
+      professor: 'Pede a um adversário que fiscalize as palavras proibidas.',
+      tituloExemplos: 'Exemplos',
+      exemplos: [
+        'Vulcão (proibidas: lava, fogo, montanha)',
+        'Biblioteca (proibidas: livro, ler, estante)',
+        'Democracia (proibidas: voto, eleição, governo)',
+      ],
+    },
+    {
+      nome: 'Número-alvo',
+      ano: '5',
+      organizacao: 'Grupos de 3 ou 4',
+      material: 'Quadro, papel e lápis',
+      objetivo: 'Exercitar as quatro operações e mostrar que um problema pode ter várias soluções.',
+      desenvolve: ['Cálculo mental', 'Resolução de problemas', 'Persistência e trabalho em grupo'],
+      passos: [
+        'O professor escreve 4 números e um alvo.',
+        'Os grupos têm 3 minutos para chegar ao alvo com as quatro operações.',
+        'Cada número só pode ser usado uma vez, e não é obrigatório usar todos.',
+        'Acertar vale 3 pontos. Se ninguém acertar, o mais próximo ganha 1.',
+        'Cada grupo mostra a sua solução no quadro.',
+      ],
+      professor: 'Compara as soluções e valoriza os caminhos diferentes.',
+      tituloExemplos: 'Exemplos',
+      exemplos: [
+        'Números 2, 5, 6 e 10, alvo 48: 5 × 10 − 2',
+        'Números 3, 4, 7 e 25, alvo 96: 25 × 4 − 7 + 3',
+      ],
+    },
+    {
+      nome: 'Leilão de frases',
+      ano: '5',
+      organizacao: 'Grupos de 4 ou 5',
+      material: 'Lista de frases e quadro',
+      objetivo: 'Rever a gramática através da análise e da correção de frases.',
+      desenvolve: ['Concordância e ortografia', 'Tomada de decisão', 'Gestão de recursos'],
+      passos: [
+        'Cada grupo começa com 100 moedas de faz de conta.',
+        'O professor escreve uma frase, que pode estar certa ou ter um erro.',
+        'Os grupos fazem lances, e o maior lance compra a frase.',
+        'O comprador diz se a frase está certa ou corrige-a. Se acertar, ganha 1 ponto.',
+        'As moedas do lance são gastas de qualquer forma. Vence quem tiver mais pontos.',
+      ],
+      professor: 'Anota as moedas e explica a regra depois de cada frase.',
+      tituloExemplos: 'Frases',
+      exemplos: [
+        '"Os alunos chegou cedo." (errada: chegaram)',
+        '"A gente vamos ao cinema." (errada: a gente vai)',
+        '"Nós fomos ao parque ontem." (certa)',
+      ],
+    },
   ];
 
   // Só os jogos do ano escolhido, ou todos se não houver ano
