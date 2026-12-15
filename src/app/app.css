@@ -1,8 +1,38 @@
 /* Topo do site */
 .topo {
-  padding: 16px 24px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+  /* Espaço para a árvore não tapar o título */
+  padding: 0 24px 24px 350px;
   background-color: #2f6f5e;
-  color: white;
+}
+
+.topo h1 {
+  margin: 0;
+  font-size: 72px;
+  text-align: center;
+}
+
+/* Árvore encostada à esquerda e ao fundo */
+.arvore {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 100%;
+}
+
+/* Continua a terra até ao lado direito */
+.topo::after {
+  content: '';
+  position: absolute;
+  left: 532px;
+  right: 0;
+  bottom: 0;
+  height: 22px;
+  background-color: #461e09;
 }
 
 /* O título leva ao início */
@@ -40,4 +70,21 @@
 .conteudo {
   flex: 1;
   padding: 24px;
+}
+
+/* Ecrãs pequenos: cabeçalho mais baixo */
+@media (max-width: 700px) {
+  .topo {
+    height: 160px;
+    padding: 0 12px 12px 190px;
+  }
+
+  .topo h1 {
+    font-size: 30px;
+  }
+
+  .topo::after {
+    left: 283px;
+    height: 12px;
+  }
 }
