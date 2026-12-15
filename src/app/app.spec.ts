@@ -94,4 +94,17 @@ describe('App', () => {
     expect(compiled.querySelectorAll('.jogo').length).toBe(3);
     expect(compiled.querySelector('main')?.textContent).toContain('Travessia do rio');
   });
+
+  // Abre os jogos de grupo pelo cartão da turma
+  it('should open the group games', async () => {
+    const fixture = TestBed.createComponent(App);
+    await TestBed.inject(Router).navigateByUrl('/turma/1/jogos');
+    await fixture.whenStable();
+    const compiled = fixture.nativeElement as HTMLElement;
+    compiled.querySelector<HTMLAnchorElement>('.tipos a[href$="grupo"]')?.click();
+    await fixture.whenStable();
+    expect(TestBed.inject(Router).url).toBe('/turma/1/jogos/grupo');
+    expect(compiled.querySelectorAll('.jogo').length).toBe(3);
+    expect(compiled.querySelector('main')?.textContent).toContain('Tração à corda');
+  });
 });
