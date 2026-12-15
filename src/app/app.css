@@ -14,7 +14,17 @@
   margin: 0;
   font-size: 72px;
   font-weight: 800;
+}
+
+/* Título e autora, um por baixo do outro */
+.titulo {
+  color: white;
   text-align: center;
+}
+
+.titulo p {
+  margin: 8px 0 0;
+  font-size: 28px;
 }
 
 /* Árvore encostada à esquerda e ao fundo */
@@ -45,8 +55,8 @@
 /* Menu e conteúdo lado a lado */
 .pagina {
   display: flex;
-  /* Altura do ecrã menos o cabeçalho (300px) e o rodapé (70px) */
-  min-height: calc(100vh - 370px);
+  /* Altura do ecrã menos o cabeçalho (300px) e o rodapé (128px) */
+  min-height: calc(100vh - 428px);
 }
 
 /* Coluna da esquerda */
@@ -103,6 +113,25 @@
   margin: 0;
 }
 
+/* Botão de voltar ao topo */
+.rodape button {
+  margin-bottom: 16px;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 999px;
+  background-color: #2f6f5e;
+  color: white;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Fica branco ao passar o rato */
+.rodape button:hover {
+  background-color: white;
+  color: #2f6f5e;
+}
+
 /* Ecrãs pequenos: cabeçalho mais baixo */
 @media (max-width: 700px) {
   .topo {
@@ -114,12 +143,16 @@
     font-size: 30px;
   }
 
+  .titulo p {
+    font-size: 14px;
+  }
+
   .topo::after {
     left: 283px;
     height: 12px;
   }
 
   .pagina {
-    min-height: calc(100vh - 230px);
+    min-height: calc(100vh - 288px);
   }
 }

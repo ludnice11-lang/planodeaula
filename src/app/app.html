@@ -1,7 +1,10 @@
 <!-- Topo do site -->
 <header class="topo">
   <img class="arvore" src="imagens/cabecalho.png" alt="" />
-  <h1><a routerLink="/">Planos de Aula</a></h1>
+  <div class="titulo">
+    <h1><a routerLink="/">Planos de Aula</a></h1>
+    <p>Criado pela professora Ludnice Albuquerque Machado</p>
+  </div>
 </header>
 
 <div class="pagina">
@@ -26,5 +29,6 @@
 
 <!-- Rodapé com a assinatura -->
 <footer class="rodape">
+  <button type="button" (click)="subir()">↑ Voltar ao topo</button>
   <p>© 2026 Planos de Aula. Criado por Ludnice Machado.</p>
 </footer>

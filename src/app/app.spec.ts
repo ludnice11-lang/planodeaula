@@ -442,4 +442,15 @@ describe('App', () => {
       expect(main?.textContent).toContain(exemplo);
     }
   });
+
+  // O botão do rodapé sobe até ao topo
+  it('should scroll to the top', () => {
+    const scrollTo = vi.spyOn(window, 'scrollTo').mockImplementation(() => {});
+    const fixture = TestBed.createComponent(App);
+    (fixture.nativeElement as HTMLElement)
+      .querySelector<HTMLButtonElement>('.rodape button')
+      ?.click();
+    expect(scrollTo).toHaveBeenCalledWith({ top: 0, behavior: 'smooth' });
+    scrollTo.mockRestore();
+  });
 });

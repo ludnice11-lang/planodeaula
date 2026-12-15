@@ -11,4 +11,9 @@ import { categorias } from './categorias';
 export class App {
   // Categorias do menu
   categorias = categorias;
+
+  // Sobe devagar até ao topo da página
+  subir() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
 }
