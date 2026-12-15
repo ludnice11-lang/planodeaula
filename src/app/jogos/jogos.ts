@@ -24,7 +24,11 @@ export class Jogos {
       link: 'ar-livre',
     },
     { nome: 'Jogos de grupo', descricao: 'Para jogar em equipa.', link: 'grupo' },
-    { nome: 'Jogos de tabuleiro', descricao: 'Para jogar à mesa, com peças ou dados.' },
+    {
+      nome: 'Jogos de tabuleiro',
+      descricao: 'Para jogar à mesa, com peças ou dados.',
+      link: 'tabuleiro',
+    },
     { nome: 'Constrói o teu próprio jogo', descricao: 'Ideias para os alunos criarem um jogo.' },
   ];
 }

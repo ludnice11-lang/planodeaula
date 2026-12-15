@@ -5,12 +5,20 @@
   <p><strong>Material:</strong> {{ jogo().material }}</p>
   <p><strong>Objetivo pedagógico:</strong> {{ jogo().objetivo }}</p>
 
-  <h4>Como jogar</h4>
-  <ol>
-    @for (passo of jogo().passos; track passo) {
-      <li>{{ passo }}</li>
-    }
-  </ol>
+  <!-- Só aparece se o jogo tiver descrição -->
+  @if (jogo().descricao) {
+    <p><strong>Como é:</strong> {{ jogo().descricao }}</p>
+  }
+
+  <!-- Só aparece se o jogo tiver passos -->
+  @if (jogo().passos) {
+    <h4>Como jogar</h4>
+    <ol>
+      @for (passo of jogo().passos; track passo) {
+        <li>{{ passo }}</li>
+      }
+    </ol>
+  }
 
   <h4>O que desenvolve</h4>
   <ul>

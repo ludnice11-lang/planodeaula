@@ -4,6 +4,7 @@ import { Grupo } from './grupo/grupo';
 import { Inicio } from './inicio/inicio';
 import { Jogos } from './jogos/jogos';
 import { SalaDeAula } from './sala-de-aula/sala-de-aula';
+import { Tabuleiro } from './tabuleiro/tabuleiro';
 import { Turma } from './turma/turma';
 
 // Liga cada endereço à sua página
@@ -13,6 +14,7 @@ export const routes: Routes = [
   { path: 'jogos/sala-de-aula', component: SalaDeAula },
   { path: 'jogos/ar-livre', component: ArLivre },
   { path: 'jogos/grupo', component: Grupo },
+  { path: 'jogos/tabuleiro', component: Tabuleiro },
 
   // :ano muda conforme a turma escolhida
   { path: 'turma/:ano', component: Turma },
@@ -20,4 +22,5 @@ export const routes: Routes = [
   { path: 'turma/:ano/jogos/sala-de-aula', component: SalaDeAula },
   { path: 'turma/:ano/jogos/ar-livre', component: ArLivre },
   { path: 'turma/:ano/jogos/grupo', component: Grupo },
+  { path: 'turma/:ano/jogos/tabuleiro', component: Tabuleiro },
 ];

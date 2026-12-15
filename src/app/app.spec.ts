@@ -107,4 +107,20 @@ describe('App', () => {
     expect(compiled.querySelectorAll('.jogo').length).toBe(3);
     expect(compiled.querySelector('main')?.textContent).toContain('Tração à corda');
   });
+
+  // Abre os jogos de tabuleiro pelo cartão da turma
+  it('should open the board games', async () => {
+    const fixture = TestBed.createComponent(App);
+    await TestBed.inject(Router).navigateByUrl('/turma/1/jogos');
+    await fixture.whenStable();
+    const compiled = fixture.nativeElement as HTMLElement;
+    compiled.querySelector<HTMLAnchorElement>('.tipos a[href$="tabuleiro"]')?.click();
+    await fixture.whenStable();
+    expect(TestBed.inject(Router).url).toBe('/turma/1/jogos/tabuleiro');
+    expect(compiled.querySelectorAll('.jogo').length).toBe(3);
+
+    // Estes jogos têm descrição em vez de passos
+    expect(compiled.querySelector('main')?.textContent).toContain('Como é:');
+    expect(compiled.querySelector('main')?.textContent).not.toContain('Como jogar');
+  });
 });

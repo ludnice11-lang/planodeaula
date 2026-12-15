@@ -8,7 +8,8 @@ export interface Jogo {
   material: string;
   objetivo: string;
   desenvolve: string[];
-  passos: string[];
+  descricao?: string;
+  passos?: string[];
   professor?: string;
   tituloExemplos?: string;
   exemplos?: string[];
