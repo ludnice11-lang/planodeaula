@@ -1,20 +1,26 @@
 <a routerLink="..">Voltar aos jogos</a>
 <h2>Jogos ao ar livre do {{ ano() }}.º ano</h2>
 
-<!-- Lista de jogos -->
-@for (jogo of jogosDoAno(); track jogo.nome) {
-  <app-cartao-jogo [jogo]="jogo" />
-} @empty {
-  <p>Ainda não há jogos para esta turma.</p>
-}
-
-<!-- Objetivo geral e dicas do ano -->
-@for (nota of notasDoAno(); track nota.ano) {
-  <h3>Dicas para o recreio do {{ nota.ano }}.º ano</h3>
-  <p><strong>Objetivo geral:</strong> {{ nota.objetivoGeral }}</p>
-  <ul>
-    @for (dica of nota.dicas; track dica) {
-      <li>{{ dica }}</li>
+<div class="colunas">
+  <div class="lista">
+    <!-- Lista de jogos -->
+    @for (jogo of jogosDoAno(); track jogo.nome) {
+      <app-cartao-jogo [jogo]="jogo" />
+    } @empty {
+      <p>Ainda não há jogos para esta turma.</p>
     }
-  </ul>
-}
+  </div>
+
+  <!-- Objetivo geral e dicas do ano, ao lado -->
+  @for (nota of notasDoAno(); track nota.ano) {
+    <aside class="dicas">
+      <h3>Dicas para o recreio do {{ nota.ano }}.º ano</h3>
+      <p><strong>Objetivo geral:</strong> {{ nota.objetivoGeral }}</p>
+      <ul>
+        @for (dica of nota.dicas; track dica) {
+          <li>{{ dica }}</li>
+        }
+      </ul>
+    </aside>
+  }
+</div>

@@ -2,18 +2,24 @@
 <h2>Português do {{ ano() }}.º ano</h2>
 <p>{{ tema() }}</p>
 
-<!-- Lista de atividades -->
-@for (atividade of atividadesDoAno(); track atividade.nome) {
-  <app-cartao-jogo [jogo]="atividade" tituloPassos="Como fazer" />
-} @empty {
-  <p>Ainda não há atividades para esta turma.</p>
-}
+<div class="colunas">
+  <div class="lista">
+    <!-- Lista de atividades -->
+    @for (atividade of atividadesDoAno(); track atividade.nome) {
+      <app-cartao-jogo [jogo]="atividade" tituloPassos="Como fazer" />
+    } @empty {
+      <p>Ainda não há atividades para esta turma.</p>
+    }
+  </div>
 
-<!-- Objetivo geral e dicas -->
-<h3>Dicas para as aulas</h3>
-<p><strong>Objetivo geral:</strong> {{ objetivoGeral }}</p>
-<ul>
-  @for (dica of dicas; track dica) {
-    <li>{{ dica }}</li>
-  }
-</ul>
+  <!-- Objetivo geral e dicas, ao lado -->
+  <aside class="dicas">
+    <h3>Dicas para as aulas</h3>
+    <p><strong>Objetivo geral:</strong> {{ objetivoGeral }}</p>
+    <ul>
+      @for (dica of dicas; track dica) {
+        <li>{{ dica }}</li>
+      }
+    </ul>
+  </aside>
+</div>

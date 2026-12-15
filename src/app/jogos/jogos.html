@@ -2,30 +2,36 @@
 <h2>Jogos do {{ ano() }}.º ano</h2>
 <p>Escolhe o tipo de jogo.</p>
 
-<!-- Lista de tipos de jogos -->
-<ul class="tipos">
-  @for (tipo of tipos; track tipo.nome) {
-    <li>
-      <h3>
-        <!-- Só é clicável se já tiver página -->
-        @if (tipo.link) {
-          <a [routerLink]="tipo.link">{{ tipo.nome }}</a>
-        } @else {
-          {{ tipo.nome }}
-        }
-      </h3>
-      <p>{{ tipo.descricao }}</p>
-    </li>
-  }
-</ul>
+<div class="colunas">
+  <div class="lista">
+    <!-- Lista de tipos de jogos -->
+    <ul class="tipos">
+      @for (tipo of tipos; track tipo.nome) {
+        <li>
+          <h3>
+            <!-- Só é clicável se já tiver página -->
+            @if (tipo.link) {
+              <a [routerLink]="tipo.link">{{ tipo.nome }}</a>
+            } @else {
+              {{ tipo.nome }}
+            }
+          </h3>
+          <p>{{ tipo.descricao }}</p>
+        </li>
+      }
+    </ul>
+  </div>
 
-<!-- Objetivo geral e dicas do ano -->
-@for (nota of notasDoAno(); track nota.ano) {
-  <h3>Dicas para o {{ nota.ano }}.º ano</h3>
-  <p><strong>Objetivo geral:</strong> {{ nota.objetivoGeral }}</p>
-  <ul>
-    @for (dica of nota.dicas; track dica) {
-      <li>{{ dica }}</li>
-    }
-  </ul>
-}
+  <!-- Objetivo geral e dicas do ano, ao lado -->
+  @for (nota of notasDoAno(); track nota.ano) {
+    <aside class="dicas">
+      <h3>Dicas para o {{ nota.ano }}.º ano</h3>
+      <p><strong>Objetivo geral:</strong> {{ nota.objetivoGeral }}</p>
+      <ul>
+        @for (dica of nota.dicas; track dica) {
+          <li>{{ dica }}</li>
+        }
+      </ul>
+    </aside>
+  }
+</div>
