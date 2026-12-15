@@ -1,4 +1,9 @@
-<h2>Jogos</h2>
+@if (ano()) {
+  <a [routerLink]="['/turma', ano()]">Voltar ao {{ ano() }}.º ano</a>
+  <h2>Jogos do {{ ano() }}.º ano</h2>
+} @else {
+  <h2>Jogos</h2>
+}
 <p>Escolhe o tipo de jogo.</p>
 
 <!-- Lista de tipos de jogos -->

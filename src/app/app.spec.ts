@@ -1,13 +1,13 @@
 import { TestBed } from '@angular/core/testing';
-import { provideRouter, Router } from '@angular/router';
+import { Router } from '@angular/router';
 import { App } from './app';
-import { routes } from './app.routes';
+import { appConfig } from './app.config';
 
 describe('App', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [App],
-      providers: [provideRouter(routes)],
+      providers: appConfig.providers,
     })
       .compileComponents();
   });
@@ -46,5 +46,39 @@ describe('App', () => {
     await fixture.whenStable();
     expect(TestBed.inject(Router).url).toBe('/jogos/sala-de-aula');
     expect(compiled.querySelectorAll('.jogo').length).toBe(3);
+
+    // O link de voltar regressa à página de Jogos
+    compiled.querySelector<HTMLAnchorElement>('main a')?.click();
+    await fixture.whenStable();
+    expect(TestBed.inject(Router).url).toBe('/jogos');
+  });
+
+  // Vai do início até aos jogos do 1.º ano
+  it('should open the games of the 1st year', async () => {
+    const fixture = TestBed.createComponent(App);
+    await TestBed.inject(Router).navigateByUrl('/');
+    await fixture.whenStable();
+    const compiled = fixture.nativeElement as HTMLElement;
+    for (const link of ['.turmas a', '.categorias a', '.tipos a']) {
+      compiled.querySelector<HTMLAnchorElement>(link)?.click();
+      await fixture.whenStable();
+    }
+    expect(TestBed.inject(Router).url).toBe('/turma/1/jogos/sala-de-aula');
+    expect(compiled.querySelectorAll('.jogo').length).toBe(3);
+
+    // O link de voltar mantém a turma
+    compiled.querySelector<HTMLAnchorElement>('main a')?.click();
+    await fixture.whenStable();
+    expect(TestBed.inject(Router).url).toBe('/turma/1/jogos');
+  });
+
+  // As turmas sem jogos mostram um aviso
+  it('should show a message when there are no games', async () => {
+    const fixture = TestBed.createComponent(App);
+    await TestBed.inject(Router).navigateByUrl('/turma/2/jogos/sala-de-aula');
+    await fixture.whenStable();
+    const compiled = fixture.nativeElement as HTMLElement;
+    expect(compiled.querySelectorAll('.jogo').length).toBe(0);
+    expect(compiled.querySelector('main')?.textContent).toContain('Ainda não há jogos');
   });
 });

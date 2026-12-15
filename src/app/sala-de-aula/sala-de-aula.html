@@ -1,11 +1,16 @@
-<a routerLink="/jogos">Voltar aos jogos</a>
-<h2>Jogos de sala de aula</h2>
+<a routerLink="..">Voltar aos jogos</a>
+<h2>
+  Jogos de sala de aula
+  @if (ano()) {
+    do {{ ano() }}.º ano
+  }
+</h2>
 
 <!-- Lista de jogos -->
-@for (jogo of jogos; track jogo.nome) {
+@for (jogo of jogosDoAno(); track jogo.nome) {
   <article class="jogo">
     <h3>{{ jogo.nome }}</h3>
-    <p><strong>Turma:</strong> {{ jogo.turma }}</p>
+    <p><strong>Turma:</strong> {{ jogo.ano }}.º ano</p>
     <p><strong>Organização:</strong> {{ jogo.organizacao }}</p>
     <p><strong>Material:</strong> {{ jogo.material }}</p>
 
@@ -28,12 +33,16 @@
       }
     </ul>
   </article>
+} @empty {
+  <p>Ainda não há jogos para esta turma.</p>
 }
 
-<!-- Dicas para o professor -->
-<h3>Dicas para o 1.º ano</h3>
-<ul>
-  @for (dica of dicas; track dica) {
-    <li>{{ dica }}</li>
-  }
-</ul>
+<!-- Dicas: não aparecem nas turmas do 2.º ao 5.º ano -->
+@if (!ano() || ano() === '1') {
+  <h3>Dicas para o 1.º ano</h3>
+  <ul>
+    @for (dica of dicas; track dica) {
+      <li>{{ dica }}</li>
+    }
+  </ul>
+}

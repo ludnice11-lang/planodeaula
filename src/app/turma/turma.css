@@ -1,0 +1,14 @@
+/* Cartões das categorias */
+.categorias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.categorias li {
+  padding: 24px;
+  border-radius: 8px;
+  background-color: #fbe3b5;
+}

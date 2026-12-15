@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
 
 @Component({
@@ -8,12 +8,15 @@ import { RouterLink } from '@angular/router';
   templateUrl: './jogos.html',
 })
 export class Jogos {
+  // Ano que vem do endereço (vazio em /jogos)
+  ano = input<string>();
+
   // Tipos de jogos que aparecem na página
   tipos = [
     {
       nome: 'Jogos de sala de aula',
       descricao: 'Para jogar dentro da sala.',
-      link: '/jogos/sala-de-aula',
+      link: 'sala-de-aula',
     },
     { nome: 'Jogos ao ar livre', descricao: 'Para o recreio e outros espaços abertos.' },
     { nome: 'Jogos de grupo', descricao: 'Para jogar em equipa.' },

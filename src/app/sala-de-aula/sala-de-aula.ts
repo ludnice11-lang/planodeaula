@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, computed, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
 
 @Component({
@@ -8,24 +8,27 @@ import { RouterLink } from '@angular/router';
   templateUrl: './sala-de-aula.html',
 })
 export class SalaDeAula {
-  // Jogos que aparecem na página
+  // Ano que vem do endereço (vazio em /jogos/sala-de-aula)
+  ano = input<string>();
+
+  // Todos os jogos de sala de aula
   jogos = [
     {
       nome: 'Que bicho sou eu?',
-      turma: '1.º ano',
+      ano: '1',
       organizacao: 'Em círculo',
       material: 'Desenhos ou figuras de animais',
       passos: [
-        'Uma criança senta no centro, de costas para o quadro.',
-        'O professor prende a figura de um animal no quadro, e só a turma vê.',
-        'Os colegas levantam a mão e dão uma dica cada: "Ele mora na água", "Ele é grande".',
-        'A criança tem 3 chances para adivinhar. Depois, troca com um colega.',
+        'Uma criança senta-se no centro, de costas para o quadro.',
+        'O professor cola a figura de um animal no quadro, e só a turma a vê.',
+        'Os colegas põem a mão no ar e cada um dá uma pista: "Vive na água", "É grande".',
+        'A criança tem 3 tentativas para adivinhar. Depois, troca com um colega.',
       ],
-      professor: 'Escolhe quem fala e ajuda com perguntas, como "Que som ele faz?".',
+      professor: 'Escolhe quem fala e ajuda com perguntas, como "Que som faz?".',
       tituloExemplos: 'Figuras',
       exemplos: [
         'gato',
-        'cachorro',
+        'cão',
         'vaca',
         'leão',
         'peixe',
@@ -37,16 +40,16 @@ export class SalaDeAula {
       ],
     },
     {
-      nome: 'Desenhe e adivinhe',
-      turma: '1.º ano',
-      organizacao: 'Duas equipes',
-      material: 'Quadro e giz ou caneta',
+      nome: 'Desenha e adivinha',
+      ano: '1',
+      organizacao: 'Duas equipas',
+      material: 'Quadro e giz ou marcador',
       passos: [
-        'O professor fala uma palavra no ouvido de uma criança.',
+        'O professor diz uma palavra ao ouvido de uma criança.',
         'Ela desenha no quadro, sem falar.',
-        'A equipe dela tenta adivinhar em cerca de 1 minuto. Se não conseguir, a outra equipe tenta.',
+        'A equipa dela tenta adivinhar em cerca de 1 minuto. Se não conseguir, tenta a outra equipa.',
         'Cada acerto vale uma estrela no quadro.',
-        'No final, o professor escreve a palavra, e todos leem juntos e batem palmas para cada sílaba: BO-LA.',
+        'No fim, o professor escreve a palavra, e todos leem juntos e batem uma palma por cada sílaba: BO-LA.',
       ],
       tituloExemplos: 'Palavras',
       exemplos: [
@@ -66,32 +69,35 @@ export class SalaDeAula {
     },
     {
       nome: 'Verdade ou mentira?',
-      turma: '1.º ano',
+      ano: '1',
       organizacao: 'Em círculo',
       material: 'Nenhum',
       passos: [
         'O professor diz uma frase.',
-        'Se for verdade, as crianças fazem joinha para cima. Se for mentira, joinha para baixo.',
+        'Se for verdade, as crianças põem o polegar para cima. Se for mentira, põem o polegar para baixo.',
         'Uma criança explica a resposta.',
-        'Depois de algumas rodadas, quem quiser inventa uma frase para a turma.',
+        'Depois de algumas rondas, quem quiser inventa uma frase para a turma.',
       ],
       tituloExemplos: 'Frases',
       exemplos: [
         'O peixe vive na água. (verdade)',
-        'A vaca bota ovo. (mentira)',
+        'A vaca põe ovos. (mentira)',
         'O gelo é quente. (mentira)',
         'A semana tem 7 dias. (verdade)',
-        'O cachorro tem 4 patas. (verdade)',
+        'O cão tem 4 patas. (verdade)',
         '2 + 2 é igual a 5. (mentira)',
       ],
     },
   ];
 
+  // Só os jogos do ano escolhido, ou todos se não houver ano
+  jogosDoAno = computed(() => this.jogos.filter((jogo) => !this.ano() || jogo.ano === this.ano()));
+
   // Dicas para o professor
   dicas = [
-    'Jogue por 10 a 15 minutos e pare enquanto ainda está divertido.',
-    'Faça uma rodada de teste antes de valer.',
-    'Deixe a criança tímida chamar um amigo para ajudar.',
-    'Termine com palmas para todos, sem destacar quem perdeu.',
+    'Jogar durante 10 a 15 minutos e parar enquanto ainda está divertido.',
+    'Fazer uma ronda de teste antes de começar a contar.',
+    'Deixar a criança tímida chamar um amigo para ajudar.',
+    'Terminar com palmas para todos, sem destacar quem perdeu.',
   ];
 }
