@@ -200,6 +200,66 @@ export class Tabuleiro {
         'Depois, cada criança escreve um pequeno texto a contar o mistério.',
       ],
     },
+
+    // 4.º ano
+    {
+      nome: 'Rummikub',
+      ano: '4',
+      organizacao: 'De 2 a 4 jogadores',
+      material: 'Jogo Rummikub (peças numeradas e suportes)',
+      descricao:
+        'Os jogadores formam sequências da mesma cor ou grupos do mesmo número com cores diferentes.',
+      objetivo: 'Desenvolver o pensamento flexível através de sequências e combinações numéricas.',
+      desenvolve: [
+        'Matemática: sequências, agrupamento e soma',
+        'Raciocínio lógico: reorganizar as peças da mesa',
+        'Atenção: descobrir novas combinações',
+      ],
+      tituloExemplos: 'Dicas para trabalhar',
+      exemplos: [
+        'No começo, jogar sem mexer nas peças da mesa.',
+        'Perguntar: "Existe outra forma de usar essa peça?"',
+      ],
+    },
+    {
+      nome: 'Perfil Júnior',
+      ano: '4',
+      organizacao: 'Individual ou em equipas',
+      material: 'Jogo Perfil Júnior ou cartas com pistas feitas pela turma',
+      descricao: 'Os jogadores ouvem pistas e tentam descobrir a pessoa, o lugar ou a coisa.',
+      objetivo: 'Desenvolver a interpretação e ampliar os conhecimentos gerais através de pistas.',
+      desenvolve: [
+        'Português: leitura e interpretação das pistas',
+        'Conhecimentos gerais: História, Geografia e Ciências',
+        'Raciocínio lógico: ligar informações',
+      ],
+      tituloExemplos: 'Dicas para trabalhar',
+      exemplos: [
+        'Pedir à turma que crie cartas sobre a matéria, com 5 pistas, da mais difícil à mais fácil.',
+        'Perguntar: "Que pista ajudou mais?"',
+      ],
+    },
+    {
+      nome: 'Mancala',
+      ano: '4',
+      organizacao: '2 jogadores',
+      material: 'Tabuleiro de mancala, ou uma caixa de ovos, dois potes e feijões',
+      descricao:
+        'Jogo tradicional em que se distribuem sementes pelas casas, tentando juntar mais do que o adversário.',
+      objetivo:
+        'Desenvolver o cálculo mental e a antecipação de jogadas, valorizando as culturas africanas.',
+      desenvolve: [
+        'Matemática: contagem, distribuição e cálculo mental',
+        'Raciocínio lógico: prever onde a última semente vai cair',
+        'Cultura: conhecer um jogo muito presente em países africanos',
+      ],
+      tituloExemplos: 'Dicas para trabalhar',
+      exemplos: [
+        'Montar o tabuleiro com uma caixa de ovos, dois potes e feijões.',
+        'Há várias versões: combinar as regras antes.',
+        'Perguntar: "Onde vai cair a última semente?"',
+      ],
+    },
   ];
 
   // Só os jogos do ano escolhido, ou todos se não houver ano
