@@ -177,4 +177,16 @@ describe('App', () => {
     expect(main?.textContent).toContain('Dicas para uma disputa saudável no 2.º ano');
     expect(main?.textContent).not.toContain('Dicas para uma disputa saudável no 1.º ano');
   });
+
+  // O 2.º ano mostra só os seus jogos de tabuleiro
+  it('should show only the 2nd year board games', async () => {
+    const fixture = TestBed.createComponent(App);
+    await TestBed.inject(Router).navigateByUrl('/turma/2/jogos/tabuleiro');
+    await fixture.whenStable();
+    const main = (fixture.nativeElement as HTMLElement).querySelector('main');
+    expect(main?.querySelectorAll('.jogo').length).toBe(3);
+    expect(main?.textContent).toContain('Dominó');
+    expect(main?.textContent).toContain('Dicas para organizar a turma do 2.º ano');
+    expect(main?.textContent).not.toContain('Dicas para organizar a turma do 1.º ano');
+  });
 });

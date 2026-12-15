@@ -13,6 +13,7 @@ export class Tabuleiro {
 
   // Todos os jogos de tabuleiro
   jogos: Jogo[] = [
+    // 1.º ano
     {
       nome: 'Ludo',
       ano: '1',
@@ -74,19 +75,102 @@ export class Tabuleiro {
         'A meio do jogo, perguntar: "Quem tem mais peças? Quantas a mais?"',
       ],
     },
+
+    // 2.º ano
+    {
+      nome: 'Monopólio Júnior',
+      ano: '2',
+      organizacao: 'De 2 a 4 jogadores',
+      material: 'Jogo Monopólio Júnior (tabuleiro, peões, dado, cartas e dinheiro)',
+      descricao:
+        'Os jogadores lançam o dado, andam pelo tabuleiro, compram lugares e recebem dinheiro de quem passa por eles.',
+      objetivo:
+        'Desenvolver o cálculo e a noção de valor do dinheiro através de situações de compra, pagamento e recebimento.',
+      desenvolve: [
+        'Matemática: adição, subtração e uso do dinheiro',
+        'Português: leitura das cartas e dos nomes no tabuleiro',
+        'Raciocínio lógico: decidir como usar o dinheiro',
+        'Socioemocional: lidar com ganhos e perdas',
+      ],
+      tituloExemplos: 'Dicas para trabalhar',
+      exemplos: [
+        'Escolher uma criança para ser o "banco" e trocar a cada ronda.',
+        'Perguntar: "Quanto tinhas? Com quanto ficaste depois de pagar?"',
+        'No fim, pedir para contar o dinheiro e pôr os totais por ordem.',
+      ],
+    },
+    {
+      nome: 'Dominó',
+      ano: '2',
+      organizacao: 'De 2 a 4 jogadores',
+      material: 'Peças de dominó',
+      descricao:
+        'Os jogadores encaixam peças com quantidades iguais. Vence quem ficar sem peças primeiro.',
+      objetivo:
+        'Exercitar o reconhecimento de quantidades e a adição, estimulando a observação e a estratégia.',
+      desenvolve: [
+        'Matemática: reconhecimento de quantidades, soma e comparação',
+        'Raciocínio lógico: escolher a melhor peça para jogar',
+        'Atenção: observar as pontas e as jogadas dos colegas',
+      ],
+      tituloExemplos: 'Dicas para trabalhar',
+      exemplos: [
+        'Pedir para somar os dois lados da peça antes de jogar.',
+        'Perguntar: "Essa soma é par ou ímpar?"',
+        'Para exercitar o português, fazer um dominó de papel que ligue figura e palavra.',
+      ],
+    },
+    {
+      nome: 'Quem é Quem?',
+      ano: '2',
+      organizacao: '2 jogadores ou 2 pares',
+      material: 'Jogo Quem é Quem? (tabuleiros e cartas de personagens)',
+      descricao:
+        'Cada jogador tem uma personagem secreta. Com perguntas de "sim" ou "não", o outro elimina opções até descobrir quem é.',
+      objetivo:
+        'Desenvolver a linguagem oral e o pensamento dedutivo (chegar à resposta juntando pistas) através de perguntas e descrições.',
+      desenvolve: [
+        'Português: formular perguntas claras e usar adjetivos (palavras que dão características)',
+        'Raciocínio lógico: eliminar opções e tirar conclusões',
+        'Atenção: observar detalhes e semelhanças',
+      ],
+      tituloExemplos: 'Dicas para trabalhar',
+      exemplos: [
+        'Pedir perguntas completas: "A tua personagem usa óculos?"',
+        'Perguntar: "Que pergunta elimina mais personagens?"',
+        'Depois do jogo, pedir 2 ou 3 frases escritas a descrever uma personagem.',
+      ],
+    },
   ];
 
   // Só os jogos do ano escolhido, ou todos se não houver ano
   jogosDoAno = computed(() => this.jogos.filter((jogo) => !this.ano() || jogo.ano === this.ano()));
 
-  // Objetivo geral para o plano de aula
-  objetivoGeral =
-    'Favorecer a aprendizagem da matemática, do português e do raciocínio lógico através de jogos de tabuleiro, estimulando a concentração, o respeito pelas regras e a convivência, com a mediação do professor.';
-
-  // Dicas para o professor
-  dicas = [
-    'Fazer estações: dividir a turma em grupos, um jogo por mesa, e trocar a cada 15 ou 20 minutos.',
-    'Explicar aos poucos: fazer antes uma ronda de demonstração.',
-    'Observar e anotar: ver quem conta, lê ou planeia com facilidade e quem precisa de apoio.',
+  // Objetivo geral e dicas de cada ano
+  notas = [
+    {
+      ano: '1',
+      objetivoGeral:
+        'Favorecer a aprendizagem da matemática, do português e do raciocínio lógico através de jogos de tabuleiro, estimulando a concentração, o respeito pelas regras e a convivência, com a mediação do professor.',
+      dicas: [
+        'Fazer estações: dividir a turma em grupos, um jogo por mesa, e trocar a cada 15 ou 20 minutos.',
+        'Explicar aos poucos: fazer antes uma ronda de demonstração.',
+        'Observar e anotar: ver quem conta, lê ou planeia com facilidade e quem precisa de apoio.',
+      ],
+    },
+    {
+      ano: '2',
+      objetivoGeral:
+        'Fortalecer o cálculo, a linguagem e o raciocínio lógico através de jogos de tabuleiro, estimulando a concentração, a tomada de decisões e o respeito pelas regras, com a mediação do professor.',
+      dicas: [
+        'Fazer estações: um jogo por mesa, com troca a cada 20 minutos.',
+        'Controlar o tempo: o Monopólio pode demorar. No fim do tempo, vence quem tiver mais dinheiro.',
+        'Escolher ajudantes: quem já conhece o jogo ensina os colegas.',
+        'Registar: cada criança escreve uma frase sobre o que aprendeu ou que estratégia usou.',
+      ],
+    },
   ];
+
+  // Só as notas do ano escolhido, ou todas se não houver ano
+  notasDoAno = computed(() => this.notas.filter((nota) => !this.ano() || nota.ano === this.ano()));
 }
