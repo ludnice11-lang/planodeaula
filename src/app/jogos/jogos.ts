@@ -55,6 +55,17 @@ export class Jogos {
         'Conflitos: incentivar o grupo a conversar e a resolver antes de o professor decidir.',
       ],
     },
+    {
+      ano: '5',
+      objetivoGeral:
+        'Consolidar os conhecimentos do 1.º ciclo através de jogos, desenvolvendo o pensamento crítico, a comunicação, a estratégia, a autonomia e a cooperação, com a mediação do professor.',
+      dicas: [
+        'Liderança: deixar alunos conduzirem alguns jogos, com o apoio do professor.',
+        'Criação: propor que cada grupo invente um jogo e escreva as regras.',
+        'Tempo: reservar 30 a 40 minutos. Catan e Ticket to Ride podem precisar de mais.',
+        'Reflexão: terminar a perguntar "O que funcionou na equipa? O que podemos melhorar?"',
+      ],
+    },
   ];
 
   // Só as notas do ano escolhido

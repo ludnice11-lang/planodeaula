@@ -45,7 +45,7 @@ describe('App', () => {
     compiled.querySelector<HTMLAnchorElement>('.tipos a')?.click();
     await fixture.whenStable();
     expect(TestBed.inject(Router).url).toBe('/jogos/sala-de-aula');
-    expect(compiled.querySelectorAll('.jogo').length).toBe(12);
+    expect(compiled.querySelectorAll('.jogo').length).toBe(15);
 
     // O link de voltar regressa à página de Jogos
     compiled.querySelector<HTMLAnchorElement>('main a')?.click();
@@ -75,7 +75,7 @@ describe('App', () => {
   // As turmas sem jogos mostram um aviso
   it('should show a message when there are no games', async () => {
     const fixture = TestBed.createComponent(App);
-    await TestBed.inject(Router).navigateByUrl('/turma/5/jogos/sala-de-aula');
+    await TestBed.inject(Router).navigateByUrl('/turma/6/jogos/sala-de-aula');
     await fixture.whenStable();
     const compiled = fixture.nativeElement as HTMLElement;
     expect(compiled.querySelectorAll('.jogo').length).toBe(0);
@@ -240,5 +240,27 @@ describe('App', () => {
     await fixture.whenStable();
     expect(main?.textContent).toContain('Dicas para o 4.º ano');
     expect(main?.textContent).not.toContain('Dicas para o 3.º ano');
+  });
+
+  // O 5.º ano tem 3 jogos de cada tipo e as suas dicas
+  it('should show the 5th year games', async () => {
+    const fixture = TestBed.createComponent(App);
+    const main = (fixture.nativeElement as HTMLElement).querySelector('main');
+    const paginas = [
+      ['sala-de-aula', 'Leilão de frases'],
+      ['ar-livre', 'Golfe com disco'],
+      ['grupo', 'Jogo do galo gigante'],
+      ['tabuleiro', 'Ticket to Ride'],
+    ];
+    for (const [tipo, jogo] of paginas) {
+      await TestBed.inject(Router).navigateByUrl('/turma/5/jogos/' + tipo);
+      await fixture.whenStable();
+      expect(main?.querySelectorAll('.jogo').length).toBe(3);
+      expect(main?.textContent).toContain(jogo);
+    }
+    await TestBed.inject(Router).navigateByUrl('/turma/5/jogos');
+    await fixture.whenStable();
+    expect(main?.textContent).toContain('Dicas para o 5.º ano');
+    expect(main?.textContent).not.toContain('Dicas para o 4.º ano');
   });
 });
