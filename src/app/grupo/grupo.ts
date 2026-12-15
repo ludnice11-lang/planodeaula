@@ -123,8 +123,7 @@ export class Grupo {
       ano: '2',
       organizacao: 'Duas equipas, ao ar livre',
       material: 'Um lenço e giz',
-      objetivo:
-        'Exercitar o cálculo mental e a rapidez de reação, unindo matemática e movimento.',
+      objetivo: 'Exercitar o cálculo mental e a rapidez de reação, unindo matemática e movimento.',
       desenvolve: [
         'Adição e subtração',
         'Atenção e escuta',
@@ -139,8 +138,7 @@ export class Grupo {
         'Quem o apanhar e voltar à sua linha sem ser tocado ganha 1 ponto. Se for tocado, o ponto é da outra equipa.',
         'Vence quem fizer 10 pontos primeiro.',
       ],
-      professor:
-        'Prepara contas com resultados que existam nas equipas e chama todos os números.',
+      professor: 'Prepara contas com resultados que existam nas equipas e chama todos os números.',
     },
     {
       nome: 'Corrida das palavras',
@@ -166,6 +164,65 @@ export class Grupo {
         'Confirma se há letras repetidas suficientes, como os três A de "banana", e prende os papéis se houver vento.',
       tituloExemplos: 'Palavras',
       exemplos: ['pato', 'bola', 'livro', 'escola', 'amigo', 'jardim', 'sapato', 'banana'],
+    },
+
+    // 3.º ano
+    {
+      nome: 'Rouba a bandeira',
+      ano: '3',
+      organizacao: 'Duas equipas, ao ar livre',
+      material: 'Duas bandeiras ou lenços e giz',
+      objetivo:
+        'Desenvolver o planeamento em grupo e a agilidade, com funções diferentes para cada criança.',
+      desenvolve: ['Estratégia e comunicação', 'Velocidade e agilidade', 'Solidariedade'],
+      passos: [
+        'O professor divide o espaço ao meio. Cada equipa coloca a bandeira no fundo do seu campo.',
+        'O objetivo é apanhar a bandeira adversária e trazê-la para o próprio campo.',
+        'Quem for tocado no campo adversário fica "congelado".',
+        'Um colega de equipa pode descongelá-lo com um toque.',
+        'Cada bandeira conquistada vale 1 ponto.',
+      ],
+      professor: 'Dá 2 minutos para cada equipa combinar a estratégia e lembra que o toque é leve.',
+    },
+    {
+      nome: 'Bowling da multiplicação',
+      ano: '3',
+      organizacao: 'Equipas de 4 ou 5',
+      material: '6 garrafas de plástico e uma bola por equipa',
+      objetivo:
+        'Aplicar a multiplicação e a adição numa situação concreta, desenvolvendo também a pontaria.',
+      desenvolve: ['Multiplicação e soma', 'Pontaria e controlo da força', 'Registo de resultados'],
+      passos: [
+        'Cada equipa arruma as suas garrafas em forma de triângulo.',
+        'O professor anuncia quanto vale cada garrafa: "Nesta ronda, vale 3!"',
+        'Uma criança de cada equipa lança a bola.',
+        'A equipa multiplica as garrafas derrubadas: 4 garrafas × 3 = 12 pontos.',
+        'Após 5 rondas, a equipa soma tudo. Vence o maior total.',
+      ],
+      professor: 'Muda o valor a cada ronda e confirma as contas.',
+    },
+    {
+      nome: 'Estafeta da frase',
+      ano: '3',
+      organizacao: 'Duas equipas',
+      material: 'Cartões com palavras',
+      objetivo:
+        'Reforçar a leitura e a construção de frases, com atenção à ordem das palavras e à pontuação.',
+      desenvolve: [
+        'Leitura e estrutura da frase',
+        'Uso da maiúscula e do ponto final',
+        'Agilidade e organização em equipa',
+      ],
+      passos: [
+        'O professor coloca à frente de cada equipa os cartões de uma frase, baralhados.',
+        'Uma criança de cada vez corre, apanha um cartão e volta.',
+        'Com todos os cartões, a equipa monta a frase e lê-a em voz alta.',
+        'A primeira a acertar ganha 2 pontos. A outra ganha 1 se também acertar.',
+      ],
+      professor:
+        'Prepara um conjunto igual para cada equipa e pergunta: "Como descobriram a primeira palavra?"',
+      tituloExemplos: 'Frases',
+      exemplos: ['O menino leu um livro na biblioteca.', 'As crianças plantaram flores no jardim.'],
     },
   ];
 
