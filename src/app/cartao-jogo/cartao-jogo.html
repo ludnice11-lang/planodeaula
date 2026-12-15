@@ -1,6 +1,11 @@
 <article class="jogo">
   <h3>{{ jogo().nome }}</h3>
   <p><strong>Turma:</strong> {{ jogo().ano }}.º ano</p>
+  <!-- Só aparece se tiver tipo -->
+  @if (jogo().tipo) {
+    <p><strong>Tipo:</strong> {{ jogo().tipo }}</p>
+  }
+
   <p><strong>Organização:</strong> {{ jogo().organizacao }}</p>
   <p><strong>Material:</strong> {{ jogo().material }}</p>
   <p><strong>Objetivo pedagógico:</strong> {{ jogo().objetivo }}</p>
@@ -12,7 +17,7 @@
 
   <!-- Só aparece se o jogo tiver passos -->
   @if (jogo().passos) {
-    <h4>Como jogar</h4>
+    <h4>{{ tituloPassos() }}</h4>
     <ol>
       @for (passo of jogo().passos; track passo) {
         <li>{{ passo }}</li>

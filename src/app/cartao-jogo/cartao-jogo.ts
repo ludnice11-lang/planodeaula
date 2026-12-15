@@ -4,6 +4,7 @@ import { Component, input } from '@angular/core';
 export interface Jogo {
   nome: string;
   ano: string;
+  tipo?: string;
   organizacao: string;
   material: string;
   objetivo: string;
@@ -23,4 +24,7 @@ export interface Jogo {
 export class CartaoJogo {
   // Jogo que a página envia para o cartão
   jogo = input.required<Jogo>();
+
+  // Título dos passos, que cada página pode mudar
+  tituloPassos = input('Como jogar');
 }

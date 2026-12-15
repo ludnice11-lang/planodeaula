@@ -271,4 +271,24 @@ describe('App', () => {
     expect(TestBed.inject(Router).url).toBe('/');
     expect(compiled.querySelector('main h2')?.textContent).toBe('Bem-vindo!');
   });
+
+  // Cada ano tem 5 atividades de Expressões Dramáticas
+  it('should show the drama activities of each year', async () => {
+    const fixture = TestBed.createComponent(App);
+    const main = (fixture.nativeElement as HTMLElement).querySelector('main');
+    const exemplos = [
+      'A sementinha mágica',
+      'Teatro de meias',
+      'A loja dos absurdos',
+      'Cinema mudo',
+      'O tribunal dos contos',
+    ];
+    for (const [i, exemplo] of exemplos.entries()) {
+      await TestBed.inject(Router).navigateByUrl('/turma/' + (i + 1) + '/expressoes');
+      await fixture.whenStable();
+      expect(main?.querySelectorAll('.jogo').length).toBe(5);
+      expect(main?.textContent).toContain(exemplo);
+      expect(main?.textContent).toContain('Como fazer');
+    }
+  });
 });
