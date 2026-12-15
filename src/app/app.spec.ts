@@ -165,4 +165,16 @@ describe('App', () => {
     expect(main?.textContent).toContain('Dicas para o recreio do 2.º ano');
     expect(main?.textContent).not.toContain('Dicas para o recreio do 1.º ano');
   });
+
+  // O 2.º ano mostra só os seus jogos de grupo
+  it('should show only the 2nd year group games', async () => {
+    const fixture = TestBed.createComponent(App);
+    await TestBed.inject(Router).navigateByUrl('/turma/2/jogos/grupo');
+    await fixture.whenStable();
+    const main = (fixture.nativeElement as HTMLElement).querySelector('main');
+    expect(main?.querySelectorAll('.jogo').length).toBe(3);
+    expect(main?.textContent).toContain('Lenço dos números');
+    expect(main?.textContent).toContain('Dicas para uma disputa saudável no 2.º ano');
+    expect(main?.textContent).not.toContain('Dicas para uma disputa saudável no 1.º ano');
+  });
 });

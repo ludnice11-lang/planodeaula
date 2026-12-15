@@ -13,6 +13,7 @@ export class Grupo {
 
   // Todos os jogos de grupo
   jogos: Jogo[] = [
+    // 1.º ano
     {
       nome: 'Tração à corda',
       ano: '1',
@@ -91,20 +92,112 @@ export class Grupo {
         'fazer uma fila do mais baixo para o mais alto',
       ],
     },
+
+    // 2.º ano
+    {
+      nome: 'Jogo do mata',
+      ano: '2',
+      organizacao: 'Duas equipas, ao ar livre',
+      material: 'Uma bola macia e giz',
+      objetivo:
+        'Desenvolver a agilidade e a pontaria, incentivando a criança a criar estratégias com a equipa e a respeitar as regras.',
+      desenvolve: [
+        'Lançar, agarrar e desviar',
+        'Agilidade e reflexos',
+        'Estratégia em equipa',
+        'Autocontrolo',
+      ],
+      passos: [
+        'O professor marca um retângulo no chão, dividido ao meio. Cada equipa fica de um lado.',
+        'Uma criança lança a bola e tenta tocar em alguém da outra equipa.',
+        'Quem for tocado vai para o "cemitério", a área atrás do campo adversário.',
+        'De lá, também pode lançar a bola. Se acertar em alguém, volta ao jogo.',
+        'Se a criança agarrar a bola no ar, não vai para o "cemitério".',
+        'Após 10 minutos, vence a equipa com mais jogadores em campo.',
+      ],
+      professor:
+        'Usa só uma bola macia, lembra que só vale da cintura para baixo e garante que todos lançam.',
+    },
+    {
+      nome: 'Lenço dos números',
+      ano: '2',
+      organizacao: 'Duas equipas, ao ar livre',
+      material: 'Um lenço e giz',
+      objetivo:
+        'Exercitar o cálculo mental e a rapidez de reação, unindo matemática e movimento.',
+      desenvolve: [
+        'Adição e subtração',
+        'Atenção e escuta',
+        'Velocidade e agilidade',
+        'Tomada de decisão',
+      ],
+      passos: [
+        'As equipas ficam em duas linhas, frente a frente, a uns 8 metros. O lenço fica no meio.',
+        'Cada criança recebe um número, e os números repetem-se nas duas equipas.',
+        'O professor diz uma conta: "3 + 4!"',
+        'As duas crianças com o número 7 correm para apanhar o lenço.',
+        'Quem o apanhar e voltar à sua linha sem ser tocado ganha 1 ponto. Se for tocado, o ponto é da outra equipa.',
+        'Vence quem fizer 10 pontos primeiro.',
+      ],
+      professor:
+        'Prepara contas com resultados que existam nas equipas e chama todos os números.',
+    },
+    {
+      nome: 'Corrida das palavras',
+      ano: '2',
+      organizacao: 'Duas equipas, ao ar livre',
+      material: 'Dois conjuntos iguais de letras em papel e giz',
+      objetivo:
+        'Reforçar a escrita e a leitura de palavras, estimulando a colaboração entre os colegas.',
+      desenvolve: [
+        'Ortografia e ordem das letras',
+        'Leitura',
+        'Agilidade',
+        'Organização em equipa',
+      ],
+      passos: [
+        'O professor espalha um conjunto de letras à frente de cada equipa, a uns 5 metros.',
+        'O professor diz uma palavra: "PATO!"',
+        'Uma criança de cada vez corre, apanha uma letra e volta. Só então vai a seguinte.',
+        'A equipa monta a palavra no chão e lê-a em voz alta.',
+        'A primeira a montar corretamente ganha 2 pontos. A outra também ganha 1 ponto se acertar.',
+      ],
+      professor:
+        'Confirma se há letras repetidas suficientes, como os três A de "banana", e prende os papéis se houver vento.',
+      tituloExemplos: 'Palavras',
+      exemplos: ['pato', 'bola', 'livro', 'escola', 'amigo', 'jardim', 'sapato', 'banana'],
+    },
   ];
 
   // Só os jogos do ano escolhido, ou todos se não houver ano
   jogosDoAno = computed(() => this.jogos.filter((jogo) => !this.ano() || jogo.ano === this.ano()));
 
-  // Objetivo geral para o plano de aula
-  objetivoGeral =
-    'Promover a cooperação, o desenvolvimento motor e a convivência através de desafios em equipa, ensinando a criança a respeitar regras e a lidar com a vitória e a derrota, com a mediação do professor.';
-
-  // Dicas para o professor
-  dicas = [
-    'Ser o professor a formar as equipas, para ninguém ficar para o fim na escolha.',
-    'Misturar os grupos a cada jogo, para não ganhar sempre a mesma equipa.',
-    'Dar pontos extra pelo apoio, respeito e ajuda aos colegas.',
-    'Terminar com um cumprimento entre as equipas: "Bom jogo!"',
+  // Objetivo geral e dicas de cada ano
+  notas = [
+    {
+      ano: '1',
+      objetivoGeral:
+        'Promover a cooperação, o desenvolvimento motor e a convivência através de desafios em equipa, ensinando a criança a respeitar regras e a lidar com a vitória e a derrota, com a mediação do professor.',
+      dicas: [
+        'Ser o professor a formar as equipas, para ninguém ficar para o fim na escolha.',
+        'Misturar os grupos a cada jogo, para não ganhar sempre a mesma equipa.',
+        'Dar pontos extra pelo apoio, respeito e ajuda aos colegas.',
+        'Terminar com um cumprimento entre as equipas: "Bom jogo!"',
+      ],
+    },
+    {
+      ano: '2',
+      objetivoGeral:
+        'Desenvolver a cooperação, o movimento e o raciocínio através de desafios em equipa, reforçando a leitura e o cálculo e ensinando a criança a lidar com a vitória e a derrota, com a mediação do professor.',
+      dicas: [
+        'Equilibrar as equipas, misturando crianças mais rápidas com as que leem ou calculam bem.',
+        'Mudar os grupos a cada jogo.',
+        'Valorizar a atitude, com pontos extra por respeito e ajuda.',
+        'Terminar com um cumprimento entre as equipas.',
+      ],
+    },
   ];
+
+  // Só as notas do ano escolhido, ou todas se não houver ano
+  notasDoAno = computed(() => this.notas.filter((nota) => !this.ano() || nota.ano === this.ano()));
 }
