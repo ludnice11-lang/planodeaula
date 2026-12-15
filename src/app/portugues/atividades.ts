@@ -103,7 +103,7 @@ export const atividades: Jogo[] = [
       'Escrevem a "receita": "Antes de P e B, usamos M."',
     ],
     tituloExemplos: 'Palavras doentes',
-    exemplos: ['caza (casa)', 'cachoro (cachorro)', 'canpo (campo)', 'jirafa (girafa)'],
+    exemplos: ['caza (casa)', 'caroça (carroça)', 'canpo (campo)', 'jirafa (girafa)'],
   },
   {
     nome: 'Teatro da pontuação',

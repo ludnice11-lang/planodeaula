@@ -60,7 +60,7 @@ export class ArLivre {
       passos: [
         'O professor marca duas linhas no chão, a uns 4 metros uma da outra. O espaço entre elas é o "rio".',
         'Cada equipa recebe 2 "pedras" (as folhas ou os arcos).',
-        'Uma criança de cada equipa atravessa pisando só as pedras: pisa uma, coloca a outra à frente e avança.',
+        'Uma criança de cada equipa atravessa a pisar só as pedras: pisa uma, coloca a outra à frente e avança.',
         'Se pisar a "água", volta para a última pedra e continua.',
         'Ao chegar, devolve as pedras à equipa, e vai o seguinte.',
         'O jogo termina quando todos atravessarem.',

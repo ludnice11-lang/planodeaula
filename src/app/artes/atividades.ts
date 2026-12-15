@@ -259,7 +259,7 @@ export const atividades: Jogo[] = [
     nome: 'Papel reciclado artesanal',
     ano: '4',
     organizacao: 'Individual',
-    material: 'Papel usado, água, liquidificador, alguidar, rede e panos',
+    material: 'Papel usado, água, liquidificadora, alguidar, rede e panos',
     objetivo: 'Compreender a reciclagem produzindo um novo material.',
     desenvolve: ['Seguir etapas', 'Paciência', 'Consciência ambiental'],
     passos: [
