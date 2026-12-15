@@ -1,6 +1,7 @@
 import { Routes } from '@angular/router';
 import { ArLivre } from './ar-livre/ar-livre';
 import { Artes } from './artes/artes';
+import { AtividadeFisica } from './atividade-fisica/atividade-fisica';
 import { categorias } from './categorias';
 import { EmBreve } from './em-breve/em-breve';
 import { EscolherTurma } from './escolher-turma/escolher-turma';
@@ -33,6 +34,7 @@ export const routes: Routes = [
   { path: 'turma/:ano/matematica', component: Matematica },
   { path: 'turma/:ano/estudo-do-meio', component: EstudoDoMeio },
   { path: 'turma/:ano/portugues', component: Portugues },
+  { path: 'turma/:ano/atividade-fisica', component: AtividadeFisica },
   { path: 'turma/:ano/jogos', component: Jogos },
   { path: 'turma/:ano/jogos/sala-de-aula', component: SalaDeAula },
   { path: 'turma/:ano/jogos/ar-livre', component: ArLivre },

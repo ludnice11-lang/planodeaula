@@ -8,8 +8,7 @@ describe('App', () => {
     await TestBed.configureTestingModule({
       imports: [App],
       providers: appConfig.providers,
-    })
-      .compileComponents();
+    }).compileComponents();
   });
 
   it('should create the app', () => {
@@ -362,6 +361,25 @@ describe('App', () => {
     ];
     for (const [i, exemplo] of exemplos.entries()) {
       await TestBed.inject(Router).navigateByUrl('/turma/' + (i + 1) + '/portugues');
+      await fixture.whenStable();
+      expect(main?.querySelectorAll('.jogo').length).toBe(5);
+      expect(main?.textContent).toContain(exemplo);
+    }
+  });
+
+  // Cada ano tem 5 atividades de Atividade Física e Desportiva
+  it('should show the physical activities of each year', async () => {
+    const fixture = TestBed.createComponent(App);
+    const main = (fixture.nativeElement as HTMLElement).querySelector('main');
+    const exemplos = [
+      'Safari dos animais',
+      'Polícias do drible',
+      'Caça às pulsações',
+      'Orientação no recreio',
+      'Inventores de desporto',
+    ];
+    for (const [i, exemplo] of exemplos.entries()) {
+      await TestBed.inject(Router).navigateByUrl('/turma/' + (i + 1) + '/atividade-fisica');
       await fixture.whenStable();
       expect(main?.querySelectorAll('.jogo').length).toBe(5);
       expect(main?.textContent).toContain(exemplo);
