@@ -11,11 +11,19 @@
   <!-- Coluna da esquerda -->
   <nav class="menu" aria-label="Categorias">
     <h2>Categorias</h2>
-    <ul>
-      <li><a routerLink="/">Início</a></li>
+
+    <!-- Só aparece nos ecrãs pequenos -->
+    <button type="button" [attr.aria-expanded]="menuAberto()" (click)="mudarMenu()">
+      ☰ Categorias
+    </button>
+
+    <ul [class.aberto]="menuAberto()">
+      <li><a routerLink="/" (click)="menuAberto.set(false)">Início</a></li>
       @for (categoria of categorias; track categoria.endereco) {
         <li>
-          <a [routerLink]="['/', categoria.endereco]">{{ categoria.nome }}</a>
+          <a [routerLink]="['/', categoria.endereco]" (click)="menuAberto.set(false)">{{
+            categoria.nome
+          }}</a>
         </li>
       }
     </ul>

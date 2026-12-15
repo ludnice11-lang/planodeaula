@@ -453,4 +453,20 @@ describe('App', () => {
     expect(scrollTo).toHaveBeenCalledWith({ top: 0, behavior: 'smooth' });
     scrollTo.mockRestore();
   });
+
+  // No telemóvel, o menu abre com o botão e fecha ao escolher uma categoria
+  it('should open and close the menu', async () => {
+    const fixture = TestBed.createComponent(App);
+    const menu = (fixture.nativeElement as HTMLElement).querySelector('.menu');
+    await fixture.whenStable();
+    expect(menu?.querySelector('ul.aberto')).toBeNull();
+
+    menu?.querySelector('button')?.click();
+    await fixture.whenStable();
+    expect(menu?.querySelector('ul.aberto')).not.toBeNull();
+
+    menu?.querySelector<HTMLAnchorElement>('a[href="/artes"]')?.click();
+    await fixture.whenStable();
+    expect(menu?.querySelector('ul.aberto')).toBeNull();
+  });
 });

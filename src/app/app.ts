@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, signal } from '@angular/core';
 import { RouterLink, RouterOutlet } from '@angular/router';
 import { categorias } from './categorias';
 
@@ -11,6 +11,14 @@ import { categorias } from './categorias';
 export class App {
   // Categorias do menu
   categorias = categorias;
+
+  // Diz se o menu está aberto no telemóvel
+  menuAberto = signal(false);
+
+  // Abre o menu se estiver fechado e fecha-o se estiver aberto
+  mudarMenu() {
+    this.menuAberto.update((aberto) => !aberto);
+  }
 
   // Sobe devagar até ao topo da página
   subir() {
