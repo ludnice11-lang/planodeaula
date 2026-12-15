@@ -9,6 +9,7 @@ import { EscolherTurma } from './escolher-turma/escolher-turma';
 import { EstudoDoMeio } from './estudo-do-meio/estudo-do-meio';
 import { Expressoes } from './expressoes/expressoes';
 import { Grupo } from './grupo/grupo';
+import { Ingles } from './ingles/ingles';
 import { Inicio } from './inicio/inicio';
 import { Jogos } from './jogos/jogos';
 import { Matematica } from './matematica/matematica';
@@ -39,6 +40,7 @@ export const routes: Routes = [
   { path: 'turma/:ano/atividade-fisica', component: AtividadeFisica },
   { path: 'turma/:ano/cidadania', component: Cidadania },
   { path: 'turma/:ano/moral-catolica', component: MoralCatolica },
+  { path: 'turma/:ano/ingles', component: Ingles },
   { path: 'turma/:ano/jogos', component: Jogos },
   { path: 'turma/:ano/jogos/sala-de-aula', component: SalaDeAula },
   { path: 'turma/:ano/jogos/ar-livre', component: ArLivre },

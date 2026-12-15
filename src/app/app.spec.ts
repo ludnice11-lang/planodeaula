@@ -423,4 +423,23 @@ describe('App', () => {
       expect(main?.textContent).toContain(exemplo);
     }
   });
+
+  // Cada ano tem 5 atividades de Inglês
+  it('should show the English activities of each year', async () => {
+    const fixture = TestBed.createComponent(App);
+    const main = (fixture.nativeElement as HTMLElement).querySelector('main');
+    const exemplos = [
+      'Rainbow hunt',
+      'Yummy or yucky?',
+      'Monster factory',
+      'The crazy café',
+      'Dream house tour',
+    ];
+    for (const [i, exemplo] of exemplos.entries()) {
+      await TestBed.inject(Router).navigateByUrl('/turma/' + (i + 1) + '/ingles');
+      await fixture.whenStable();
+      expect(main?.querySelectorAll('.jogo').length).toBe(5);
+      expect(main?.textContent).toContain(exemplo);
+    }
+  });
 });
