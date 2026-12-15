@@ -385,4 +385,23 @@ describe('App', () => {
       expect(main?.textContent).toContain(exemplo);
     }
   });
+
+  // Cada ano tem 5 atividades de Cidadania e Desenvolvimento
+  it('should show the citizenship activities of each year', async () => {
+    const fixture = TestBed.createComponent(App);
+    const main = (fixture.nativeElement as HTMLElement).querySelector('main');
+    const exemplos = [
+      'Semáforo das emoções',
+      'Preciso ou quero?',
+      'Assembleia de turma',
+      'Mediadores da paz',
+      'A ilha sem leis',
+    ];
+    for (const [i, exemplo] of exemplos.entries()) {
+      await TestBed.inject(Router).navigateByUrl('/turma/' + (i + 1) + '/cidadania');
+      await fixture.whenStable();
+      expect(main?.querySelectorAll('.jogo').length).toBe(5);
+      expect(main?.textContent).toContain(exemplo);
+    }
+  });
 });

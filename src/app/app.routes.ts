@@ -3,6 +3,7 @@ import { ArLivre } from './ar-livre/ar-livre';
 import { Artes } from './artes/artes';
 import { AtividadeFisica } from './atividade-fisica/atividade-fisica';
 import { categorias } from './categorias';
+import { Cidadania } from './cidadania/cidadania';
 import { EmBreve } from './em-breve/em-breve';
 import { EscolherTurma } from './escolher-turma/escolher-turma';
 import { EstudoDoMeio } from './estudo-do-meio/estudo-do-meio';
@@ -35,6 +36,7 @@ export const routes: Routes = [
   { path: 'turma/:ano/estudo-do-meio', component: EstudoDoMeio },
   { path: 'turma/:ano/portugues', component: Portugues },
   { path: 'turma/:ano/atividade-fisica', component: AtividadeFisica },
+  { path: 'turma/:ano/cidadania', component: Cidadania },
   { path: 'turma/:ano/jogos', component: Jogos },
   { path: 'turma/:ano/jogos/sala-de-aula', component: SalaDeAula },
   { path: 'turma/:ano/jogos/ar-livre', component: ArLivre },
