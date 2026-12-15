@@ -17,7 +17,16 @@
   <!-- Área principal -->
   <main class="conteudo">
     <h2>Bem-vindo!</h2>
-    <p>Ideias de aulas e jogos para o 1.º ciclo.</p>
+    <p>Ideias de aulas e jogos do 1.º ao 5.º ano.</p>
+
+    <!-- Lista de turmas -->
+    <h3>Escolhe a turma</h3>
+    <ul class="turmas">
+      @for (turma of turmas; track turma) {
+        <li>{{ turma }}</li>
+      }
+    </ul>
+
     <router-outlet />
   </main>
 </div>
