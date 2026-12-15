@@ -2,9 +2,9 @@
 .jogo {
   max-width: 700px;
   margin-bottom: 16px;
-  padding: 16px;
-  border-radius: 8px;
-  background-color: #fbe3b5;
+  padding: 24px;
+  border-radius: 24px;
+  background-color: white;
 }
 
 .jogo h3 {

@@ -13,6 +13,7 @@
 .topo h1 {
   margin: 0;
   font-size: 72px;
+  font-weight: 800;
   text-align: center;
 }
 
@@ -59,11 +60,28 @@
 }
 
 .menu li {
-  padding: 8px 0;
+  margin-bottom: 8px;
+  padding: 10px 16px;
+}
+
+/* Links do menu em forma de botão */
+.menu li:has(a) {
+  padding: 0;
 }
 
 .menu a {
-  color: #2f6f5e;
+  display: block;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background-color: white;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* Fica verde ao passar o rato */
+.menu a:hover {
+  background-color: #2f6f5e;
+  color: white;
 }
 
 /* Área principal: ocupa o resto do espaço */
