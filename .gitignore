@@ -42,3 +42,6 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
+
+# Fotografias originais, demasiado pesadas para o site
+/imagens-originais
