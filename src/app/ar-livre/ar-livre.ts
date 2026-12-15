@@ -232,6 +232,56 @@ export class ArLivre {
         'algo feito pelo ser humano',
       ],
     },
+
+    // 4.º ano
+    {
+      nome: 'Mapa do recreio',
+      ano: '4',
+      organizacao: 'Grupos de 3 ou 4',
+      material: 'Papel, lápis e um objeto pequeno por grupo',
+      objetivo: 'Desenvolver a orientação no espaço através da criação e da leitura de mapas.',
+      desenvolve: ['Leitura de mapas e legendas', 'Noção de distância e direção', 'Cooperação'],
+      passos: [
+        'Cada grupo desenha um mapa do recreio, com legenda.',
+        'Esconde o objeto e marca o lugar com um X.',
+        'Os grupos trocam os mapas e procuram os objetos.',
+        'No fim, contam o que ajudou ou confundiu no mapa.',
+      ],
+      professor: 'Define os limites e ensina os pontos cardeais (norte, sul, este e oeste).',
+    },
+    {
+      nome: 'Mãe da rua',
+      ano: '4',
+      organizacao: 'Todos juntos',
+      material: 'Giz',
+      objetivo: 'Desenvolver o equilíbrio, a agilidade e a tomada de decisão em movimento.',
+      desenvolve: ['Equilíbrio e força nas pernas', 'Agilidade', 'Respeito pelas regras'],
+      passos: [
+        'O professor marca dois "passeios", com uma "rua" no meio.',
+        'Uma criança é a "mãe da rua" e fica no meio.',
+        'As outras atravessam a saltar ao pé-coxinho, e a mãe tenta tocar-lhes, também ao pé-coxinho.',
+        'Quem for tocado passa a ajudar na rua.',
+        'O último a ser apanhado começa a ronda seguinte.',
+      ],
+      professor: 'Permite trocar de pé e escolhe um piso plano.',
+    },
+    {
+      nome: 'Jogo do elástico',
+      ano: '4',
+      organizacao: 'Grupos de 4 ou 5',
+      material: 'Um elástico de uns 4 metros por grupo, com as pontas atadas',
+      objetivo:
+        'Desenvolver a coordenação e a memória de sequências, valorizando uma brincadeira tradicional.',
+      desenvolve: ['Coordenação e ritmo', 'Memória', 'Criatividade e persistência'],
+      passos: [
+        'Duas crianças esticam o elástico com os tornozelos.',
+        'Uma terceira faz a sequência: dentro, fora, em cima, fora.',
+        'Se acertar, o elástico sobe um pouco, no máximo até aos joelhos.',
+        'Se errar, passa a vez.',
+        'Depois, cada grupo cria uma sequência e ensina-a a outro.',
+      ],
+      professor: 'Vai trocando quem segura o elástico e incentiva todos a participar.',
+    },
   ];
 
   // Só os jogos do ano escolhido, ou todos se não houver ano
