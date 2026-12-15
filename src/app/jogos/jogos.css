@@ -1,0 +1,18 @@
+/* Cartões dos tipos de jogos */
+.tipos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.tipos li {
+  padding: 16px;
+  border-radius: 8px;
+  background-color: #fbe3b5;
+}
+
+.tipos h3 {
+  margin-top: 0;
+}

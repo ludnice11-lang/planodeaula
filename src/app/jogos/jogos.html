@@ -1,2 +1,12 @@
 <h2>Jogos</h2>
-<p>Em breve, jogos para todas as turmas.</p>
+<p>Escolhe o tipo de jogo.</p>
+
+<!-- Lista de tipos de jogos -->
+<ul class="tipos">
+  @for (tipo of tipos; track tipo.nome) {
+    <li>
+      <h3>{{ tipo.nome }}</h3>
+      <p>{{ tipo.descricao }}</p>
+    </li>
+  }
+</ul>
