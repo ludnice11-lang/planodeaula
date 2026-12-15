@@ -256,6 +256,68 @@ export class SalaDeAula {
       tituloExemplos: 'Outros temas',
       exemplos: ['gato ou cão', 'livro ou filme', 'verão ou inverno'],
     },
+
+    // 4.º ano
+    {
+      nome: 'Número secreto',
+      ano: '4',
+      organizacao: 'Duas equipas',
+      material: 'Quadro e papel',
+      objetivo:
+        'Aprofundar o conhecimento dos números, usando comparação, múltiplos e valor de cada algarismo.',
+      desenvolve: [
+        'Raciocínio lógico',
+        'Noção de par, ímpar e múltiplo',
+        'Formulação de perguntas',
+      ],
+      passos: [
+        'O professor escreve em segredo um número de 1 a 1000.',
+        'As equipas fazem, à vez, perguntas de "sim" ou "não": "É maior do que 500?", "É par?", "É múltiplo de 5?"',
+        'O professor anota as pistas no quadro.',
+        'Na sua vez, a equipa pode arriscar um palpite em vez de perguntar.',
+        'Quem acertar ganha 1 ponto e escolhe o número seguinte.',
+      ],
+      professor: 'Confirma as respostas e pergunta: "Que números já podemos eliminar?"',
+    },
+    {
+      nome: 'Dicionário maluco',
+      ano: '4',
+      organizacao: 'Grupos de 4 ou 5',
+      material: 'Dicionário, papel e lápis',
+      objetivo: 'Ampliar o vocabulário e desenvolver a escrita de definições claras.',
+      desenvolve: ['Produção de texto', 'Uso do dicionário', 'Criatividade e trabalho em grupo'],
+      passos: [
+        'O professor escreve no quadro uma palavra pouco conhecida.',
+        'Cada grupo inventa um significado que pareça verdadeiro e entrega-o por escrito.',
+        'O professor lê todos, misturados com o verdadeiro.',
+        'Cada grupo vota num, sem escolher o seu.',
+        'Acertar vale 2 pontos. Cada voto recebido na sua invenção vale 1.',
+      ],
+      professor: 'No fim, pede uma frase com a palavra.',
+      tituloExemplos: 'Palavras',
+      exemplos: ['alfarrábio (livro antigo)', 'quimera (sonho impossível)', 'balbúrdia (confusão)'],
+    },
+    {
+      nome: 'Mímica do conhecimento',
+      ano: '4',
+      organizacao: 'Duas equipas',
+      material: 'Cartões com palavras das disciplinas',
+      objetivo: 'Rever conteúdos através da expressão corporal e da explicação oral.',
+      desenvolve: [
+        'Expressão corporal',
+        'Memória e revisão de conteúdos',
+        'Síntese (explicar em poucas palavras)',
+      ],
+      passos: [
+        'Uma criança tira um cartão à sorte e representa a palavra sem falar.',
+        'A equipa tem 1 minuto para adivinhar e ganhar 1 ponto.',
+        'Para ganhar mais 1, alguém da equipa explica o que a palavra significa.',
+        'As equipas jogam à vez.',
+      ],
+      professor: 'Escolhe palavras já estudadas e completa as explicações.',
+      tituloExemplos: 'Palavras',
+      exemplos: ['vulcão', 'chuva', 'coração', 'fotossíntese', 'rio', 'planeta', 'agricultor'],
+    },
   ];
 
   // Só os jogos do ano escolhido, ou todos se não houver ano
