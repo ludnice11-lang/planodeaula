@@ -5,5 +5,11 @@
 
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
+  background-color: #f7efe6;
+  color: #461e09;
+  font-family: Nunito, Arial, sans-serif;
+}
+
+a {
+  color: #2f6f5e;
 }
