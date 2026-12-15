@@ -288,6 +288,60 @@ export class Grupo {
       tituloExemplos: 'Exemplo',
       exemplos: ['1/2 + 1/4 + 1/4 = 1 inteiro'],
     },
+
+    // 5.º ano
+    {
+      nome: 'Jogo do galo gigante',
+      ano: '5',
+      organizacao: 'Duas equipas',
+      material: 'Giz e 4 coletes ou objetos por equipa, de uma cor diferente para cada uma',
+      objetivo:
+        'Unir velocidade e estratégia, levando a criança a decidir rápido a favor da equipa.',
+      desenvolve: ['Raciocínio sob pressão', 'Agilidade', 'Observação e cooperação'],
+      passos: [
+        'O professor desenha um jogo do galo no chão, a uns 8 metros das equipas.',
+        'Uma criança de cada equipa corre e coloca um objeto numa casa.',
+        'Volta e toca na mão da seguinte, que já pode sair.',
+        'Quando os 4 objetos da equipa estiverem no chão, os seguintes mudam um deles de lugar.',
+        'A primeira equipa a fazer uma linha de 3 ganha 1 ponto.',
+      ],
+      professor: 'Controla as saídas e não deixa mexer nos objetos adversários.',
+    },
+    {
+      nome: 'Voleibol de lençol',
+      ano: '5',
+      organizacao: 'Duas equipas',
+      material: 'Lençóis ou toalhas, uma bola leve e uma corda ou rede',
+      objetivo:
+        'Desenvolver a coordenação coletiva, mostrando que o resultado depende da sintonia do grupo.',
+      desenvolve: ['Movimento sincronizado', 'Comunicação', 'Noção de força e direção'],
+      passos: [
+        'O professor estica a corda entre os dois campos.',
+        'Cada equipa, em grupos de 4, segura um lençol pelas pontas.',
+        'O grupo lança a bola com o lençol por cima da corda.',
+        'A outra equipa tem de a agarrar com o seu lençol.',
+        'Se a bola cair no chão, é 1 ponto para quem lançou. Se sair do campo, o ponto é da outra equipa.',
+      ],
+      professor:
+        'Muda os grupos a cada 5 pontos e incentiva a combinar sinais, como "1, 2, 3, já!".',
+    },
+    {
+      nome: 'Campo minado',
+      ano: '5',
+      organizacao: 'Duas equipas',
+      material: 'Giz e, para o professor, um papel com os caminhos secretos',
+      objetivo: 'Desenvolver a memória e a cooperação, usando o erro como informação para avançar.',
+      desenvolve: ['Memória visual', 'Atenção e comunicação', 'Aprendizagem com os erros'],
+      passos: [
+        'O professor desenha duas grelhas iguais de 4 × 5 quadrados, uma por equipa.',
+        'Tem, em papel, um caminho secreto para cada grelha.',
+        'Uma criança de cada vez avança, um quadrado de cada vez.',
+        'Se pisar fora do caminho, o professor diz "Bum!", e ela volta para o fim da fila.',
+        'A equipa precisa de memorizar os acertos e os erros.',
+        'Vence a primeira a completar a travessia.',
+      ],
+      professor: 'Pede a um ajudante que controle a outra grelha e não permite anotações.',
+    },
   ];
 
   // Só os jogos do ano escolhido, ou todos se não houver ano
