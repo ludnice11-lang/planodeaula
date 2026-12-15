@@ -13,6 +13,7 @@ export class SalaDeAula {
 
   // Todos os jogos de sala de aula
   jogos: Jogo[] = [
+    // 1.º ano
     {
       nome: 'Que bicho sou eu?',
       ano: '1',
@@ -115,20 +116,128 @@ export class SalaDeAula {
         '2 + 2 é igual a 5. (mentira)',
       ],
     },
+
+    // 2.º ano
+    {
+      nome: 'Forca do foguetão',
+      ano: '2',
+      organizacao: 'Duas equipas',
+      material: 'Quadro e giz ou marcador',
+      objetivo:
+        'Consolidar a aprendizagem da leitura e da escrita, levando a criança a relacionar letras e sons e a refletir sobre a escrita das palavras.',
+      desenvolve: [
+        'Leitura e ortografia (escrita correta)',
+        'Vocabulário',
+        'Raciocínio lógico',
+        'Trabalho em equipa',
+      ],
+      passos: [
+        'O professor pensa numa palavra e faz um tracinho para cada letra.',
+        'As equipas jogam à vez e dizem uma letra de cada vez.',
+        'Se a letra existir, o professor escreve-a no lugar. Se não, desenha uma parte do foguetão.',
+        'A equipa pode tentar adivinhar a palavra na sua vez. Cada acerto vale 1 ponto.',
+        'Se o foguetão ficar completo (6 partes), ele "descola" e ninguém pontua.',
+      ],
+      professor: 'Dá uma pista sobre o tema e, no fim, pede uma frase com a palavra.',
+      tituloExemplos: 'Palavras',
+      exemplos: [
+        'escola',
+        'cavalo',
+        'chuva',
+        'janela',
+        'coelho',
+        'abelha',
+        'galinha',
+        'planeta',
+      ],
+    },
+    {
+      nome: 'Bingo da matemática',
+      ano: '2',
+      organizacao: 'Individual ou a pares',
+      material: 'Papel, lápis e contas preparadas pelo professor',
+      objetivo:
+        'Exercitar a adição e a subtração, incentivando o cálculo mental e diferentes formas de resolver.',
+      desenvolve: [
+        'Cálculo mental',
+        'Reconhecimento dos números',
+        'Atenção e concentração',
+        'Autonomia',
+      ],
+      passos: [
+        'Cada criança desenha um cartão com 6 espaços e escreve 6 números diferentes, de 1 a 20.',
+        'O professor tira uma conta à sorte e escreve-a no quadro, como 8 + 5.',
+        'As crianças resolvem e marcam o resultado, se o tiverem.',
+        'Quem completar o cartão diz "Bingo!", e a turma confirma em conjunto.',
+      ],
+      professor:
+        'Prepara uma conta para cada resultado de 1 a 20, sem repetir, e pergunta: "Como pensaste?"',
+      tituloExemplos: 'Contas',
+      exemplos: ['6 + 6', '9 + 4', '10 + 7', '15 − 5', '12 − 4', '20 − 2'],
+    },
+    {
+      nome: 'História maluca',
+      ano: '2',
+      organizacao: 'Em círculo',
+      material: 'Papéis com palavras e um saquinho',
+      objetivo:
+        'Desenvolver a leitura, a oralidade e a produção de texto, levando a criança a criar uma narrativa com princípio, meio e fim.',
+      desenvolve: [
+        'Criatividade e imaginação',
+        'Leitura em voz alta e expressão oral',
+        'Escuta e memória',
+        'Sequência de ideias',
+      ],
+      passos: [
+        'Com as cadeiras em círculo, o professor começa: "Era uma vez um dragão que tinha medo de..."',
+        'Uma criança tira uma palavra à sorte, lê-a em voz alta e continua a história com ela.',
+        'O saquinho passa para o seguinte, até todos participarem.',
+        'A última criança inventa o final.',
+        'Depois, cada uma desenha a parte preferida e escreve uma frase sobre ela.',
+      ],
+      professor: 'Relembra a história quando for preciso e ajuda com perguntas quem bloquear.',
+      tituloExemplos: 'Palavras',
+      exemplos: [
+        'castelo',
+        'gelado',
+        'chave',
+        'tempestade',
+        'robô',
+        'floresta',
+        'sapato',
+        'segredo',
+      ],
+    },
   ];
 
   // Só os jogos do ano escolhido, ou todos se não houver ano
   jogosDoAno = computed(() => this.jogos.filter((jogo) => !this.ano() || jogo.ano === this.ano()));
 
-  // Objetivo geral para o plano de aula
-  objetivoGeral =
-    'Promover a aprendizagem de forma lúdica (a brincar), favorecendo a linguagem oral, o raciocínio, a socialização e a participação de todos os alunos, com a mediação do professor.';
-
-  // Dicas para o professor
-  dicas = [
-    'Jogar durante 10 a 15 minutos e parar enquanto ainda está divertido.',
-    'Fazer uma ronda de teste antes de começar a contar.',
-    'Deixar a criança tímida chamar um amigo para ajudar.',
-    'Terminar com palmas para todos, sem destacar quem perdeu.',
+  // Objetivo geral e dicas de cada ano
+  notas = [
+    {
+      ano: '1',
+      objetivoGeral:
+        'Promover a aprendizagem de forma lúdica (a brincar), favorecendo a linguagem oral, o raciocínio, a socialização e a participação de todos os alunos, com a mediação do professor.',
+      dicas: [
+        'Jogar durante 10 a 15 minutos e parar enquanto ainda está divertido.',
+        'Fazer uma ronda de teste antes de começar a contar.',
+        'Deixar a criança tímida chamar um amigo para ajudar.',
+        'Terminar com palmas para todos, sem destacar quem perdeu.',
+      ],
+    },
+    {
+      ano: '2',
+      objetivoGeral:
+        'Consolidar a leitura, a escrita e o cálculo de forma lúdica, estimulando o raciocínio, a criatividade e a cooperação, com a mediação do professor.',
+      dicas: [
+        'Tempo: jogar durante 15 a 20 minutos.',
+        'Pares: juntar quem lê com facilidade com quem ainda precisa de apoio.',
+        'Desafio: usar palavras maiores ou contas até 50, se estiver fácil.',
+      ],
+    },
   ];
+
+  // Só as notas do ano escolhido, ou todas se não houver ano
+  notasDoAno = computed(() => this.notas.filter((nota) => !this.ano() || nota.ano === this.ano()));
 }
