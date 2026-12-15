@@ -259,4 +259,16 @@ describe('App', () => {
     expect(main?.textContent).toContain('Dicas para o 5.º ano');
     expect(main?.textContent).not.toContain('Dicas para o 4.º ano');
   });
+
+  // O botão Início volta à página de boas-vindas
+  it('should go back to the home page', async () => {
+    const fixture = TestBed.createComponent(App);
+    await TestBed.inject(Router).navigateByUrl('/turma/1/jogos');
+    await fixture.whenStable();
+    const compiled = fixture.nativeElement as HTMLElement;
+    compiled.querySelector<HTMLAnchorElement>('.menu a[href="/"]')?.click();
+    await fixture.whenStable();
+    expect(TestBed.inject(Router).url).toBe('/');
+    expect(compiled.querySelector('main h2')?.textContent).toBe('Bem-vindo!');
+  });
 });
