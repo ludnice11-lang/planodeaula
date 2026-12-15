@@ -140,16 +140,7 @@ export class SalaDeAula {
       ],
       professor: 'Dá uma pista sobre o tema e, no fim, pede uma frase com a palavra.',
       tituloExemplos: 'Palavras',
-      exemplos: [
-        'escola',
-        'cavalo',
-        'chuva',
-        'janela',
-        'coelho',
-        'abelha',
-        'galinha',
-        'planeta',
-      ],
+      exemplos: ['escola', 'cavalo', 'chuva', 'janela', 'coelho', 'abelha', 'galinha', 'planeta'],
     },
     {
       nome: 'Bingo da matemática',
@@ -207,6 +198,63 @@ export class SalaDeAula {
         'sapato',
         'segredo',
       ],
+    },
+
+    // 3.º ano
+    {
+      nome: 'Stop',
+      ano: '3',
+      organizacao: 'Individual ou a pares',
+      material: 'Papel, lápis e quadro',
+      objetivo: 'Ampliar o vocabulário e reforçar a escrita correta das palavras.',
+      desenvolve: [
+        'Ortografia e vocabulário',
+        'Classificação por categorias',
+        'Memória e rapidez de pensamento',
+      ],
+      passos: [
+        'Cada criança faz uma tabela com 5 colunas: nome, animal, fruta ou comida, objeto e lugar.',
+        'O professor tira uma letra à sorte.',
+        'Todos escrevem uma palavra por coluna com essa letra.',
+        'Quem terminar diz "Stop!", e os outros têm mais 10 segundos.',
+        'Uma palavra única vale 10 pontos. Uma repetida vale 5.',
+      ],
+      professor: 'Evita letras difíceis (K, W, X, Y) e corrige a ortografia no quadro.',
+    },
+    {
+      nome: 'Eu tenho, quem tem?',
+      ano: '3',
+      organizacao: 'Em círculo',
+      material: 'Um cartão por criança, com um número e uma pergunta',
+      objetivo: 'Exercitar a multiplicação e o cálculo mental de forma coletiva.',
+      desenvolve: ['Tabuada', 'Atenção e escuta', 'Leitura em voz alta', 'Cooperação'],
+      passos: [
+        'Uma criança lê o seu cartão: "Eu tenho 12. Quem tem 3 × 5?"',
+        'Quem tem o resultado responde: "Eu tenho 15. Quem tem 2 × 4?"',
+        'O jogo continua até voltar à primeira criança.',
+        'Na segunda ronda, a turma tenta bater o próprio tempo.',
+      ],
+      professor:
+        'Prepara os cartões em sequência, sem repetir resultados. A última pergunta deve levar ao primeiro cartão.',
+    },
+    {
+      nome: 'Debate divertido',
+      ano: '3',
+      organizacao: 'Turma dividida ao meio',
+      material: 'Quadro',
+      objetivo:
+        'Desenvolver a argumentação oral, levando a criança a defender ideias e a considerar outros pontos de vista.',
+      desenvolve: ['Expressão oral e argumentação', 'Escuta e respeito', 'Organização de ideias'],
+      passos: [
+        'O professor propõe um tema: "O que é melhor: praia ou campo?"',
+        'Cada metade defende um lado e tem 3 minutos para pensar nos motivos.',
+        'As equipas falam à vez, com uma criança a falar de cada vez.',
+        'Cada motivo bem explicado vale 1 ponto.',
+        'Depois, as equipas trocam de lado.',
+      ],
+      professor: 'Controla o tempo, anota os motivos e garante o respeito.',
+      tituloExemplos: 'Outros temas',
+      exemplos: ['gato ou cão', 'livro ou filme', 'verão ou inverno'],
     },
   ];
 
