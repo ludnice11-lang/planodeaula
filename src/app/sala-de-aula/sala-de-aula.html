@@ -13,6 +13,7 @@
     <p><strong>Turma:</strong> {{ jogo.ano }}.º ano</p>
     <p><strong>Organização:</strong> {{ jogo.organizacao }}</p>
     <p><strong>Material:</strong> {{ jogo.material }}</p>
+    <p><strong>Objetivo pedagógico:</strong> {{ jogo.objetivo }}</p>
 
     <h4>Como jogar</h4>
     <ol>
@@ -20,6 +21,13 @@
         <li>{{ passo }}</li>
       }
     </ol>
+
+    <h4>O que desenvolve</h4>
+    <ul>
+      @for (item of jogo.desenvolve; track item) {
+        <li>{{ item }}</li>
+      }
+    </ul>
 
     <!-- Só aparece se o jogo tiver esta nota -->
     @if (jogo.professor) {
@@ -40,6 +48,7 @@
 <!-- Dicas: não aparecem nas turmas do 2.º ao 5.º ano -->
 @if (!ano() || ano() === '1') {
   <h3>Dicas para o 1.º ano</h3>
+  <p><strong>Objetivo geral:</strong> {{ objetivoGeral }}</p>
   <ul>
     @for (dica of dicas; track dica) {
       <li>{{ dica }}</li>

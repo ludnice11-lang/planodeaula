@@ -18,6 +18,15 @@ export class SalaDeAula {
       ano: '1',
       organizacao: 'Em círculo',
       material: 'Desenhos ou figuras de animais',
+      objetivo:
+        'Desenvolver a linguagem oral e o raciocínio lógico, levando a criança a descrever características dos animais e a relacionar informações para chegar a uma resposta.',
+      desenvolve: [
+        'Expressão oral e vocabulário',
+        'Escuta atenta',
+        'Memória e associação de ideias',
+        'Conhecimento sobre os animais (onde vivem, sons, tamanho)',
+        'Respeito pela vez de falar',
+      ],
       passos: [
         'Uma criança senta-se no centro, de costas para o quadro.',
         'O professor cola a figura de um animal no quadro, e só a turma a vê.',
@@ -44,6 +53,15 @@ export class SalaDeAula {
       ano: '1',
       organizacao: 'Duas equipas',
       material: 'Quadro e giz ou marcador',
+      objetivo:
+        'Estimular a criatividade e a comunicação através do desenho, apoiando a aprendizagem da leitura e da escrita com a leitura em conjunto das palavras e a divisão em sílabas.',
+      desenvolve: [
+        'Motricidade fina (movimentos pequenos e precisos das mãos)',
+        'Criatividade e imaginação',
+        'Consciência fonológica (perceber os sons e as sílabas das palavras)',
+        'Relação entre imagem, fala e escrita',
+        'Trabalho em equipa e cooperação',
+      ],
       passos: [
         'O professor diz uma palavra ao ouvido de uma criança.',
         'Ela desenha no quadro, sem falar.',
@@ -72,6 +90,15 @@ export class SalaDeAula {
       ano: '1',
       organizacao: 'Em círculo',
       material: 'Nenhum',
+      objetivo:
+        'Desenvolver o pensamento crítico e a argumentação, incentivando a criança a analisar uma informação, tomar uma decisão e explicar a sua resposta.',
+      desenvolve: [
+        'Atenção e compreensão oral',
+        'Raciocínio lógico',
+        'Argumentação (explicar o porquê da resposta)',
+        'Revisão de conhecimentos de Estudo do Meio, de Matemática e do dia a dia',
+        'Autoconfiança para falar em público e respeito pela opinião dos colegas',
+      ],
       passos: [
         'O professor diz uma frase.',
         'Se for verdade, as crianças põem o polegar para cima. Se for mentira, põem o polegar para baixo.',
@@ -92,6 +119,10 @@ export class SalaDeAula {
 
   // Só os jogos do ano escolhido, ou todos se não houver ano
   jogosDoAno = computed(() => this.jogos.filter((jogo) => !this.ano() || jogo.ano === this.ano()));
+
+  // Objetivo geral para o plano de aula
+  objetivoGeral =
+    'Promover a aprendizagem de forma lúdica (a brincar), favorecendo a linguagem oral, o raciocínio, a socialização e a participação de todos os alunos, com a mediação do professor.';
 
   // Dicas para o professor
   dicas = [
