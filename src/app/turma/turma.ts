@@ -1,5 +1,6 @@
 import { Component, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { categorias } from '../categorias';
 
 @Component({
   imports: [RouterLink],
@@ -10,4 +11,7 @@ import { RouterLink } from '@angular/router';
 export class Turma {
   // Ano que vem do endereço, por exemplo /turma/1
   ano = input<string>();
+
+  // Botões que aparecem na página
+  categorias = categorias;
 }

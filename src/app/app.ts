@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { RouterLink, RouterOutlet } from '@angular/router';
+import { categorias } from './categorias';
 
 @Component({
   imports: [RouterLink, RouterOutlet],
@@ -7,4 +8,7 @@ import { RouterLink, RouterOutlet } from '@angular/router';
   styleUrl: './app.css',
   templateUrl: './app.html',
 })
-export class App {}
+export class App {
+  // Categorias do menu
+  categorias = categorias;
+}

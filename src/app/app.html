@@ -9,9 +9,11 @@
   <nav class="menu" aria-label="Categorias">
     <h2>Categorias</h2>
     <ul>
-      <li><a routerLink="/expressoes">Expressões Dramáticas</a></li>
-      <li><a routerLink="/artes">Artes</a></li>
-      <li><a routerLink="/jogos">Jogos</a></li>
+      @for (categoria of categorias; track categoria.endereco) {
+        <li>
+          <a [routerLink]="['/', categoria.endereco]">{{ categoria.nome }}</a>
+        </li>
+      }
     </ul>
   </nav>
 

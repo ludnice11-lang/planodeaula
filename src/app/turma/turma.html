@@ -4,7 +4,9 @@
 
 <!-- Categorias desta turma -->
 <ul class="categorias">
-  <li><a routerLink="expressoes">Expressões Dramáticas</a></li>
-  <li><a routerLink="artes">Artes</a></li>
-  <li><a routerLink="jogos">Jogos</a></li>
+  @for (categoria of categorias; track categoria.endereco) {
+    <li>
+      <a [routerLink]="categoria.endereco">{{ categoria.nome }}</a>
+    </li>
+  }
 </ul>
