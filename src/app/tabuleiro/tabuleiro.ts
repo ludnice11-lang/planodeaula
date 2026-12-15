@@ -260,6 +260,64 @@ export class Tabuleiro {
         'Perguntar: "Onde vai cair a última semente?"',
       ],
     },
+
+    // 5.º ano
+    {
+      nome: 'Catan',
+      ano: '5',
+      organizacao: 'De 3 a 4 jogadores',
+      material: 'Jogo Catan',
+      descricao: 'Os jogadores juntam e trocam recursos para construir estradas e aldeias.',
+      objetivo: 'Desenvolver o planeamento e a negociação, introduzindo a noção de probabilidade.',
+      desenvolve: [
+        'Matemática: noção de probabilidade (a possibilidade de algo acontecer)',
+        'Raciocínio lógico: planear com poucos recursos',
+        'Socioemocional: negociar e fazer trocas justas',
+      ],
+      tituloExemplos: 'Dicas para trabalhar',
+      exemplos: [
+        'Lançar dois dados 30 vezes e anotar as somas. Com dois dados, o 7 é a soma com mais probabilidade de sair.',
+        'Perguntar: "Porque é que essa troca é boa para os dois?"',
+      ],
+    },
+    {
+      nome: 'Ticket to Ride',
+      ano: '5',
+      organizacao: 'De 2 a 5 jogadores',
+      material: 'Jogo Ticket to Ride e um mapa real',
+      descricao:
+        'Os jogadores juntam cartas para construir rotas de comboio entre cidades de um mapa.',
+      objetivo: 'Desenvolver a leitura de mapas e o planeamento de percursos.',
+      desenvolve: [
+        'Geografia: leitura de mapas e localização de cidades',
+        'Matemática: contagem e soma de pontos',
+        'Raciocínio lógico: escolher rotas e ter um plano B',
+      ],
+      tituloExemplos: 'Dicas para trabalhar',
+      exemplos: [
+        'Procurar as cidades do jogo num mapa real.',
+        'Cada criança pesquisa uma cidade e apresenta 3 curiosidades.',
+      ],
+    },
+    {
+      nome: 'Código Secreto (Codenames)',
+      ano: '5',
+      organizacao: 'Em equipas, a partir de 4 jogadores',
+      material: 'Jogo Código Secreto ou cartões com palavras da matéria',
+      descricao:
+        'Em equipas, um jogador dá uma pista de uma só palavra para ligar várias palavras da mesa.',
+      objetivo: 'Ampliar o vocabulário e a capacidade de relacionar significados.',
+      desenvolve: [
+        'Português: vocabulário, sinónimos e sentidos das palavras',
+        'Raciocínio lógico: encontrar ligações entre ideias',
+        'Trabalho em equipa: discutir antes de decidir',
+      ],
+      tituloExemplos: 'Dicas para trabalhar',
+      exemplos: [
+        'Fazer uma versão com palavras da matéria, adequadas à idade.',
+        'Perguntar: "Que ligação viste entre essas palavras?"',
+      ],
+    },
   ];
 
   // Só os jogos do ano escolhido, ou todos se não houver ano
