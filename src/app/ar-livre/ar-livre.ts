@@ -8,7 +8,7 @@ import { CartaoJogo, Jogo } from '../cartao-jogo/cartao-jogo';
   templateUrl: './ar-livre.html',
 })
 export class ArLivre {
-  // Ano que vem do endereço (vazio em /jogos/ar-livre)
+  // Ano que vem do endereço
   ano = input<string>();
 
   // Todos os jogos ao ar livre
@@ -341,8 +341,8 @@ export class ArLivre {
     },
   ];
 
-  // Só os jogos do ano escolhido, ou todos se não houver ano
-  jogosDoAno = computed(() => this.jogos.filter((jogo) => !this.ano() || jogo.ano === this.ano()));
+  // Só os jogos do ano escolhido
+  jogosDoAno = computed(() => this.jogos.filter((jogo) => jogo.ano === this.ano()));
 
   // Objetivo geral e dicas de cada ano
   notas = [
@@ -370,6 +370,6 @@ export class ArLivre {
     },
   ];
 
-  // Só as notas do ano escolhido, ou todas se não houver ano
-  notasDoAno = computed(() => this.notas.filter((nota) => !this.ano() || nota.ano === this.ano()));
+  // Só as notas do ano escolhido
+  notasDoAno = computed(() => this.notas.filter((nota) => nota.ano === this.ano()));
 }

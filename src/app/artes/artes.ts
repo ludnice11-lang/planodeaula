@@ -9,7 +9,7 @@ import { RouterLink } from '@angular/router';
   templateUrl: './artes.html',
 })
 export class Artes {
-  // Ano que vem do endereço (vazio em /artes)
+  // Ano que vem do endereço
   ano = input<string>();
 
   // Atividades que aparecem na página

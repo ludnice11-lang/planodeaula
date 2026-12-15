@@ -8,7 +8,7 @@ import { RouterLink } from '@angular/router';
   templateUrl: './jogos.html',
 })
 export class Jogos {
-  // Ano que vem do endereço (vazio em /jogos)
+  // Ano que vem do endereço
   ano = input<string>();
 
   // Tipos de jogos que aparecem na página

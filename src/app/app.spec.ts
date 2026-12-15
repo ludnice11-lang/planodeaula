@@ -25,32 +25,27 @@ describe('App', () => {
     expect(compiled.querySelector('h1')?.textContent).toContain('Planos de Aula');
   });
 
-  // Abre a página de Jogos pelo link do menu
-  it('should open the Jogos page', async () => {
+  // Cada categoria do menu pede a turma e depois abre a categoria nessa turma
+  it('should ask for the year after choosing a category', async () => {
     const fixture = TestBed.createComponent(App);
     await fixture.whenStable();
     const compiled = fixture.nativeElement as HTMLElement;
-    compiled.querySelector<HTMLAnchorElement>('.menu a[href="/jogos"]')?.click();
-    await fixture.whenStable();
-    expect(TestBed.inject(Router).url).toBe('/jogos');
-    expect(compiled.querySelector('main h2')?.textContent).toBe('Jogos');
-  });
+    const categorias = [
+      ['expressoes', 'Expressões Dramáticas'],
+      ['artes', 'Artes'],
+      ['jogos', 'Jogos'],
+    ];
+    for (const [endereco, titulo] of categorias) {
+      compiled.querySelector<HTMLAnchorElement>('.menu a[href="/' + endereco + '"]')?.click();
+      await fixture.whenStable();
+      expect(compiled.querySelector('main h2')?.textContent).toBe(titulo);
+      expect(compiled.querySelectorAll('.turmas a').length).toBe(5);
 
-  // Abre os jogos de sala de aula pelo cartão
-  it('should open the classroom games', async () => {
-    const fixture = TestBed.createComponent(App);
-    await TestBed.inject(Router).navigateByUrl('/jogos');
-    await fixture.whenStable();
-    const compiled = fixture.nativeElement as HTMLElement;
-    compiled.querySelector<HTMLAnchorElement>('.tipos a')?.click();
-    await fixture.whenStable();
-    expect(TestBed.inject(Router).url).toBe('/jogos/sala-de-aula');
-    expect(compiled.querySelectorAll('.jogo').length).toBe(15);
-
-    // O link de voltar regressa à página de Jogos
-    compiled.querySelector<HTMLAnchorElement>('main a')?.click();
-    await fixture.whenStable();
-    expect(TestBed.inject(Router).url).toBe('/jogos');
+      compiled.querySelectorAll<HTMLAnchorElement>('.turmas a')[1].click();
+      await fixture.whenStable();
+      expect(TestBed.inject(Router).url).toBe('/turma/2/' + endereco);
+      expect(compiled.querySelector('main h2')?.textContent).toBe(titulo + ' do 2.º ano');
+    }
   });
 
   // Vai do início até aos jogos do 1.º ano
@@ -124,22 +119,17 @@ describe('App', () => {
     expect(compiled.querySelector('main')?.textContent).not.toContain('Como jogar');
   });
 
-  // Abre Artes pelo menu e pela turma
+  // Abre Artes pela turma
   it('should open the Artes page', async () => {
     const fixture = TestBed.createComponent(App);
-    await fixture.whenStable();
     const compiled = fixture.nativeElement as HTMLElement;
-    compiled.querySelector<HTMLAnchorElement>('.menu a[href="/artes"]')?.click();
-    await fixture.whenStable();
-    expect(compiled.querySelector('main h2')?.textContent).toBe('Artes');
-    expect(compiled.querySelector('main')?.textContent).toContain('Constrói o teu próprio jogo');
-
     await TestBed.inject(Router).navigateByUrl('/turma/1');
     await fixture.whenStable();
     compiled.querySelector<HTMLAnchorElement>('.categorias a[href$="artes"]')?.click();
     await fixture.whenStable();
     expect(TestBed.inject(Router).url).toBe('/turma/1/artes');
     expect(compiled.querySelector('main h2')?.textContent).toBe('Artes do 1.º ano');
+    expect(compiled.querySelector('main')?.textContent).toContain('Constrói o teu próprio jogo');
   });
 
   // O 2.º ano mostra só os seus jogos e as suas dicas

@@ -21,11 +21,3 @@
 .categorias a:hover {
   background-color: #461e09;
 }
-
-/* Categoria que ainda não tem página */
-.categorias span {
-  display: block;
-  padding: 14px 28px;
-  border-radius: 999px;
-  background-color: #eadccb;
-}

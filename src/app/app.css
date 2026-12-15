@@ -61,14 +61,9 @@
 
 .menu li {
   margin-bottom: 8px;
-  padding: 10px 16px;
 }
 
 /* Links do menu em forma de botão */
-.menu li:has(a) {
-  padding: 0;
-}
-
 .menu a {
   display: block;
   padding: 10px 16px;

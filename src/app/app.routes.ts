@@ -1,6 +1,8 @@
 import { Routes } from '@angular/router';
 import { ArLivre } from './ar-livre/ar-livre';
 import { Artes } from './artes/artes';
+import { EscolherTurma } from './escolher-turma/escolher-turma';
+import { Expressoes } from './expressoes/expressoes';
 import { Grupo } from './grupo/grupo';
 import { Inicio } from './inicio/inicio';
 import { Jogos } from './jogos/jogos';
@@ -11,15 +13,19 @@ import { Turma } from './turma/turma';
 // Liga cada endereço à sua página
 export const routes: Routes = [
   { path: '', component: Inicio },
-  { path: 'artes', component: Artes },
-  { path: 'jogos', component: Jogos },
-  { path: 'jogos/sala-de-aula', component: SalaDeAula },
-  { path: 'jogos/ar-livre', component: ArLivre },
-  { path: 'jogos/grupo', component: Grupo },
-  { path: 'jogos/tabuleiro', component: Tabuleiro },
+
+  // Categorias do menu: primeiro escolhe-se a turma
+  {
+    path: 'expressoes',
+    component: EscolherTurma,
+    data: { titulo: 'Expressões Dramáticas', categoria: 'expressoes' },
+  },
+  { path: 'artes', component: EscolherTurma, data: { titulo: 'Artes', categoria: 'artes' } },
+  { path: 'jogos', component: EscolherTurma, data: { titulo: 'Jogos', categoria: 'jogos' } },
 
   // :ano muda conforme a turma escolhida
   { path: 'turma/:ano', component: Turma },
+  { path: 'turma/:ano/expressoes', component: Expressoes },
   { path: 'turma/:ano/artes', component: Artes },
   { path: 'turma/:ano/jogos', component: Jogos },
   { path: 'turma/:ano/jogos/sala-de-aula', component: SalaDeAula },

@@ -1,10 +1,5 @@
 <a routerLink="..">Voltar aos jogos</a>
-<h2>
-  Jogos de grupo
-  @if (ano()) {
-    do {{ ano() }}.º ano
-  }
-</h2>
+<h2>Jogos de grupo do {{ ano() }}.º ano</h2>
 
 <!-- Lista de jogos -->
 @for (jogo of jogosDoAno(); track jogo.nome) {

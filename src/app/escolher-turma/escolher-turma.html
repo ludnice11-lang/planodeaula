@@ -1,0 +1,11 @@
+<h2>{{ titulo() }}</h2>
+<p>Escolhe a turma.</p>
+
+<!-- Cada botão abre a categoria nessa turma -->
+<ul class="turmas">
+  @for (turma of turmas; track turma) {
+    <li>
+      <a [routerLink]="['/turma', turma, categoria()]">{{ turma }}.º ano</a>
+    </li>
+  }
+</ul>
