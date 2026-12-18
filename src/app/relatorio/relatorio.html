@@ -1,0 +1,7 @@
+<a routerLink="/relatorios">Voltar aos relatórios</a>
+@if (salaEscolhida(); as sala) {
+  <h2>Relatórios: {{ sala.nome }}</h2>
+  <p>Em breve, ideias de relatórios para esta sala.</p>
+} @else {
+  <h2>Sala não encontrada</h2>
+}

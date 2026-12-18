@@ -15,6 +15,8 @@ import { Jogos } from './jogos/jogos';
 import { Matematica } from './matematica/matematica';
 import { MoralCatolica } from './moral-catolica/moral-catolica';
 import { Portugues } from './portugues/portugues';
+import { Relatorio } from './relatorio/relatorio';
+import { Relatorios } from './relatorios/relatorios';
 import { SalaDeAula } from './sala-de-aula/sala-de-aula';
 import { Tabuleiro } from './tabuleiro/tabuleiro';
 import { Turma } from './turma/turma';
@@ -29,6 +31,10 @@ export const routes: Routes = [
     component: EscolherTurma,
     data: { titulo: categoria.nome, categoria: categoria.endereco },
   })),
+
+  // Relatórios: primeiro a lista de salas, depois a sala escolhida
+  { path: 'relatorios', component: Relatorios },
+  { path: 'relatorios/:sala', component: Relatorio },
 
   // :ano muda conforme a turma escolhida
   { path: 'turma/:ano', component: Turma },

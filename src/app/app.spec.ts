@@ -469,4 +469,29 @@ describe('App', () => {
     await fixture.whenStable();
     expect(menu?.querySelector('ul.aberto')).toBeNull();
   });
+
+  // O menu abre os relatórios, e cada sala tem a sua página
+  it('should show the report rooms', async () => {
+    const fixture = TestBed.createComponent(App);
+    await fixture.whenStable();
+    const compiled = fixture.nativeElement as HTMLElement;
+    const nomes = [
+      'Creche',
+      'Sala de 1 ano',
+      'Sala de 2 anos',
+      'Sala de 3 anos',
+      'Pré-escolar',
+      '1.º ano',
+    ];
+    for (const [i, nome] of nomes.entries()) {
+      compiled.querySelector<HTMLAnchorElement>('.menu a[href="/relatorios"]')?.click();
+      await fixture.whenStable();
+      const links = compiled.querySelectorAll<HTMLAnchorElement>('.tipos a');
+      expect(links.length).toBe(6);
+
+      links[i].click();
+      await fixture.whenStable();
+      expect(compiled.querySelector('main h2')?.textContent).toBe('Relatórios: ' + nome);
+    }
+  });
 });
