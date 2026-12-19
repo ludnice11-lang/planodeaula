@@ -1,7 +1,72 @@
 <a routerLink="/relatorios">Voltar aos relatórios</a>
 @if (salaEscolhida(); as sala) {
   <h2>Relatórios: {{ sala.nome }}</h2>
-  <p>Em breve, ideias de relatórios para esta sala.</p>
 } @else {
   <h2>Sala não encontrada</h2>
+}
+
+@if (texto(); as texto) {
+  <div class="colunas">
+    <div class="lista">
+      <!-- Um cartão por secção -->
+      @for (seccao of texto.seccoes; track seccao.titulo) {
+        <section class="cartao">
+          <h3>{{ seccao.titulo }}</h3>
+
+          @if (seccao.pontos) {
+            <ul>
+              @for (ponto of seccao.pontos; track ponto.texto) {
+                <li>
+                  @if (ponto.nome) {
+                    <strong>{{ ponto.nome }}:</strong>
+                  }
+                  {{ ponto.texto }}
+                </li>
+              }
+            </ul>
+          }
+
+          @for (area of seccao.areas; track area.nome) {
+            <h4>{{ area.nome }}</h4>
+            <p><strong>Observar:</strong> {{ area.observar }}</p>
+            <p><strong>Começar com:</strong> {{ area.comecar }}</p>
+          }
+
+          @if (seccao.modelo) {
+            <div class="modelo">
+              @for (paragrafo of seccao.modelo; track paragrafo) {
+                <p>{{ paragrafo }}</p>
+              }
+            </div>
+          }
+
+          @if (seccao.nota) {
+            <p>{{ seccao.nota }}</p>
+          }
+        </section>
+      }
+
+      <!-- Lista para marcar -->
+      <section class="cartao">
+        <h3>Verificar antes de entregar</h3>
+        @for (pergunta of texto.verificar; track pergunta) {
+          <label><input type="checkbox" /> {{ pergunta }}</label>
+        }
+      </section>
+    </div>
+
+    <!-- Cuidados, ao lado -->
+    <aside class="dicas">
+      <h3>Cuidados na escrita</h3>
+      <ul>
+        @for (cuidado of texto.cuidados; track cuidado.texto) {
+          <li>
+            <strong>{{ cuidado.nome }}:</strong> {{ cuidado.texto }}
+          </li>
+        }
+      </ul>
+    </aside>
+  </div>
+} @else if (salaEscolhida()) {
+  <p>Em breve, ideias de relatórios para esta sala.</p>
 }

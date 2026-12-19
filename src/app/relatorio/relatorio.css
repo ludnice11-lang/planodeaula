@@ -1,0 +1,47 @@
+/* Cartão de cada secção */
+.cartao {
+  max-width: 700px;
+  margin-bottom: 16px;
+  padding: 24px;
+  border-radius: 24px;
+  background-color: white;
+  line-height: 1.5;
+}
+
+.cartao h3 {
+  margin-top: 0;
+}
+
+.cartao h4 {
+  margin: 24px 0 8px;
+}
+
+.cartao p {
+  margin: 8px 0;
+}
+
+.cartao ul {
+  padding-left: 20px;
+}
+
+.cartao li {
+  margin-bottom: 8px;
+}
+
+/* Texto para copiar e preencher */
+.modelo {
+  padding: 8px 20px;
+  border-left: 4px solid #2f6f5e;
+  background-color: #eef4f1;
+}
+
+/* Uma pergunta por linha */
+.cartao label {
+  display: block;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.cartao input {
+  accent-color: #2f6f5e;
+}

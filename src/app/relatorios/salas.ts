@@ -1,6 +1,6 @@
 // Salas que aparecem na página de Relatórios
 export const salas = [
-  { nome: 'Creche', endereco: 'creche', descricao: 'Relatórios dos primeiros tempos na creche.' },
+  { nome: 'Creche', endereco: 'creche', descricao: 'Relatórios para crianças até aos 3 anos.' },
   {
     nome: 'Sala de 1 ano',
     endereco: 'sala-1-ano',

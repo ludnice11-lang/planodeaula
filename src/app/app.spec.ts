@@ -494,4 +494,20 @@ describe('App', () => {
       expect(compiled.querySelector('main h2')?.textContent).toBe('Relatórios: ' + nome);
     }
   });
+
+  // A creche já tem textos. As salas sem textos mostram "Em breve"
+  it('should show the nursery report ideas', async () => {
+    const fixture = TestBed.createComponent(App);
+    const main = (fixture.nativeElement as HTMLElement).querySelector('main');
+    await TestBed.inject(Router).navigateByUrl('/relatorios/creche');
+    await fixture.whenStable();
+    expect(main?.querySelectorAll('.cartao').length).toBe(9);
+    expect(main?.querySelectorAll('input[type="checkbox"]').length).toBe(5);
+    expect(main?.querySelector('.dicas')?.textContent).toContain('Evitar rótulos');
+    expect(main?.textContent).not.toContain('Em breve');
+
+    await TestBed.inject(Router).navigateByUrl('/relatorios/pre-escolar');
+    await fixture.whenStable();
+    expect(main?.textContent).toContain('Em breve');
+  });
 });
