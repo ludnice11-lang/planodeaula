@@ -703,4 +703,252 @@ export const textos: TextoRelatorio[] = [
       'O texto foi relido por outra pessoa?',
     ],
   },
+  {
+    sala: 'sala-3-anos',
+    introducao:
+      'Aos 3 anos, a criança entra na educação pré-escolar. Conversa, faz perguntas, cria histórias e começa a brincar mais em grupo. O relatório deve mostrar como participa, aprende e se relaciona. Em Portugal, as áreas deste guia seguem as Orientações Curriculares para a Educação Pré-Escolar (OCEPE), o documento que orienta o trabalho dos educadores dos 3 anos até à entrada no 1.º ciclo.',
+    seccoes: [
+      {
+        titulo: 'Ideias de título',
+        pontos: [
+          { texto: 'Relatório de Apreciação: Sala dos 3 Anos' },
+          { texto: 'Porquê? As Minhas Grandes Perguntas' },
+          { texto: 'Aprender a Brincar' },
+          { texto: 'Eu, os Outros e o Mundo' },
+          { texto: 'O Meu Primeiro Ano no Jardim de Infância' },
+        ],
+      },
+      {
+        titulo: 'Estrutura',
+        pontos: [
+          {
+            nome: 'Identificação',
+            texto: 'nome, idade, sala, período e educador(a). Vai no cabeçalho.',
+          },
+          {
+            nome: 'Introdução',
+            texto: 'integração, bem-estar e envolvimento nas atividades. Ocupa 1 parágrafo.',
+          },
+          {
+            nome: 'Desenvolvimento',
+            texto: 'aprendizagens por área, com exemplos. Ocupa 1 parágrafo por área.',
+          },
+          {
+            nome: 'Conclusão',
+            texto: 'progressos, próximos passos e mensagem à família. Ocupa 1 parágrafo.',
+          },
+        ],
+      },
+      {
+        titulo: 'Como iniciar',
+        pontos: [
+          {
+            nome: 'Pela integração',
+            texto: '"O/A [Nome] integrou-se com facilidade no grupo e..."',
+          },
+          {
+            nome: 'Criança nova',
+            texto: '"Sendo o seu primeiro ano no jardim de infância, o/a [Nome]..."',
+          },
+          { nome: 'Pela curiosidade', texto: '"Com muitos \'porquês\', o/a [Nome] mostra..."' },
+          { nome: 'Pela participação', texto: '"Nos momentos de grande grupo, o/a [Nome]..."' },
+          {
+            nome: 'Pela evolução',
+            texto: '"Desde o início do ano letivo, o/a [Nome] revela progressos em..."',
+          },
+        ],
+      },
+      {
+        titulo: 'Áreas a observar',
+        areas: [
+          {
+            nome: 'Formação Pessoal e Social',
+            observar:
+              'autonomia, autoestima, regras, partilha, cooperação, resolução de conflitos, cuidados pessoais.',
+            exemplos: [
+              '"Conhece as rotinas da sala e cumpre pequenas tarefas, como distribuir os copos."',
+              '"Começa a resolver conflitos através da palavra, com o apoio do adulto."',
+              '"Come com autonomia e vai à casa de banho, pedindo ajuda quando precisa."',
+            ],
+          },
+          {
+            nome: 'Educação Física',
+            observar: 'correr, saltar, trepar, lançar, equilíbrio, regras de jogos simples.',
+            exemplos: [
+              '"Corre, contorna obstáculos e salta com segurança."',
+              '"Participa com entusiasmo em jogos e está a aprender a esperar pela sua vez."',
+            ],
+          },
+          {
+            nome: 'Educação Artística',
+            observar: 'desenho, pintura, modelagem, faz de conta, música e dança.',
+            exemplos: [
+              '"Desenha as primeiras figuras humanas e conta o que representou."',
+              '"No faz de conta, assume papéis, como médico/a ou cozinheiro/a."',
+              '"Memoriza canções e acompanha o ritmo com palmas ou instrumentos."',
+            ],
+          },
+          {
+            nome: 'Linguagem Oral e Abordagem à Escrita',
+            observar:
+              'frases, vocabulário, perguntas, recontos, rimas, interesse por livros e pelo nome escrito.',
+            exemplos: [
+              '"Relata acontecimentos e participa nas conversas do grupo."',
+              '"Reconta partes de uma história com a ajuda das imagens."',
+              '"Começa a reconhecer o seu nome escrito."',
+            ],
+          },
+          {
+            nome: 'Matemática',
+            observar: 'contagem, comparação, formas, tamanhos, padrões, noções de espaço.',
+            exemplos: [
+              '"Conta pequenas quantidades em situações do dia a dia."',
+              '"Agrupa objetos por cor, forma ou tamanho."',
+              '"Compreende noções como dentro, fora, em cima e em baixo."',
+            ],
+          },
+          {
+            nome: 'Conhecimento do Mundo',
+            observar: 'curiosidade, perguntas, experiências, natureza, família, comunidade.',
+            exemplos: [
+              '"Faz perguntas sobre os animais e observa-os com atenção."',
+              '"Nas experiências, diz o que pensa que vai acontecer."',
+              '"Fala da sua família e interessa-se pelas vivências dos colegas."',
+            ],
+          },
+          {
+            nome: 'Interesses e forma de aprender',
+            observar: 'áreas preferidas, concentração, iniciativa, persistência.',
+            exemplos: [
+              '"Escolhe com frequência a área das construções e explica o que criou."',
+              '"Perante uma dificuldade, tenta de novo ou pede ajuda."',
+            ],
+          },
+        ],
+      },
+      {
+        titulo: 'Banco de palavras',
+        pontos: [
+          {
+            nome: 'Características',
+            texto:
+              'participativo/a, questionador/a, criativo/a, cooperante, confiante, empenhado/a, reservado/a, persistente.',
+          },
+          {
+            nome: 'Verbos',
+            texto: 'relata, reconta, coopera, compara, representa, questiona, sugere, envolve-se.',
+          },
+          {
+            nome: 'Evolução',
+            texto:
+              'revela progressos em, demonstra maior confiança, com regularidade, com apoio pontual, está a desenvolver.',
+          },
+          {
+            nome: 'Ligação entre ideias',
+            texto: 'relativamente a, no que respeita a, de igual modo, neste âmbito.',
+          },
+        ],
+      },
+      {
+        titulo: 'Como falar de momentos desafiantes',
+        trocas: [
+          {
+            evitar: '"Não se concentra."',
+            preferir:
+              '"Envolve-se por mais tempo quando as propostas vão ao encontro dos seus interesses."',
+          },
+          {
+            evitar: '"É tímido/a e não fala."',
+            preferir: '"Prefere pequenos grupos, onde partilha as suas ideias com mais à-vontade."',
+          },
+          {
+            evitar: '"Não cumpre regras."',
+            preferir: '"Está a interiorizar as regras do grupo, com a orientação do adulto."',
+          },
+          {
+            evitar: '"É mandão/mandona."',
+            preferir:
+              '"Gosta de liderar as brincadeiras e está a aprender a ouvir as ideias dos outros."',
+          },
+          {
+            evitar: '"Não sabe desenhar."',
+            preferir:
+              '"Explora o desenho através de riscos e formas, aos quais começa a dar significado."',
+          },
+          {
+            evitar: '"Só quer brincar."',
+            preferir: '"É através da brincadeira que melhor se envolve e aprende."',
+          },
+        ],
+      },
+      {
+        titulo: 'Como concluir',
+        pontos: [
+          {
+            nome: 'Progressos',
+            texto: '"Destacamos a evolução na comunicação e na relação com o grupo."',
+          },
+          {
+            nome: 'Próximos passos',
+            texto: '"Continuaremos a criar oportunidades para que exprima ideias e tome decisões."',
+          },
+          {
+            nome: 'Ligação a casa',
+            texto: '"Sugerimos a leitura partilhada e as conversas sobre o dia."',
+          },
+          {
+            nome: 'Família',
+            texto: '"Agradecemos a presença e a colaboração ao longo deste percurso."',
+          },
+        ],
+      },
+      {
+        titulo: 'Modelo para preencher',
+        modelo: [
+          'O/A [Nome], de [idade], é uma criança [duas características]. Encontra-se [integração no grupo] e participa [forma de participação].',
+          'Na Formação Pessoal e Social, [autonomia e relação com os outros].',
+          'Na Expressão e Comunicação, [linguagem]. Revela interesse por [desenho, música ou faz de conta] e, a nível motor, [conquista]. Na Matemática, [exemplo].',
+          'No Conhecimento do Mundo, mostra curiosidade por [tema] e [pergunta ou descoberta].',
+          'Escolhe com frequência [área da sala], onde [exemplo]. Está a desenvolver [competência], com o apoio de [estratégia].',
+          'Destacamos [principal progresso]. Continuaremos a promover [próximo passo]. Agradecemos à família [mensagem].',
+        ],
+      },
+    ],
+    cuidados: [
+      {
+        nome: 'Mostrar o processo',
+        texto: 'contar como a criança chegou lá, e não apenas o resultado.',
+      },
+      { nome: 'Comparar só com ela própria', texto: 'valorizar a evolução desde o início do ano.' },
+      {
+        nome: 'Usar registos reais',
+        texto: 'frases, desenhos e fotografias ajudam a recordar e a ilustrar.',
+      },
+      {
+        nome: 'Não apressar a escrita',
+        texto: 'reconhecer ou escrever o nome é uma descoberta, e não uma exigência aos 3 anos.',
+      },
+      {
+        nome: 'Explicar os termos técnicos',
+        texto: 'a família deve compreender tudo à primeira leitura.',
+      },
+      {
+        nome: 'Não sugerir diagnósticos',
+        texto: 'as preocupações conversam-se primeiro com a família, em privado.',
+      },
+      {
+        nome: 'Proteger a privacidade',
+        texto: 'não referir o nome nem mostrar a imagem de outras crianças.',
+      },
+    ],
+    verificar: [
+      'O nome, a idade e as datas estão certos?',
+      'Todas as áreas têm um exemplo real?',
+      'Há uma pergunta, uma frase ou uma criação da criança?',
+      'Os desafios incluem as estratégias de apoio?',
+      'Os próximos passos estão claros?',
+      'O documento segue o modelo da instituição?',
+      'O texto foi relido por outra pessoa?',
+    ],
+  },
 ];
