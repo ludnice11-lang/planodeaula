@@ -611,4 +611,22 @@ describe('App', () => {
       expect(main?.querySelectorAll('.criar article').length).toBe(3);
     }
   });
+
+  // O menu abre a Educação de Infância, e cada sala tem a sua página
+  it('should open each early childhood room', async () => {
+    const fixture = TestBed.createComponent(App);
+    await fixture.whenStable();
+    const compiled = fixture.nativeElement as HTMLElement;
+    const nomes = ['Creche', 'Sala de 1 ano', 'Sala de 2 anos', 'Sala de 3 anos', 'Pré-escolar'];
+    for (const [i, nome] of nomes.entries()) {
+      compiled.querySelector<HTMLAnchorElement>('.menu a[href="/educacao-de-infancia"]')?.click();
+      await fixture.whenStable();
+      const links = compiled.querySelectorAll<HTMLAnchorElement>('.tipos a');
+      expect(links.length).toBe(5);
+
+      links[i].click();
+      await fixture.whenStable();
+      expect(compiled.querySelector('main h2')?.textContent).toBe('Educação de Infância: ' + nome);
+    }
+  });
 });

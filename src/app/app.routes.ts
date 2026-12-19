@@ -9,6 +9,7 @@ import { EscolherTurma } from './escolher-turma/escolher-turma';
 import { EstudoDoMeio } from './estudo-do-meio/estudo-do-meio';
 import { Expressoes } from './expressoes/expressoes';
 import { Grupo } from './grupo/grupo';
+import { Infancia } from './infancia/infancia';
 import { Ingles } from './ingles/ingles';
 import { Inicio } from './inicio/inicio';
 import { Jogos } from './jogos/jogos';
@@ -19,6 +20,7 @@ import { Portugues } from './portugues/portugues';
 import { Relatorio } from './relatorio/relatorio';
 import { Relatorios } from './relatorios/relatorios';
 import { SalaDeAula } from './sala-de-aula/sala-de-aula';
+import { SalaInfancia } from './sala-infancia/sala-infancia';
 import { Tabuleiro } from './tabuleiro/tabuleiro';
 import { Turma } from './turma/turma';
 
@@ -32,6 +34,10 @@ export const routes: Routes = [
     component: EscolherTurma,
     data: { titulo: categoria.nome, categoria: categoria.endereco },
   })),
+
+  // Educação de Infância: primeiro a lista de salas, depois a sala escolhida
+  { path: 'educacao-de-infancia', component: Infancia },
+  { path: 'educacao-de-infancia/:sala', component: SalaInfancia },
 
   // Relatórios: primeiro a lista de salas, depois a sala escolhida
   { path: 'relatorios', component: Relatorios },

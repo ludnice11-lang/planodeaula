@@ -26,7 +26,12 @@
           }}</a>
         </li>
       }
-      <!-- Fora da lista, porque não depende da turma -->
+      <!-- Fora da lista, porque não dependem da turma -->
+      <li>
+        <a routerLink="/educacao-de-infancia" (click)="menuAberto.set(false)"
+          >Educação de Infância</a
+        >
+      </li>
       <li><a routerLink="/relatorios" (click)="menuAberto.set(false)">Relatórios</a></li>
     </ul>
   </nav>

@@ -1,0 +1,15 @@
+<a routerLink="/">Voltar ao início</a>
+<h2>Educação de Infância</h2>
+<p>Ideias para a creche e o pré-escolar. Escolhe a sala.</p>
+
+<!-- Lista de salas -->
+<ul class="tipos">
+  @for (sala of salas; track sala.endereco) {
+    <li>
+      <h3>
+        <a [routerLink]="sala.endereco">{{ sala.nome }}</a>
+      </h3>
+      <p>{{ sala.descricao }}</p>
+    </li>
+  }
+</ul>

@@ -1,0 +1,7 @@
+<a routerLink="/educacao-de-infancia">Voltar à Educação de Infância</a>
+@if (salaEscolhida(); as sala) {
+  <h2>Educação de Infância: {{ sala.nome }}</h2>
+  <p>Em breve, ideias para esta sala.</p>
+} @else {
+  <h2>Sala não encontrada</h2>
+}
