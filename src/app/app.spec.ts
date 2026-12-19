@@ -589,17 +589,25 @@ describe('App', () => {
     expect(main?.querySelector('.destaque')).toBeNull();
   });
 
-  it('should show the books of the 1st year', async () => {
+  it('should show the books of each year', async () => {
     const fixture = TestBed.createComponent(App);
     const main = (fixture.nativeElement as HTMLElement).querySelector('main');
-    await TestBed.inject(Router).navigateByUrl('/turma/1/leitura');
-    await fixture.whenStable();
-    expect(main?.querySelectorAll('.tema').length).toBe(5);
-    expect(main?.querySelectorAll('.livro').length).toBe(13);
-    expect(main?.querySelectorAll('.nota').length).toBe(5);
+    // Ano, livros, notas e um conselho desse ano
+    const anos: [number, number, number, string][] = [
+      [1, 13, 5, 'Nunca usar um aluno como exemplo'],
+      [2, 13, 4, 'Passaporte de leitura'],
+    ];
+    for (const [ano, livros, notas, conselho] of anos) {
+      await TestBed.inject(Router).navigateByUrl('/turma/' + ano + '/leitura');
+      await fixture.whenStable();
+      expect(main?.querySelectorAll('.tema').length).toBe(5);
+      expect(main?.querySelectorAll('.livro').length).toBe(livros);
+      expect(main?.querySelectorAll('.nota').length).toBe(notas);
+      expect(main?.querySelector('.dicas')?.textContent).toContain(conselho);
+    }
 
     // Os outros anos ainda não têm livros
-    await TestBed.inject(Router).navigateByUrl('/turma/2/leitura');
+    await TestBed.inject(Router).navigateByUrl('/turma/3/leitura');
     await fixture.whenStable();
     expect(main?.querySelectorAll('.livro').length).toBe(0);
     expect(main?.textContent).toContain('Em breve');

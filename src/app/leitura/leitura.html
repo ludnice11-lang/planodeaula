@@ -2,7 +2,7 @@
 <h2>Indicações de Leitura do {{ ano() }}.º ano</h2>
 
 @if (gruposDoAno().length) {
-  <p>Livros com valores, para ler em voz alta e conversar com a turma.</p>
+  <p>{{ introducao() }}</p>
 
   <div class="colunas">
     <div class="lista">
@@ -25,6 +25,9 @@
             @if (livro.reflexao) {
               <p class="nota"><strong>Reflexão:</strong> {{ livro.reflexao }}</p>
             }
+            @if (livro.nivel) {
+              <p class="nota"><strong>Nível:</strong> {{ livro.nivel }}</p>
+            }
             @if (livro.cuidado) {
               <p class="nota"><strong>Cuidado:</strong> {{ livro.cuidado }}</p>
             }
@@ -33,23 +36,21 @@
       }
     </div>
 
-    <!-- Passos e dicas, ao lado -->
+    <!-- Conselhos do ano, ao lado -->
     <aside class="dicas">
-      <h3>Como trabalhar cada livro</h3>
-      <ul>
-        @for (passo of passos; track passo.nome) {
-          <li>
-            <strong>{{ passo.nome }}:</strong> {{ passo.texto }}
-          </li>
-        }
-      </ul>
-
-      <h3>Dicas</h3>
-      <ul>
-        @for (dica of dicas; track dica) {
-          <li>{{ dica }}</li>
-        }
-      </ul>
+      @for (guia of guiasDoAno(); track guia.titulo) {
+        <h3>{{ guia.titulo }}</h3>
+        <ul>
+          @for (ponto of guia.pontos; track ponto.texto) {
+            <li>
+              @if (ponto.nome) {
+                <strong>{{ ponto.nome }}:</strong>
+              }
+              {{ ponto.texto }}
+            </li>
+          }
+        </ul>
+      }
     </aside>
   </div>
 } @else {

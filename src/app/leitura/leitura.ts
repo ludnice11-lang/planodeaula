@@ -1,5 +1,6 @@
 import { Component, computed, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { guias } from './guias';
 import { grupos } from './livros';
 
 @Component({
@@ -12,26 +13,14 @@ export class Leitura {
   // Ano que vem do endereço
   ano = input<string>();
 
-  // Só os livros do ano escolhido
+  // Só os livros e os conselhos do ano escolhido
   gruposDoAno = computed(() => grupos.filter((grupo) => grupo.ano === this.ano()));
+  guiasDoAno = computed(() => guias.filter((guia) => guia.ano === this.ano()));
 
-  // Servem para todos os anos
-  passos = [
-    { nome: 'Antes', texto: 'mostrar a capa e perguntar: "O que vai acontecer?"' },
-    {
-      nome: 'Durante',
-      texto: 'parar num momento importante: "Como se sente esta personagem?"',
-    },
-    { nome: 'Depois', texto: 'conversar, fazer a atividade e ligar à vida da turma.' },
-    {
-      nome: 'Compromisso',
-      texto: 'escolher uma ação para a semana, como convidar alguém que está sozinho.',
-    },
+  // Frase de cada ano, por baixo do título
+  introducoes = [
+    'Livros com valores, para ler em voz alta e conversar com a turma.',
+    'Livros com valores, para ler em conjunto, ler algumas partes sozinho e escrever sobre a história.',
   ];
-
-  dicas = [
-    'Nunca usar um aluno como exemplo ao falar de racismo, diferença ou bullying.',
-    'Não guardar estes temas para um só dia: distribuir os livros ao longo do ano.',
-    'Ler o livro completo antes, para preparar respostas a perguntas difíceis.',
-  ];
+  introducao = computed(() => this.introducoes[Number(this.ano()) - 1]);
 }

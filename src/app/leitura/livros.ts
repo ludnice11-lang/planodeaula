@@ -10,6 +10,7 @@ export interface Livro {
   atividade: string;
   cuidado?: string;
   reflexao?: string;
+  nivel?: string;
 }
 
 // Livros do mesmo ano e do mesmo tema
@@ -189,6 +190,180 @@ export const grupos: Grupo[] = [
         disciplinas: 'Português, Matemática, Estudo do Meio, Expressão Dramática',
         conceito: 'Cada contributo conta.',
         atividade: 'Dramatizar a história, ordenar as personagens e plantar sementes.',
+      },
+    ],
+  },
+  // 2.º ano
+  {
+    ano: '2',
+    tema: 'Racismo, preconceito e identidade',
+    livros: [
+      {
+        nome: 'Amoras',
+        autoria:
+          'Emicida, com ilustrações de Aldo Fabrini (edição brasileira: Companhia das Letrinhas)',
+        temas: 'identidade negra, representatividade, família',
+        valores: 'orgulho em si, autoestima',
+        sobre: 'Uma menina reconhece a beleza da sua cor a partir das amoras.',
+        disciplinas: 'Português, Estudo do Meio, Música, Cidadania',
+        conceito: 'Todas as crianças merecem ver-se nos livros e gostar de quem são.',
+        atividade: 'Escrever comparações positivas: "O meu cabelo é como..."',
+      },
+      {
+        nome: 'O Sapo e o Estrangeiro',
+        autoria: 'Max Velthuijs (edição brasileira: WMF Martins Fontes)',
+        temas: 'preconceito, xenofobia (rejeição de quem vem de fora)',
+        valores: 'acolhimento, abertura',
+        sobre: 'Um rato chega ao bosque, e alguns animais desconfiam dele sem o conhecerem.',
+        disciplinas: 'Português, Cidadania, Expressão Dramática',
+        conceito: 'Preconceito é julgar antes de conhecer.',
+        atividade: 'Fazer duas colunas, "O que diziam dele" e "O que ele mostrou ser".',
+      },
+    ],
+  },
+  {
+    ano: '2',
+    tema: 'Bullying, exclusão e medo',
+    livros: [
+      {
+        nome: 'O Menino Invisível',
+        autoria: 'Trudy Ludwig e Patrice Barton (edição brasileira: Gaudi Editorial)',
+        temas: 'exclusão, solidão, amizade',
+        valores: 'empatia, inclusão',
+        sobre: 'Um menino em quem ninguém repara vai ganhando cor quando alguém o acolhe.',
+        disciplinas: 'Português, Educação Artística, Cidadania',
+        conceito: 'Ignorar também magoa, e um gesto simples pode mudar o dia de alguém.',
+        atividade: 'Colorir uma figura cinzenta, com uma cor por cada gesto de inclusão.',
+      },
+      {
+        nome: 'Eu e o Meu Medo',
+        autoria: 'Francesca Sanna',
+        temas: 'medo, mudança de país, escola nova',
+        valores: 'coragem, confiança',
+        sobre: 'Uma menina tem um medo que cresce quando chega a um lugar novo.',
+        disciplinas: 'Português, Educação Artística, Cidadania',
+        conceito: 'O medo diminui quando o partilhamos.',
+        atividade: 'Desenhar um medo, dar-lhe nome e escrever o que o faz encolher.',
+      },
+    ],
+  },
+  {
+    ano: '2',
+    tema: 'Igualdade de género',
+    livros: [
+      {
+        nome: 'Rosa Rebuçado',
+        autoria: 'Adela Turin e Nella Bosnia (Kalandraka)',
+        temas: 'estereótipos, liberdade',
+        valores: 'igualdade, coragem',
+        sobre:
+          'Numa manada, as elefantas são separadas dos elefantes e obrigadas a viver de forma diferente, até que uma muda tudo.',
+        disciplinas: 'Português, Cidadania, Educação Artística',
+        conceito: 'Cores e brincadeiras são para todos.',
+        atividade:
+          'Classificar brinquedos por "gosto" e "não gosto", em vez de "menino" e "menina".',
+      },
+      {
+        nome: 'O Livro dos Porquinhos',
+        autoria: 'Anthony Browne (Kalandraka, a partir dos 7 anos)',
+        temas: 'tarefas domésticas, família',
+        valores: 'responsabilidade, justiça',
+        sobre:
+          'Uma mãe faz tudo sozinha, até ao dia em que sai de casa e a família percebe a sua falta.',
+        disciplinas: 'Português, Matemática, Estudo do Meio, Cidadania',
+        conceito: 'Cuidar da casa cabe a todos os que nela vivem.',
+        atividade: 'Fazer um gráfico das tarefas e escolher uma nova para assumir.',
+        cuidado: 'Não expor a organização da família de cada aluno.',
+      },
+    ],
+  },
+  {
+    ano: '2',
+    tema: 'Diferenças humanas e inclusão',
+    livros: [
+      {
+        nome: 'O Livro Negro das Cores',
+        autoria: 'Menena Cottin e Rosana Faría (Bruaá)',
+        temas: 'cegueira, sentidos, braille',
+        valores: 'inclusão, respeito',
+        sobre:
+          'As cores são descritas por cheiros, sabores e texturas, com texto em braille e imagens em relevo.',
+        disciplinas: 'Estudo do Meio, Português, Educação Artística, Cidadania',
+        conceito: 'Há várias formas de conhecer o mundo.',
+        atividade: 'Criar uma página tátil e descrever uma cor sem a nomear.',
+      },
+      {
+        nome: 'A História de Ferdinando',
+        autoria: 'Munro Leaf e Robert Lawson (Kalandraka)',
+        temas: 'ser diferente, paz, pressão do grupo',
+        valores: 'autenticidade, não violência',
+        sobre: 'Um touro prefere cheirar flores a lutar.',
+        disciplinas: 'Português, Estudo do Meio, Cidadania',
+        conceito: 'Ser calmo e sensível também é ser forte.',
+        atividade: 'Escrever "Todos esperam que eu..., mas eu gosto de...".',
+        cuidado: 'A história envolve uma tourada, tema que divide opiniões.',
+      },
+      {
+        nome: 'Frederico',
+        autoria: 'Leo Lionni (Kalandraka)',
+        temas: 'arte, trabalho, comunidade',
+        valores: 'valorização dos talentos',
+        sobre:
+          'Enquanto os outros ratos juntam comida, Frederico guarda sol, cores e palavras para o inverno.',
+        disciplinas: 'Português (poesia), Estudo do Meio (estações), Educação Artística',
+        conceito: 'Cada pessoa contribui à sua maneira.',
+        atividade: 'Guardar numa caixa palavras bonitas e criar um poema coletivo.',
+      },
+    ],
+  },
+  {
+    ano: '2',
+    tema: 'Amizade, justiça e liberdade',
+    livros: [
+      {
+        nome: 'A Girafa que Comia Estrelas',
+        autoria: 'José Eduardo Agualusa, com ilustrações de Henrique Cayatte (Dom Quixote)',
+        temas: 'amizade improvável, sonhos, natureza',
+        valores: 'amizade, entreajuda',
+        sobre: 'Uma girafa com a cabeça nas nuvens torna-se amiga de uma galinha-do-mato.',
+        disciplinas: 'Português, Estudo do Meio, Educação Artística',
+        conceito: 'As diferenças podem completar-se.',
+        atividade: 'Inventar dois animais opostos e escrever como se ajudam.',
+      },
+      {
+        nome: 'A Grande Fábrica de Palavras',
+        autoria: 'Agnès de Lestrade e Valeria Docampo (Paleta de Letras)',
+        temas: 'desigualdade, linguagem, afeto',
+        valores: 'justiça, valor das palavras',
+        sobre:
+          'Num país onde é preciso comprar as palavras, um menino com pouco dinheiro quer dizer o que sente.',
+        disciplinas: 'Português, Matemática, Cidadania',
+        conceito: 'O sentimento vale mais do que a quantidade de palavras.',
+        atividade:
+          'Abrir uma loja de palavras, com preços, e montar uma mensagem com um orçamento.',
+      },
+      {
+        nome: 'O Lápis Mágico de Malala',
+        autoria: 'Malala Yousafzai, com ilustrações de Kerascoët (Presença)',
+        temas: 'direito à educação, igualdade',
+        valores: 'coragem, justiça',
+        sobre: 'Malala conta como sonhava com um lápis mágico e descobriu a força da escrita.',
+        disciplinas: 'Português, Estudo do Meio, Cidadania',
+        conceito: 'Ir à escola é um direito que nem todos têm garantido.',
+        atividade: 'Escrever "Se eu tivesse um lápis mágico, mudaria...".',
+        cuidado: 'Falar da violência de forma simples e sem pormenores.',
+      },
+      {
+        nome: 'O Tesouro',
+        autoria: 'Manuel António Pina (Assírio & Alvim)',
+        temas: '25 de Abril, ditadura, democracia',
+        valores: 'liberdade, responsabilidade',
+        sobre: 'Um povo triste, a quem roubaram a liberdade, recupera-a com cravos vermelhos.',
+        disciplinas: 'Português, Estudo do Meio, Cidadania, Educação Artística',
+        conceito: 'A liberdade é de todos e deve ser cuidada.',
+        atividade: 'Fazer cravos de papel com "Sou livre para..." e "Respeito...".',
+        nivel:
+          'Surge recomendado para o 3.º ano. No 2.º, é melhor ser o professor a ler e explicar.',
       },
     ],
   },
