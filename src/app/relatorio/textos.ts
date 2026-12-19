@@ -8,7 +8,14 @@ interface Ponto {
 interface Area {
   nome: string;
   observar: string;
-  comecar: string;
+  comecar?: string;
+  exemplos?: string[];
+}
+
+// Uma frase a evitar e outra melhor
+interface Troca {
+  evitar: string;
+  preferir: string;
 }
 
 // Cada secção é um cartão branco. O "?" quer dizer que pode faltar
@@ -16,6 +23,7 @@ interface Seccao {
   titulo: string;
   pontos?: Ponto[];
   areas?: Area[];
+  trocas?: Troca[];
   modelo?: string[];
   nota?: string;
 }
@@ -23,6 +31,7 @@ interface Seccao {
 interface TextoRelatorio {
   // Igual ao endereço em salas.ts
   sala: string;
+  introducao?: string;
   seccoes: Seccao[];
   cuidados: Ponto[];
   verificar: string[];
@@ -204,6 +213,233 @@ export const textos: TextoRelatorio[] = [
       'Há exemplos concretos?',
       'A linguagem é simples e positiva?',
       'Estão incluídos os próximos passos?',
+      'O texto foi relido por outra pessoa?',
+    ],
+  },
+  {
+    sala: 'sala-1-ano',
+    introducao:
+      'Entre os 12 e os 24 meses, a criança começa a andar, a dizer as primeiras palavras e a querer fazer sozinha. O relatório deve mostrar essas conquistas e a forma como cada criança as vive.',
+    seccoes: [
+      {
+        titulo: 'Ideias de título',
+        pontos: [
+          { texto: 'Relatório de Apreciação: Sala de 1 Ano' },
+          { texto: 'Já Sei, Já Consigo!' },
+          { texto: 'Um Ano de Descobertas' },
+          { texto: 'A Caminho da Autonomia' },
+          { texto: 'Primeiros Passos, Primeiras Palavras' },
+        ],
+      },
+      {
+        titulo: 'Estrutura',
+        pontos: [
+          {
+            nome: 'Identificação',
+            texto: 'nome, idade em meses, sala, período e educador(a). Vai no cabeçalho.',
+          },
+          {
+            nome: 'Introdução',
+            texto: 'adaptação ou regresso à sala, bem-estar e forma de ser. Ocupa 1 parágrafo.',
+          },
+          {
+            nome: 'Desenvolvimento',
+            texto: 'observações por área, com exemplos. Ocupa 1 parágrafo curto por área.',
+          },
+          {
+            nome: 'Conclusão',
+            texto: 'conquistas, próximos passos e mensagem à família. Ocupa 1 parágrafo.',
+          },
+        ],
+      },
+      {
+        titulo: 'Como iniciar',
+        pontos: [
+          {
+            nome: 'Criança que já frequentava a creche',
+            texto: '"O/A [Nome] regressou à creche com..."',
+          },
+          { nome: 'Criança nova', texto: '"Nos primeiros dias na sala de 1 ano, o/a [Nome]..."' },
+          { nome: 'Pela forma de ser', texto: '"O/A [Nome] é uma criança..."' },
+          { nome: 'Pela autonomia', texto: '"Cada vez mais autónomo/a, o/a [Nome] gosta de..."' },
+          {
+            nome: 'Pela evolução',
+            texto: '"Desde o início do ano, são visíveis progressos em..."',
+          },
+        ],
+      },
+      {
+        titulo: 'Áreas a observar',
+        areas: [
+          {
+            nome: 'Adaptação e bem-estar',
+            observar: 'chegada, despedida da família, segurança na sala, objeto de conforto.',
+            exemplos: [
+              '"Despede-se da família com tranquilidade e procura logo um brinquedo."',
+              '"Por vezes, ainda chora na despedida, mas acalma-se com o colo do adulto."',
+            ],
+          },
+          {
+            nome: 'Relações e emoções',
+            observar:
+              'ligação aos adultos, interesse pelos colegas, partilha, frustração, carinho.',
+            exemplos: [
+              '"Brinca ao lado dos colegas e começa a imitar as suas ações."',
+              '"Está a aprender a esperar e a partilhar, com a ajuda do adulto."',
+              '"Demonstra carinho por meio de abraços e sorrisos."',
+            ],
+          },
+          {
+            nome: 'Movimento',
+            observar: 'andar, baixar-se, subir, empurrar, dançar, chutar uma bola.',
+            exemplos: [
+              '"Já anda sozinho/a e explora a sala com confiança."',
+              '"Dá passos com apoio e mostra vontade de andar sozinho/a."',
+              '"Sobe pequenos obstáculos e gosta de empurrar carrinhos."',
+            ],
+          },
+          {
+            nome: 'Motricidade fina (movimentos pequenos das mãos)',
+            observar: 'empilhar, encaixar, rasgar, folhear, segurar lápis grossos.',
+            exemplos: [
+              '"Empilha blocos e diverte-se a derrubá-los."',
+              '"Faz os primeiros riscos no papel e observa as marcas que deixa."',
+            ],
+          },
+          {
+            nome: 'Comunicação e linguagem',
+            observar:
+              'palavras, gestos, apontar, compreensão de pedidos simples, interesse por histórias.',
+            exemplos: [
+              '"Aponta para o que deseja e já diz palavras como..."',
+              '"Compreende pedidos simples, como \'vai buscar a bola\'."',
+              '"Identifica imagens conhecidas nos livros."',
+            ],
+          },
+          {
+            nome: 'Brincadeira e descoberta',
+            observar:
+              'explorar, encher e esvaziar, procurar objetos escondidos, primeiros jogos de faz de conta.',
+            exemplos: [
+              '"Gosta de encher e esvaziar recipientes."',
+              '"Começa a brincar ao faz de conta, a dar de comer ao boneco."',
+            ],
+          },
+          {
+            nome: 'Música, arte e sentidos',
+            observar: 'dança, gestos das canções, tintas, massas, água e elementos naturais.',
+            exemplos: [
+              '"Reconhece as canções da sala e acompanha-as com gestos."',
+              '"Mostrou alguma reserva no primeiro contacto com a tinta e, aos poucos, passou a explorá-la."',
+            ],
+          },
+          {
+            nome: 'Rotinas e autonomia',
+            observar: 'comer, beber, dormir, higiene, vestir, arrumar.',
+            exemplos: [
+              '"Usa a colher com ajuda e bebe pelo copo."',
+              '"Colabora ao vestir-se, esticando os braços e as pernas."',
+              '"Ajuda a arrumar os brinquedos quando o adulto pede."',
+            ],
+          },
+        ],
+      },
+      {
+        titulo: 'Banco de palavras',
+        pontos: [
+          {
+            nome: 'Características',
+            texto:
+              'curioso/a, ativo/a, determinado/a, observador/a, carinhoso/a, bem-disposto/a, persistente, reservado/a.',
+          },
+          {
+            nome: 'Verbos',
+            texto: 'imita, aponta, empilha, experimenta, colabora, repete, escolhe, reconhece.',
+          },
+          {
+            nome: 'Evolução',
+            texto: 'já consegue, começa a, com apoio, sem ajuda, com mais confiança, ao seu ritmo.',
+          },
+        ],
+      },
+      {
+        titulo: 'Como falar de momentos desafiantes',
+        trocas: [
+          {
+            evitar: '"Faz birras."',
+            preferir: '"Expressa a frustração com intensidade e acalma-se com o apoio do adulto."',
+          },
+          {
+            evitar: '"Morde os colegas."',
+            preferir:
+              '"Por vezes, morde quando está frustrado/a. Estamos a ajudá-lo/a a comunicar de outra forma."',
+          },
+          { evitar: '"Não partilha."', preferir: '"Está a aprender a esperar pela sua vez."' },
+          {
+            evitar: '"Ainda não fala."',
+            preferir: '"Comunica por gestos e sons, que acompanhamos com palavras."',
+          },
+          {
+            evitar: '"É teimoso/a."',
+            preferir: '"Mostra vontade própria e gosta de fazer escolhas."',
+          },
+        ],
+      },
+      {
+        titulo: 'Como concluir',
+        pontos: [
+          { nome: 'Conquistas', texto: '"Neste período, destacamos a conquista de..."' },
+          {
+            nome: 'Próximos passos',
+            texto:
+              '"Continuaremos a incentivar a linguagem através de histórias, canções e conversas."',
+          },
+          {
+            nome: 'Autonomia',
+            texto: '"Vamos continuar a dar-lhe tempo para experimentar e fazer sozinho/a."',
+          },
+          {
+            nome: 'Família',
+            texto: '"Agradecemos a parceria, essencial para o crescimento do/a [Nome]."',
+          },
+        ],
+      },
+      {
+        titulo: 'Modelo para preencher',
+        modelo: [
+          'O/A [Nome], de [idade] meses, é uma criança [duas características]. Na sala de 1 ano, mostra-se [adaptação] e procura [pessoa, espaço ou objeto].',
+          'Na relação com os colegas, [o que se observou]. Quanto ao movimento, [conquista]. Comunica através de [palavras ou gestos] e compreende [exemplo].',
+          'Nas brincadeiras, prefere [interesse] e já consegue [ação]. Gosta também de [música, histórias ou pintura].',
+          'Nas rotinas, [refeições, sono e higiene], mostrando mais autonomia em [exemplo].',
+          'Destacamos [principal conquista]. Continuaremos a apoiar [próximo passo], respeitando o seu ritmo. Agradecemos à família [mensagem].',
+        ],
+      },
+    ],
+    cuidados: [
+      {
+        nome: 'Dar exemplos concretos',
+        texto: '"Empilha quatro blocos" diz mais do que "Tem boa motricidade".',
+      },
+      {
+        nome: 'Respeitar os ritmos',
+        texto: 'nesta idade, há grandes diferenças no andar e no falar. Não comparar crianças.',
+      },
+      {
+        nome: 'Não sugerir diagnósticos',
+        texto:
+          'registar o que se observa e conversar primeiro com a família sobre as preocupações.',
+      },
+      {
+        nome: 'Evitar textos iguais',
+        texto: 'incluir uma preferência, uma palavra ou um momento próprio de cada criança.',
+      },
+      { nome: 'Proteger a privacidade', texto: 'não referir o nome de outras crianças.' },
+    ],
+    verificar: [
+      'O nome, a idade em meses e as datas estão certos?',
+      'Cada área tem um exemplo real?',
+      'As dificuldades estão descritas com respeito e com o apoio dado?',
+      'Há próximos passos?',
       'O texto foi relido por outra pessoa?',
     ],
   },

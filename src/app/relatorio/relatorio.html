@@ -6,6 +6,10 @@
 }
 
 @if (texto(); as texto) {
+  @if (texto.introducao) {
+    <p class="introducao">{{ texto.introducao }}</p>
+  }
+
   <div class="colunas">
     <div class="lista">
       <!-- Um cartão por secção -->
@@ -29,7 +33,25 @@
           @for (area of seccao.areas; track area.nome) {
             <h4>{{ area.nome }}</h4>
             <p><strong>Observar:</strong> {{ area.observar }}</p>
-            <p><strong>Começar com:</strong> {{ area.comecar }}</p>
+            @if (area.comecar) {
+              <p><strong>Começar com:</strong> {{ area.comecar }}</p>
+            }
+            @if (area.exemplos) {
+              <p><strong>Exemplos:</strong></p>
+              <ul>
+                @for (exemplo of area.exemplos; track exemplo) {
+                  <li>{{ exemplo }}</li>
+                }
+              </ul>
+            }
+          }
+
+          <!-- Frases a evitar e frases melhores -->
+          @for (troca of seccao.trocas; track troca.evitar) {
+            <div class="troca">
+              <p><strong>Evite:</strong> {{ troca.evitar }}</p>
+              <p><strong>Prefira:</strong> {{ troca.preferir }}</p>
+            </div>
           }
 
           @if (seccao.modelo) {

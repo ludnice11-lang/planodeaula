@@ -510,4 +510,17 @@ describe('App', () => {
     await fixture.whenStable();
     expect(main?.textContent).toContain('Em breve');
   });
+
+  // A sala de 1 ano tem introdução, exemplos e frases a evitar
+  it('should show the report ideas for 1-year-olds', async () => {
+    const fixture = TestBed.createComponent(App);
+    const main = (fixture.nativeElement as HTMLElement).querySelector('main');
+    await TestBed.inject(Router).navigateByUrl('/relatorios/sala-1-ano');
+    await fixture.whenStable();
+    expect(main?.querySelector('h2')?.textContent).toBe('Relatórios: Sala de 1 ano');
+    expect(main?.querySelector('.introducao')).not.toBeNull();
+    expect(main?.querySelectorAll('.cartao').length).toBe(9);
+    expect(main?.querySelectorAll('.troca').length).toBe(5);
+    expect(main?.textContent).toContain('Empilha blocos');
+  });
 });
