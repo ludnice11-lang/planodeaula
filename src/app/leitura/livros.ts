@@ -718,4 +718,175 @@ export const grupos: Grupo[] = [
       },
     ],
   },
+  // 5.º ano
+  {
+    ano: '5',
+    tema: 'Racismo, preconceito e direitos humanos',
+    livros: [
+      {
+        nome: 'O Leão por Cima da Porta',
+        autoria: 'Onjali Q. Raúf (Booksmile, a partir dos 9 anos)',
+        temas: 'racismo, xenofobia, heróis esquecidos',
+        valores: 'orgulho nas origens, justiça',
+        sobre:
+          'Leo e Sangeeta são discriminados pelas suas origens. Um nome numa placa leva-os a procurar heróis de guerra que a História esqueceu.',
+        disciplinas: 'Português, História e Geografia de Portugal, Inglês, Cidadania',
+        conceito: 'A História também depende de quem a conta.',
+        atividade: 'Investigar uma figura pouco conhecida e criar uma placa em sua homenagem.',
+      },
+      {
+        nome: 'Rubra, a Árvore dos Desejos',
+        autoria: 'Katherine Applegate (Fábula)',
+        temas: 'intolerância, imigração, vizinhança',
+        valores: 'acolhimento, coragem',
+        sobre:
+          'Uma árvore centenária, onde as pessoas prendem desejos, tenta ajudar quando a chegada de uma nova família divide o bairro.',
+        disciplinas: 'Português, Ciências Naturais, Educação Visual, Cidadania',
+        conceito: 'O silêncio perante a injustiça também tem efeitos.',
+        atividade: 'Criar uma árvore de desejos para a comunidade e escolher um para concretizar.',
+        nivel: 'Uma loja indica-o a partir dos 12 anos. Ler antes e acompanhar a leitura.',
+      },
+      {
+        nome: 'O Diário de Anne Frank: Diário Gráfico',
+        autoria: 'Anne Frank, Ari Folman e David Polonsky (Porto Editora)',
+        temas: 'Holocausto, antissemitismo (ódio aos judeus), adolescência',
+        valores: 'dignidade, esperança, memória',
+        sobre:
+          'Adaptação em banda desenhada do diário de uma jovem judia escondida durante a Segunda Guerra Mundial.',
+        disciplinas: 'Português (diário), Educação Visual, Cidadania',
+        conceito: 'O preconceito, quando é aceite, pode levar à violência extrema.',
+        atividade: 'Escrever uma página de diário, com a opção de não a mostrar a ninguém.',
+        cuidado:
+          'Inclui temas do corpo e da adolescência e acontecimentos muito duros. É melhor escolher excertos e informar as famílias.',
+      },
+    ],
+  },
+  {
+    ano: '5',
+    tema: 'Igualdade de género e direito à educação',
+    livros: [
+      {
+        nome: 'Eu Sou Malala (edição juvenil)',
+        autoria: 'Malala Yousafzai e Patricia McCormick (Presença)',
+        temas: 'educação, direitos das raparigas, violência',
+        valores: 'coragem, igualdade',
+        sobre: 'Malala conta a sua infância no Paquistão e a luta pelo direito de ir à escola.',
+        disciplinas: 'Português, Inglês, História e Geografia de Portugal, Cidadania',
+        conceito: 'Uma voz pode defender os direitos de muitos.',
+        atividade:
+          'Preparar um discurso de dois minutos sobre um direito que precisa de ser defendido.',
+        cuidado:
+          'Relata um atentado. Não associar a violência de um grupo a toda uma religião ou povo.',
+      },
+    ],
+  },
+  {
+    ano: '5',
+    tema: 'Bullying e respeito pelas diferenças',
+    livros: [
+      {
+        nome: 'Eu, Pedro Palito',
+        autoria: 'Maria Teresa Maia Gonzalez (Porto Editora)',
+        temas: 'bullying, aparência, amizade',
+        valores: 'autoestima, respeito',
+        sobre: 'Uma história em que o respeito pelas diferenças e a amizade vencem o bullying.',
+        disciplinas: 'Português, Cidadania, EMRC, Educação Física',
+        conceito: 'Uma alcunha pode ser uma agressão.',
+        atividade:
+          'Criar um "contrato de turma" sobre a forma como nos tratamos, também nos grupos de mensagens.',
+      },
+      {
+        nome: 'Bullying: Guia de Sobrevivência',
+        autoria: 'Aija Mayrock (Booksmile, a partir dos 10 anos)',
+        temas: 'bullying, cyberbullying, pedir ajuda',
+        valores: 'coragem, confiança',
+        sobre: 'Um guia prático dirigido aos jovens, escrito por quem passou por essa experiência.',
+        disciplinas: 'Cidadania, TIC, Português',
+        conceito: 'A culpa nunca é da vítima.',
+        atividade:
+          'Transformar conselhos em cartazes ou vídeos e criar uma lista de adultos a quem pedir ajuda.',
+      },
+      {
+        nome: 'O Príncipe Nabo',
+        autoria: 'Ilse Losa (Porto Editora, indicado para o 5.º ano)',
+        temas: 'arrogância, troça, aparência',
+        valores: 'humildade, respeito',
+        sobre:
+          'Peça de teatro em que um rei, cansado dos caprichos da filha, decide dar-lhe uma lição.',
+        disciplinas: 'Português (texto dramático), Educação Visual, Educação Musical',
+        conceito: 'Troçar dos outros diz mais sobre quem troça.',
+        atividade:
+          'Encenar uma cena e debater: "O castigo da princesa foi justo? Havia outra forma de ela aprender?"',
+      },
+    ],
+  },
+  {
+    ano: '5',
+    tema: 'Família e crescimento',
+    livros: [
+      {
+        nome: 'Rosa, Minha Irmã Rosa',
+        autoria: 'Alice Vieira (Caminho)',
+        temas: 'ciúmes, irmãos, família',
+        valores: 'afeto, partilha',
+        sobre: 'Mariana deixa de ser filha única e aprende a viver com a chegada de uma irmã.',
+        disciplinas: 'Português, Cidadania, EMRC',
+        conceito: 'Sentir ciúmes é normal, e o amor não se divide: cresce.',
+        atividade: 'Escrever uma carta de Mariana à irmã, para ler dez anos depois.',
+      },
+      {
+        nome: 'O Rapaz de Bronze',
+        autoria: 'Sophia de Mello Breyner Andresen (Porto Editora, indicado para o 5.º ano)',
+        temas: 'vaidade, natureza, imaginação',
+        valores: 'autenticidade, respeito pela natureza',
+        sobre:
+          'Num jardim, uma estátua ganha vida à noite e reina sobre as plantas. Florinda descobre esse mundo mágico.',
+        disciplinas: 'Português, Ciências Naturais, Educação Visual, Educação Musical',
+        conceito: 'O valor de cada ser não depende da aparência nem do estatuto.',
+        atividade: 'Associar flores da história a formas de ser e criar um herbário ilustrado.',
+      },
+    ],
+  },
+  {
+    ano: '5',
+    tema: 'Ambiente, bondade e superação',
+    livros: [
+      {
+        nome: 'A Vida Mágica da Sementinha',
+        autoria: 'Alves Redol (Caminho)',
+        temas: 'ciclo do trigo, trabalho, natureza',
+        valores: 'esforço, valorização de quem trabalha a terra',
+        sobre: 'Acompanha a história de uma semente de trigo.',
+        disciplinas: 'Português, Ciências Naturais, História e Geografia de Portugal',
+        conceito: 'Por detrás de um pão há o trabalho de muitas pessoas.',
+        atividade:
+          'Germinar trigo, registar o crescimento e traçar o percurso "da semente ao pão".',
+      },
+      {
+        nome: 'A Viúva e o Papagaio',
+        autoria: 'Virginia Woolf (várias edições, indicado para o 5.º ano)',
+        temas: 'bondade com os animais, avareza',
+        valores: 'compaixão, gratidão',
+        sobre: 'A Sra. Gage recebe uma herança em ruínas e um papagaio que esconde um segredo.',
+        disciplinas: 'Português, Inglês, Ciências Naturais, Cidadania',
+        conceito: 'A bondade verdadeira não espera recompensa.',
+        atividade:
+          'Recontar a história do ponto de vista do papagaio e recolher bens para uma associação de animais.',
+      },
+      {
+        nome: 'O Rapaz que Prendeu o Vento',
+        autoria: 'William Kamkwamba e Bryan Mealer (Presença)',
+        temas: 'pobreza, fome, ciência, energia',
+        valores: 'persistência, criatividade',
+        sobre:
+          'História real de um rapaz do Malawi que construiu um moinho de vento com materiais improvisados.',
+        disciplinas:
+          'Ciências Naturais, Educação Tecnológica, Matemática, História e Geografia de Portugal, Português',
+        conceito: 'O conhecimento pode transformar uma comunidade.',
+        atividade:
+          'Construir um cata-vento com reciclados, testar vários formatos de pás e registar os resultados.',
+        formato: 'Esta edição não é juvenil. É melhor ser o professor a ler excertos.',
+      },
+    ],
+  },
 ];

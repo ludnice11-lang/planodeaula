@@ -126,4 +126,61 @@ export const guias: Guia[] = [
       { texto: 'O que faltou saber sobre quem foi tratado de forma injusta?' },
     ],
   },
+
+  // 5.º ano
+  {
+    ano: '5',
+    titulo: 'Como trabalhar cada livro',
+    pontos: [
+      { nome: 'Antes', texto: 'investigar a época, o país e o autor.' },
+      {
+        nome: 'Durante',
+        texto:
+          'criar clubes de leitura, com funções que mudam: moderador, investigador, crítico e ilustrador.',
+      },
+      {
+        nome: 'Depois',
+        texto:
+          'produzir algo para outras pessoas: podcast, jornal, exposição, peça ou recensão (texto de opinião sobre um livro).',
+      },
+      {
+        nome: 'Compromisso',
+        texto: 'identificar um problema da escola e apresentar uma proposta à direção.',
+      },
+    ],
+  },
+  {
+    ano: '5',
+    titulo: 'Projeto entre disciplinas: "Vozes que mudam o mundo"',
+    pontos: [
+      { nome: 'Português', texto: 'ler e escrever um texto de opinião.' },
+      {
+        nome: 'História e Geografia de Portugal',
+        texto: 'situar os acontecimentos no tempo e no mapa.',
+      },
+      { nome: 'Inglês', texto: 'criar legendas para a exposição.' },
+      { nome: 'Educação Visual', texto: 'desenhar retratos e cartazes.' },
+      { nome: 'TIC', texto: 'montar uma apresentação ou um vídeo.' },
+      { nome: 'Cidadania', texto: 'organizar um debate aberto à escola.' },
+    ],
+  },
+  {
+    ano: '5',
+    titulo: 'Cuidados com temas sensíveis',
+    pontos: [
+      {
+        nome: 'Não pedir experiências pessoais',
+        texto: 'usar as personagens para falar de bullying, racismo ou violência.',
+      },
+      {
+        nome: 'Deixar uma porta aberta',
+        texto: 'dizer com quem os alunos podem falar em privado.',
+      },
+      {
+        nome: 'Agir',
+        texto:
+          'se houver sinais de bullying ou perigo, seguir os procedimentos da escola. Uma leitura não substitui essa ajuda.',
+      },
+    ],
+  },
 ];

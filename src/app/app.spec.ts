@@ -598,6 +598,7 @@ describe('App', () => {
       [2, 13, 4, 'Passaporte de leitura'],
       [3, 12, 6, 'Que escolha mudou tudo?'],
       [4, 13, 4, 'Perguntas para debate'],
+      [5, 12, 4, 'Vozes que mudam o mundo'],
     ];
     for (const [ano, livros, notas, conselho] of anos) {
       await TestBed.inject(Router).navigateByUrl('/turma/' + ano + '/leitura');
@@ -607,11 +608,5 @@ describe('App', () => {
       expect(main?.querySelectorAll('.nota').length).toBe(notas);
       expect(main?.querySelector('.dicas')?.textContent).toContain(conselho);
     }
-
-    // O 5.º ano ainda não tem livros
-    await TestBed.inject(Router).navigateByUrl('/turma/5/leitura');
-    await fixture.whenStable();
-    expect(main?.querySelectorAll('.livro').length).toBe(0);
-    expect(main?.textContent).toContain('Em breve');
   });
 });
