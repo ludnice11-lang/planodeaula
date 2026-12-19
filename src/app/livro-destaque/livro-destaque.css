@@ -1,0 +1,84 @@
+/* Cartão castanho, para se distinguir do resto da página */
+.destaque {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  max-width: 920px;
+  margin: 24px 0 40px;
+  padding: 40px;
+  border-radius: 24px;
+  background-color: #461e09;
+  box-shadow: 0 12px 32px rgb(70 30 9 / 0.35);
+  color: white;
+  line-height: 1.6;
+}
+
+/* Capa do livro, um pouco inclinada */
+.capa {
+  flex-shrink: 0;
+  width: 280px;
+  max-width: 100%;
+  border: 6px solid white;
+  border-radius: 12px;
+  transform: rotate(-4deg);
+  transition: transform 0.3s;
+}
+
+/* Endireita-se ao passar o rato */
+.destaque:hover .capa {
+  transform: rotate(0);
+}
+
+.etiqueta {
+  display: inline-block;
+  margin: 0;
+  padding: 4px 16px;
+  border-radius: 999px;
+  background-color: #f7efe6;
+  color: #461e09;
+  font-weight: 800;
+}
+
+h3 {
+  margin: 12px 0 0;
+  font-size: 34px;
+  line-height: 1.2;
+}
+
+.autora {
+  margin-top: 4px;
+}
+
+.venda {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+a {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: 999px;
+  background-color: white;
+  color: #461e09;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+/* Fica verde ao passar o rato */
+a:hover {
+  background-color: #2f6f5e;
+  color: white;
+}
+
+/* Telemóvel: a capa fica por cima do texto */
+@media (max-width: 700px) {
+  .destaque {
+    flex-direction: column;
+    padding: 32px 24px;
+    text-align: center;
+  }
+
+  h3 {
+    font-size: 28px;
+  }
+}

@@ -576,4 +576,16 @@ describe('App', () => {
     expect(main?.textContent).toContain('Em desenvolvimento:');
     expect(main?.textContent).toContain('Calcula mentalmente');
   });
+
+  it('should show the featured book only in the reading category', async () => {
+    const fixture = TestBed.createComponent(App);
+    const main = (fixture.nativeElement as HTMLElement).querySelector('main');
+    await TestBed.inject(Router).navigateByUrl('/leitura');
+    await fixture.whenStable();
+    expect(main?.querySelector('.destaque a')?.getAttribute('href')).toContain('fnac.pt');
+
+    await TestBed.inject(Router).navigateByUrl('/artes');
+    await fixture.whenStable();
+    expect(main?.querySelector('.destaque')).toBeNull();
+  });
 });

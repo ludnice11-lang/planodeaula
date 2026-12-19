@@ -1,8 +1,9 @@
 import { Component, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { LivroDestaque } from '../livro-destaque/livro-destaque';
 
 @Component({
-  imports: [RouterLink],
+  imports: [LivroDestaque, RouterLink],
   selector: 'app-escolher-turma',
   // Usa os mesmos botões da página de início
   styleUrl: '../inicio/inicio.css',

@@ -1,4 +1,10 @@
 <h2>{{ titulo() }}</h2>
+
+<!-- O livro só aparece nas Indicações de Leitura -->
+@if (categoria() === 'leitura') {
+  <app-livro-destaque />
+}
+
 <p>Escolhe a turma.</p>
 
 <!-- Cada botão abre a categoria nessa turma -->
