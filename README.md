@@ -1,59 +1,54 @@
-# SitePlanodeaula
+# Planos de Aula
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.2.0.
+![Capa do site Planos de Aula: cabeçalho verde com uma árvore de livros e corujas, o menu das categorias e a mensagem de boas-vindas](imagens/capa.png)
 
-## Development server
+Site com ideias de aulas, jogos e relatórios para professores em Portugal, da creche ao 5.º ano.
 
-To start a local development server, run:
+Criei este projeto unindo a minha experiência como educadora ao que estou a aprender em programação.
 
-```bash
-ng serve
-```
+## Veja o site
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+[Clique aqui para abrir o Planos de Aula](https://ludnice11-lang.github.io/planodeaula/)
 
-## Code scaffolding
+## O que tem no site
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+- **Atividades por disciplina**: Expressões Dramáticas, Artes, Matemática, Estudo do Meio, Português, Inglês, Atividade Física e Desportiva, Cidadania e Desenvolvimento, e Educação Moral e Religiosa Católica
+- **Jogos**: para a sala de aula, ao ar livre, em grupo e de tabuleiro
+- **Escolha da turma**: as atividades e os jogos estão organizados do 1.º ao 5.º ano
+- **Relatórios**: ideias de escrita e uma lista de verificação, da creche ao 1.º ano
+- **Dicas para o professor** ao lado das atividades
 
-```bash
-ng generate component component-name
-```
+## Tecnologias usadas
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+- Angular
+- HTML
+- CSS
+- TypeScript
+- GitHub Actions
+- GitHub Pages
 
-```bash
-ng generate --help
-```
+## O que aprendi
 
-## Building
+- Dividir um site em Angular em várias páginas, cada uma com o seu endereço
+- Repetir blocos na página com `@for`, usando listas
+- Mostrar o conteúdo certo conforme a turma escolhida
+- Adaptar o site ao telemóvel, com um menu que abre e fecha
+- Publicar o site com um robô do GitHub Actions
 
-To build the project run:
+## Como abrir no computador
 
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
+Na primeira vez, instalar os pacotes:
 
 ```bash
-ng e2e
+npm install
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+Depois, ligar o site e abrir <http://localhost:4200>:
 
-## Additional Resources
+```bash
+npm start
+```
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+---
+
+Criado por Ludnice Machado
