@@ -46,6 +46,16 @@
             @if (area.comecar) {
               <p><strong>Começar com:</strong> {{ area.comecar }}</p>
             }
+            <!-- Frases para cada situação do aluno -->
+            @if (area.pontos) {
+              <ul>
+                @for (ponto of area.pontos; track ponto.texto) {
+                  <li>
+                    <strong>{{ ponto.nome }}:</strong> {{ ponto.texto }}
+                  </li>
+                }
+              </ul>
+            }
             @if (area.exemplos) {
               @if (area.observar) {
                 <p><strong>Exemplos:</strong></p>

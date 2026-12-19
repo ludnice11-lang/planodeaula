@@ -9,6 +9,7 @@ interface Area {
   nome: string;
   observar?: string;
   comecar?: string;
+  pontos?: Ponto[];
   exemplos?: string[];
 }
 
@@ -1392,6 +1393,297 @@ export const textos: TextoRelatorio[] = [
       'Os próximos passos estão claros?',
       'O texto é único, e não uma cópia de outro relatório?',
       'O documento segue o modelo da instituição?',
+      'O texto foi relido por outra pessoa?',
+    ],
+  },
+  {
+    sala: '1-ano',
+    introducao:
+      'No 1.º ano, a criança aprende a ler, a escrever e a calcular, e adapta-se às rotinas da escola. O relatório deve mostrar o que já aprendeu, como aprende e de que apoio precisa. Servem de base as Aprendizagens Essenciais, documento oficial que indica o que se espera em cada ano. Cada escola tem também os seus critérios e o seu modelo, que devem ser confirmados.',
+    seccoes: [
+      {
+        titulo: 'Ideias de título',
+        pontos: [
+          { texto: 'Relatório de Apreciação: 1.º Ano' },
+          { texto: 'Apreciação Descritiva das Aprendizagens' },
+          { texto: 'As Minhas Primeiras Letras e Números' },
+          { texto: 'Já Sei Ler o Mundo' },
+          { texto: 'Um Ano de Grandes Conquistas' },
+        ],
+      },
+      {
+        titulo: 'Estrutura',
+        pontos: [
+          {
+            nome: 'Identificação',
+            texto: 'nome, turma, período ou semestre e professor(a). Vai no cabeçalho.',
+          },
+          {
+            nome: 'Introdução',
+            texto: 'adaptação à escola, atitude e participação. Ocupa 1 parágrafo.',
+          },
+          {
+            nome: 'Desenvolvimento',
+            texto: 'aprendizagens por disciplina, com exemplos. Ocupa 2 a 4 frases por disciplina.',
+          },
+          { nome: 'Atitudes', texto: 'autonomia, empenho, relações e regras. Ocupa 1 parágrafo.' },
+          {
+            nome: 'Conclusão',
+            texto:
+              'progressos, aspetos a melhorar, estratégias e mensagem à família. Ocupa 1 parágrafo.',
+          },
+        ],
+      },
+      {
+        titulo: 'Como iniciar',
+        pontos: [
+          { nome: 'Pela adaptação', texto: '"O/A [Nome] adaptou-se bem à rotina do 1.º ano e..."' },
+          {
+            nome: 'Adaptação gradual',
+            texto: '"A adaptação ao 1.º ciclo tem sido gradual, e o/a [Nome] mostra-se..."',
+          },
+          { nome: 'Pela atitude', texto: '"O/A [Nome] é um/a aluno/a interessado/a, que..."' },
+          { nome: 'Pela participação', texto: '"Nas aulas, o/a [Nome] participa..."' },
+          { nome: 'Pela evolução', texto: '"Ao longo deste período, o/a [Nome] progrediu em..."' },
+        ],
+      },
+      {
+        titulo: 'Áreas a apreciar',
+        areas: [
+          {
+            nome: 'Português',
+            observar:
+              'oralidade, sons, letras, leitura, compreensão, caligrafia, escrita de palavras e frases.',
+            pontos: [
+              {
+                nome: 'Com segurança',
+                texto: '"Lê pequenos textos com fluência crescente e compreende o que lê."',
+              },
+              {
+                nome: 'Em desenvolvimento',
+                texto: '"Lê palavras e frases simples e está a ganhar fluência."',
+              },
+              {
+                nome: 'Com apoio',
+                texto:
+                  '"Reconhece as letras trabalhadas e precisa de apoio para as juntar em sílabas e palavras."',
+              },
+              {
+                nome: 'Escrita',
+                texto: '"Escreve frases simples e começa a usar a maiúscula e o ponto final."',
+              },
+            ],
+          },
+          {
+            nome: 'Matemática',
+            observar: 'contagem, números, adição e subtração, problemas, formas, medidas, dados.',
+            pontos: [
+              { nome: 'Com segurança', texto: '"Calcula mentalmente e explica como pensou."' },
+              {
+                nome: 'Em desenvolvimento',
+                texto: '"Resolve adições e subtrações com apoio de materiais ou desenhos."',
+              },
+              {
+                nome: 'Com apoio',
+                texto:
+                  '"Está a consolidar a relação entre o número e a quantidade, com o uso de objetos."',
+              },
+            ],
+          },
+          {
+            nome: 'Estudo do Meio',
+            observar: 'curiosidade, corpo, família, escola, natureza, tempo, experiências.',
+            exemplos: [
+              '"Faz perguntas pertinentes e partilha o que sabe."',
+              '"Observa, compara e regista descobertas por meio de desenhos e palavras."',
+            ],
+          },
+          {
+            nome: 'Educação Artística',
+            observar: 'artes visuais, expressão dramática, música e dança.',
+            exemplos: [
+              '"Explora os materiais com criatividade e aprecia os trabalhos dos colegas."',
+              '"Participa com entusiasmo em canções e dramatizações."',
+            ],
+          },
+          {
+            nome: 'Educação Física',
+            observar: 'coordenação, equilíbrio, jogos, regras, cooperação.',
+            exemplos: [
+              '"Realiza percursos com coordenação e respeita as regras dos jogos."',
+              '"Está a ganhar confiança nos saltos e nos exercícios de equilíbrio."',
+            ],
+          },
+          {
+            nome: 'Cidadania e atitudes',
+            observar:
+              'respeito, entreajuda, responsabilidade, organização, atenção, gestão das emoções.',
+            exemplos: [
+              '"Relaciona-se bem com os colegas e oferece ajuda."',
+              '"Cuida dos materiais e começa a organizar-se com autonomia."',
+              '"Está a aprender a levantar a mão e a esperar pela sua vez."',
+            ],
+          },
+        ],
+        nota: 'Outras componentes: incluir apenas as que o aluno frequenta, como Apoio ao Estudo, Inglês, EMRC ou outras atividades.',
+      },
+      {
+        titulo: 'Adaptar ao momento do ano',
+        pontos: [
+          {
+            nome: 'Início',
+            texto: 'adaptação, rotinas, linguagem oral, primeiras letras e números.',
+          },
+          { nome: 'Meio', texto: 'evolução na leitura, na escrita, no cálculo e na autonomia.' },
+          {
+            nome: 'Final',
+            texto:
+              'balanço das aprendizagens, comparação com o ponto de partida e preparação para o 2.º ano.',
+          },
+        ],
+      },
+      {
+        titulo: 'Banco de palavras',
+        pontos: [
+          {
+            nome: 'Características',
+            texto:
+              'empenhado/a, interessado/a, participativo/a, responsável, organizado/a, curioso/a, persistente, cooperante.',
+          },
+          {
+            nome: 'Verbos',
+            texto:
+              'identifica, lê, compreende, escreve, calcula, resolve, explica, aplica, coopera.',
+          },
+          {
+            nome: 'Grau de autonomia',
+            texto: 'com autonomia, com segurança, com apoio pontual, com apoio frequente.',
+          },
+          {
+            nome: 'Evolução',
+            texto:
+              'progrediu, consolidou, está a desenvolver, revela melhorias, necessita de reforçar.',
+          },
+        ],
+      },
+      {
+        titulo: 'Como falar de dificuldades',
+        trocas: [
+          {
+            evitar: '"Não sabe ler."',
+            preferir:
+              '"Identifica várias letras e está a desenvolver a leitura de palavras, com apoio."',
+          },
+          {
+            evitar: '"Tem má letra."',
+            preferir: '"Está a melhorar o traçado das letras e o respeito pelas linhas."',
+          },
+          {
+            evitar: '"É fraco/a a Matemática."',
+            preferir: '"Necessita de reforçar o cálculo, com recurso a materiais concretos."',
+          },
+          {
+            evitar: '"Está sempre distraído/a."',
+            preferir: '"Beneficia de tarefas curtas e de orientação para manter a atenção."',
+          },
+          {
+            evitar: '"É lento/a."',
+            preferir: '"Precisa de mais tempo para concluir as tarefas, que realiza com cuidado."',
+          },
+          {
+            evitar: '"Porta-se mal."',
+            preferir:
+              '"Está a interiorizar as regras da sala e responde bem a orientações claras."',
+          },
+        ],
+        nota: 'Fórmula útil: o que já faz + o que precisa de desenvolver + como vamos ajudar. Por exemplo: "Lê palavras simples com segurança. Precisa de desenvolver a leitura de frases. Para isso, faremos leituras curtas diárias, a pares e com o professor."',
+      },
+      {
+        titulo: 'Estratégias que se podem sugerir',
+        areas: [
+          {
+            nome: 'Na escola',
+            exemplos: [
+              'Leitura a pares ou em pequeno grupo.',
+              'Uso de materiais concretos na Matemática.',
+              'Tarefas divididas em passos.',
+              'Mais tempo e reforço positivo.',
+            ],
+          },
+          {
+            nome: 'Em casa',
+            exemplos: [
+              'Ler em conjunto 10 minutos por dia.',
+              'Escrever listas, bilhetes e legendas.',
+              'Contar objetos e jogar com dados ou cartas.',
+              'Preparar a mochila com a criança.',
+            ],
+          },
+        ],
+      },
+      {
+        titulo: 'Como concluir',
+        pontos: [
+          {
+            nome: 'Bom progresso',
+            texto:
+              '"O/A [Nome] fez um percurso muito positivo. Deve continuar a ler e a escrever com regularidade."',
+          },
+          {
+            nome: 'Progresso gradual',
+            texto: '"Tem evoluído ao seu ritmo e beneficiará da continuação do apoio na leitura."',
+          },
+          {
+            nome: 'Necessidade de apoio',
+            texto:
+              '"Continuaremos a trabalhar em parceria com a família para reforçar [aprendizagem]."',
+          },
+          {
+            nome: 'Final do ano',
+            texto:
+              '"Termina o 1.º ano com conquistas importantes e motivação para continuar a aprender."',
+          },
+        ],
+      },
+      {
+        titulo: 'Modelo para preencher',
+        modelo: [
+          'O/A [Nome] [adaptação ao 1.º ano]. É um/a aluno/a [duas características], que participa [forma de participação].',
+          'Em Português, [leitura], [compreensão] e [escrita]. Em Matemática, [números e cálculo] e resolve problemas [grau de autonomia].',
+          'Em Estudo do Meio, mostra interesse por [tema]. Na Educação Artística, [exemplo], e na Educação Física, [exemplo].',
+          'Na relação com os outros, [atitude]. Quanto à autonomia, [organização e realização das tarefas].',
+          'Destacamos [principal progresso]. Deve continuar a desenvolver [aspeto], através de [estratégia]. Agradecemos à família [mensagem].',
+        ],
+      },
+    ],
+    cuidados: [
+      {
+        nome: 'Coerência',
+        texto: 'o texto deve corresponder à avaliação atribuída e aos registos do professor.',
+      },
+      {
+        nome: 'Exemplos concretos',
+        texto: 'dizer o que o aluno faz, em vez de usar só "bom" ou "fraco".',
+      },
+      { nome: 'Comparar só com ele próprio', texto: 'não referir a posição na turma.' },
+      { nome: 'Linguagem clara', texto: 'a família deve compreender sem precisar de explicações.' },
+      {
+        nome: 'Sem diagnósticos',
+        texto:
+          'não sugerir dislexia, hiperatividade ou outras condições. As preocupações seguem os procedimentos da escola e conversam-se com a família.',
+      },
+      {
+        nome: 'Privacidade',
+        texto: 'não incluir dados de saúde, situações familiares nem nomes de outros alunos.',
+      },
+    ],
+    verificar: [
+      'O nome, a turma e o período estão certos?',
+      'Todas as disciplinas têm uma apreciação?',
+      'Há pelo menos um progresso concreto?',
+      'As dificuldades incluem estratégias de apoio?',
+      'O texto está de acordo com a avaliação e os critérios da escola?',
+      'O documento segue o modelo do agrupamento?',
       'O texto foi relido por outra pessoa?',
     ],
   },

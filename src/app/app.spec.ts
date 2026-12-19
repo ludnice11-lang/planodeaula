@@ -495,7 +495,7 @@ describe('App', () => {
     }
   });
 
-  // A creche já tem textos. As salas sem textos mostram "Em breve"
+  // A creche tem os seus textos. Um endereço errado avisa que a sala não existe
   it('should show the nursery report ideas', async () => {
     const fixture = TestBed.createComponent(App);
     const main = (fixture.nativeElement as HTMLElement).querySelector('main');
@@ -506,9 +506,9 @@ describe('App', () => {
     expect(main?.querySelector('.dicas')?.textContent).toContain('Evitar rótulos');
     expect(main?.textContent).not.toContain('Em breve');
 
-    await TestBed.inject(Router).navigateByUrl('/relatorios/1-ano');
+    await TestBed.inject(Router).navigateByUrl('/relatorios/nao-existe');
     await fixture.whenStable();
-    expect(main?.textContent).toContain('Em breve');
+    expect(main?.textContent).toContain('Sala não encontrada');
   });
 
   // A sala de 1 ano tem introdução, exemplos e frases a evitar
@@ -561,5 +561,18 @@ describe('App', () => {
     expect(main?.querySelectorAll('.cartao').length).toBe(20);
     expect(main?.querySelectorAll('input[type="checkbox"]').length).toBe(8);
     expect(main?.textContent).toContain('Quatro Anos, Mil Ideias');
+  });
+
+  // O 1.º ano tem frases para cada situação do aluno
+  it('should show the report ideas for the 1st year', async () => {
+    const fixture = TestBed.createComponent(App);
+    const main = (fixture.nativeElement as HTMLElement).querySelector('main');
+    await TestBed.inject(Router).navigateByUrl('/relatorios/1-ano');
+    await fixture.whenStable();
+    expect(main?.querySelector('h2')?.textContent).toBe('Relatórios: 1.º ano');
+    expect(main?.querySelectorAll('.cartao').length).toBe(11);
+    expect(main?.querySelectorAll('.troca').length).toBe(6);
+    expect(main?.textContent).toContain('Em desenvolvimento:');
+    expect(main?.textContent).toContain('Calcula mentalmente');
   });
 });
