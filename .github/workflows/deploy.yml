@@ -1,0 +1,64 @@
+# Robô que publica o site no GitHub Pages.
+# Atenção: neste ficheiro, os espaços no início das linhas são importantes.
+
+name: Publicar no GitHub Pages
+
+# Quando trabalha
+on:
+  push:
+    branches: [master] # sempre que eu fizer push
+  workflow_dispatch: # ou quando eu carregar no botão, no separador Actions
+
+# Autorizações de que precisa
+permissions:
+  contents: read # ler o código
+  pages: write # publicar o site
+  id-token: write # provar que é o meu robô
+
+# Uma publicação de cada vez
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  # Tarefa 1: construir o site
+  construir:
+    runs-on: ubuntu-latest
+    steps:
+      # Copiar o código
+      - uses: actions/checkout@v5
+
+      # Instalar o Node
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+
+      # Instalar os pacotes do projeto
+      - run: npm ci
+
+      # Perguntar ao GitHub o endereço do site (/planodeaula)
+      - id: pages
+        uses: actions/configure-pages@v5
+
+      # Transformar o Angular em HTML, CSS e JavaScript
+      - run: npx ng build --base-href "${{ steps.pages.outputs.base_path }}/"
+
+      # Permitir abrir e atualizar as páginas internas
+      - run: cp dist/site-planodeaula/browser/index.html dist/site-planodeaula/browser/404.html
+
+      # Entregar a pasta final
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist/site-planodeaula/browser
+
+  # Tarefa 2: pôr o site no ar
+  publicar:
+    needs: construir # espera pela tarefa 1
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
