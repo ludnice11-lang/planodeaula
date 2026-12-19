@@ -39,6 +39,7 @@ describe('App', () => {
       ['atividade-fisica', 'Atividade Física e Desportiva'],
       ['cidadania', 'Cidadania e Desenvolvimento'],
       ['moral-catolica', 'Educação Moral e Religiosa Católica'],
+      ['leitura', 'Indicações de Leitura'],
     ];
     for (const [endereco, titulo] of categorias) {
       compiled.querySelector<HTMLAnchorElement>('.menu a[href="/' + endereco + '"]')?.click();

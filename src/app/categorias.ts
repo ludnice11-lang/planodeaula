@@ -10,4 +10,5 @@ export const categorias = [
   { nome: 'Atividade Física e Desportiva', endereco: 'atividade-fisica' },
   { nome: 'Cidadania e Desenvolvimento', endereco: 'cidadania' },
   { nome: 'Educação Moral e Religiosa Católica', endereco: 'moral-catolica' },
+  { nome: 'Indicações de Leitura', endereco: 'leitura' },
 ];
