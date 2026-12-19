@@ -11,6 +11,7 @@ export interface Livro {
   cuidado?: string;
   reflexao?: string;
   nivel?: string;
+  formato?: string;
 }
 
 // Livros do mesmo ano e do mesmo tema
@@ -532,6 +533,188 @@ export const grupos: Grupo[] = [
         conceito: 'É mais fácil odiar quem não conhecemos.',
         atividade: 'Comparar "o que me disseram dele" e "o que descobri".',
         cuidado: 'Atenção a alunos que viveram a guerra ou têm família nessa situação.',
+      },
+    ],
+  },
+  // 4.º ano
+  {
+    ano: '4',
+    tema: 'Racismo, refugiados e direitos humanos',
+    livros: [
+      {
+        nome: 'Nelson Mandela',
+        autoria: 'María Isabel Sánchez Vegara, com ilustrações de Alison Hawkins (Nuvem de Letras)',
+        temas: 'racismo, apartheid (sistema que separava as pessoas pela cor da pele)',
+        valores: 'justiça, perdão, persistência',
+        sobre:
+          'Biografia ilustrada do homem que lutou contra o racismo na África do Sul e se tornou presidente.',
+        disciplinas: 'Português (biografia), Estudo do Meio, Inglês, Cidadania',
+        conceito: 'O racismo pode estar nas pessoas e também nas leis.',
+        atividade:
+          'Criar uma linha do tempo e escrever um discurso de um minuto por uma causa justa.',
+      },
+      {
+        nome: 'O Rapaz ao Fundo da Sala',
+        autoria: 'Onjali Q. Raúf (Booksmile)',
+        temas: 'refugiados, preconceito, bullying',
+        valores: 'amizade, solidariedade',
+        sobre:
+          'Quatro crianças tentam aproximar-se de Ahmet, o novo colega, e descobrem que é refugiado e está separado da família.',
+        disciplinas: 'Português, Estudo do Meio (mapas), Cidadania',
+        conceito: 'Acolher é ter curiosidade sem invadir.',
+        atividade: 'Criar um guia de boas-vindas da turma, em várias línguas.',
+        formato: 'Livro longo, ideal para ler por capítulos.',
+      },
+      {
+        nome: 'A Inspiradora História de Aristides',
+        autoria: 'Elizabeth Brown',
+        temas: 'Segunda Guerra Mundial, refugiados, desobediência',
+        valores: 'coragem, consciência',
+        sobre:
+          'Conta como o cônsul português Aristides de Sousa Mendes deu vistos a refugiados, contra as ordens de Salazar.',
+        disciplinas: 'Estudo do Meio (História), Português, Cidadania, EMRC',
+        conceito: 'Fazer o que é certo pode ter um preço.',
+        atividade: 'Debater o dilema: "Obedecer à ordem ou ajudar as pessoas?"',
+        cuidado: 'Falar do Holocausto com verdade, mas sem imagens nem pormenores violentos.',
+      },
+    ],
+  },
+  {
+    ano: '4',
+    tema: 'Bullying e diferenças humanas',
+    livros: [
+      {
+        nome: 'Wonder - Milagre',
+        autoria: 'R. J. Palacio',
+        temas: 'bullying, diferença no rosto, escola nova',
+        valores: 'bondade, aceitação',
+        sobre:
+          'Auggie, um menino com uma diferença no rosto, vai à escola pela primeira vez. A história é contada por várias personagens.',
+        disciplinas: 'Português, Cidadania, Expressão Dramática',
+        conceito: 'Quem assiste ao bullying também faz uma escolha.',
+        atividade: 'Reescrever uma cena do ponto de vista de outra personagem.',
+        formato: 'É um livro extenso. No 4.º ano, é melhor ser o professor a ler excertos.',
+      },
+      {
+        nome: 'Matilda',
+        autoria: 'Roald Dahl (Oficina do Livro, a partir dos 10 anos)',
+        temas: 'injustiça, leitura, abuso de poder',
+        valores: 'inteligência, coragem, amor pelos livros',
+        sobre:
+          'Uma menina brilhante, desvalorizada pela família, enfrenta uma diretora cruel e encontra apoio numa professora.',
+        disciplinas: 'Português, Matemática, Cidadania, Expressão Dramática',
+        conceito:
+          'As crianças merecem ser respeitadas e devem pedir ajuda a um adulto de confiança.',
+        atividade: 'Criar a estante da Matilda, com recomendações da turma.',
+        cuidado: 'Há adultos que maltratam crianças, ainda que num tom de humor.',
+      },
+      {
+        nome: 'O Veado Florido',
+        autoria: 'António Torrado (edição recente: Asa, com ilustrações de Cristina Valadas)',
+        temas: 'diferença, liberdade, natureza',
+        valores: 'respeito, sensibilidade',
+        sobre: 'Um veado raro e maravilhoso desperta o desejo de o possuir.',
+        disciplinas: 'Português, Estudo do Meio, Educação Artística',
+        conceito: 'Admirar não é ser dono.',
+        atividade:
+          'Debater se os animais selvagens devem viver em cativeiro e criar um veado com materiais naturais.',
+      },
+    ],
+  },
+  {
+    ano: '4',
+    tema: 'Igualdade de género',
+    livros: [
+      {
+        nome: '100 Mulheres Imigrantes Que Mudaram o Mundo',
+        autoria: 'Elena Favilli (Nuvem de Tinta, terceiro volume de Raparigas Rebeldes)',
+        temas: 'igualdade, migração, profissões',
+        valores: 'determinação, coragem',
+        sobre: 'Reúne pequenas biografias de mulheres que mudaram de país e se destacaram.',
+        disciplinas: 'Português, Estudo do Meio, Matemática (dados), Inglês',
+        conceito: 'Quem chega a um país também o enriquece.',
+        atividade: 'Marcar os percursos num mapa e entrevistar uma mulher da comunidade.',
+      },
+    ],
+  },
+  {
+    ano: '4',
+    tema: 'Amizade, promessas e responsabilidade',
+    livros: [
+      {
+        nome: 'História de Uma Gaivota e do Gato Que a Ensinou a Voar',
+        autoria: 'Luis Sepúlveda (Porto Editora)',
+        temas: 'amizade entre diferentes, poluição, crescimento',
+        valores: 'lealdade, entreajuda',
+        sobre:
+          'O gato Zorbas promete a uma gaivota, vítima de uma maré negra, cuidar do seu ovo e ensinar a cria a voar.',
+        disciplinas: 'Português, Estudo do Meio, Cidadania, Educação Artística',
+        conceito:
+          'Gostar de quem é diferente é mais difícil e mais rico do que gostar de quem é igual.',
+        atividade:
+          'Fazer a experiência do óleo na água com uma pena e escrever uma promessa possível de cumprir.',
+      },
+      {
+        nome: 'A Fada Oriana',
+        autoria: 'Sophia de Mello Breyner Andresen (Porto Editora)',
+        temas: 'promessa, vaidade, natureza',
+        valores: 'responsabilidade, humildade',
+        sobre:
+          'Uma fada encarregada de cuidar da floresta esquece os seus deveres ao encantar-se com a própria beleza.',
+        disciplinas: 'Português, Estudo do Meio, Expressão Dramática, EMRC',
+        conceito: 'As nossas escolhas têm efeito nos outros.',
+        atividade: 'Fazer um mapa de consequências: "O que aconteceu a quem dependia dela?"',
+      },
+      {
+        nome: 'O Principezinho',
+        autoria: 'Antoine de Saint-Exupéry (várias edições)',
+        temas: 'amizade, solidão, perda',
+        valores: 'cuidado, responsabilidade',
+        sobre: 'Um menino de um pequeno planeta viaja e aprende o que é criar laços.',
+        disciplinas: 'Português, Estudo do Meio (planetas), Educação Artística',
+        conceito: 'O que tem mais valor nem sempre se vê.',
+        atividade:
+          'Inventar um planeta, o seu habitante e aquilo que ele ainda precisa de aprender.',
+      },
+    ],
+  },
+  {
+    ano: '4',
+    tema: 'Partilha, ambiente e gratidão',
+    livros: [
+      {
+        nome: 'O Segredo do Rio',
+        autoria: 'Miguel Sousa Tavares (Porto Editora, indicado para o 4.º e o 5.º ano)',
+        temas: 'amizade, natureza, dificuldades da família',
+        valores: 'lealdade, respeito pela natureza',
+        sobre:
+          'Um rapaz que vive junto a um rio faz amizade com um peixe, e essa amizade é posta à prova.',
+        disciplinas: 'Português, Estudo do Meio, Educação Artística',
+        conceito: 'Às vezes, é preciso escolher entre duas coisas importantes.',
+        atividade: 'Investigar um rio da região e criar um cartaz de proteção.',
+      },
+      {
+        nome: 'A Noite de Natal',
+        autoria:
+          'Sophia de Mello Breyner Andresen, com ilustrações de Jorge Nesbitt (Porto Editora)',
+        temas: 'Natal, pobreza, desigualdade',
+        valores: 'partilha, compaixão',
+        sobre:
+          'Joana lembra-se do amigo Manuel, que não terá presentes, e decide partilhar o que tem.',
+        disciplinas: 'Português, Cidadania, EMRC, Música',
+        conceito: 'A solidariedade trata o outro como igual, e não como inferior.',
+        atividade: 'Organizar um gesto solidário durante o ano, e não só no Natal.',
+      },
+      {
+        nome: 'O Homem que Plantava Árvores',
+        autoria: 'Jean Giono (várias edições, a partir dos 9 ou 10 anos)',
+        temas: 'ambiente, paciência, esperança',
+        valores: 'persistência, generosidade',
+        sobre: 'Um pastor planta árvores, dia após dia, e transforma uma região deserta.',
+        disciplinas: 'Estudo do Meio, Português, Matemática, Cidadania',
+        conceito: 'Podemos fazer o bem sem esperar aplauso.',
+        atividade:
+          'Plantar uma árvore e calcular: se plantássemos 10 por semana, quantas seriam em 52 semanas? (520)',
       },
     ],
   },

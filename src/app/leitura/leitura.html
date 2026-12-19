@@ -28,6 +28,9 @@
             @if (livro.nivel) {
               <p class="nota"><strong>Nível:</strong> {{ livro.nivel }}</p>
             }
+            @if (livro.formato) {
+              <p class="nota"><strong>Formato:</strong> {{ livro.formato }}</p>
+            }
             @if (livro.cuidado) {
               <p class="nota"><strong>Cuidado:</strong> {{ livro.cuidado }}</p>
             }

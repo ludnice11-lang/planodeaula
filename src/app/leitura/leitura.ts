@@ -22,6 +22,7 @@ export class Leitura {
     'Livros com valores, para ler em voz alta e conversar com a turma.',
     'Livros com valores, para ler em conjunto, ler algumas partes sozinho e escrever sobre a história.',
     'Livros com valores, para debater, ler em grupo e comparar personagens.',
+    'Livros com valores, para ler por capítulos, em voz alta ou em pequenos grupos, ao longo de várias semanas.',
   ];
   introducao = computed(() => this.introducoes[Number(this.ano()) - 1]);
 }

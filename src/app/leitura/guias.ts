@@ -97,4 +97,33 @@ export const guias: Guia[] = [
       { texto: 'Onde vês esta situação na vida real?' },
     ],
   },
+
+  // 4.º ano
+  {
+    ano: '4',
+    titulo: 'Como trabalhar cada livro',
+    pontos: [
+      { nome: 'Antes', texto: 'pesquisar o autor, a época e o lugar da história.' },
+      { nome: 'Durante', texto: 'manter um diário de leitura com citações, perguntas e opiniões.' },
+      {
+        nome: 'Depois',
+        texto:
+          'escolher um projeto: debate, podcast, carta ao autor, teatro ou booktrailer (pequeno vídeo que convida a ler).',
+      },
+      {
+        nome: 'Compromisso',
+        texto: 'identificar um problema parecido na comunidade e propor uma ação.',
+      },
+    ],
+  },
+  {
+    ano: '4',
+    titulo: 'Perguntas para debate',
+    pontos: [
+      { texto: 'Quem tinha poder na história? Usou-o bem?' },
+      { texto: 'Há alguma situação em que seja certo desobedecer?' },
+      { texto: 'Que personagem mudou mais, e porquê?' },
+      { texto: 'O que faltou saber sobre quem foi tratado de forma injusta?' },
+    ],
+  },
 ];
