@@ -12,6 +12,7 @@ import { Grupo } from './grupo/grupo';
 import { Ingles } from './ingles/ingles';
 import { Inicio } from './inicio/inicio';
 import { Jogos } from './jogos/jogos';
+import { Leitura } from './leitura/leitura';
 import { Matematica } from './matematica/matematica';
 import { MoralCatolica } from './moral-catolica/moral-catolica';
 import { Portugues } from './portugues/portugues';
@@ -47,6 +48,7 @@ export const routes: Routes = [
   { path: 'turma/:ano/cidadania', component: Cidadania },
   { path: 'turma/:ano/moral-catolica', component: MoralCatolica },
   { path: 'turma/:ano/ingles', component: Ingles },
+  { path: 'turma/:ano/leitura', component: Leitura },
   { path: 'turma/:ano/jogos', component: Jogos },
   { path: 'turma/:ano/jogos/sala-de-aula', component: SalaDeAula },
   { path: 'turma/:ano/jogos/ar-livre', component: ArLivre },

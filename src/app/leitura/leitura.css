@@ -1,0 +1,42 @@
+/* Título de cada tema. O primeiro fica encostado ao topo */
+.tema {
+  margin: 40px 0 16px;
+  color: #2f6f5e;
+  font-size: 22px;
+}
+
+.tema:first-child {
+  margin-top: 0;
+}
+
+/* Cartão de cada livro */
+.livro {
+  margin-bottom: 16px;
+  padding: 24px;
+  border-radius: 24px;
+  background-color: white;
+  line-height: 1.5;
+}
+
+.livro h4 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.livro p {
+  margin: 8px 0;
+}
+
+.livro .autoria {
+  margin: 0 0 16px;
+  color: #2f6f5e;
+  font-weight: 700;
+}
+
+/* Reflexões e cuidados, com fundo verde-claro */
+.livro .nota {
+  margin: 16px 0 0;
+  padding: 12px 20px;
+  border-left: 4px solid #2f6f5e;
+  background-color: #eef4f1;
+}

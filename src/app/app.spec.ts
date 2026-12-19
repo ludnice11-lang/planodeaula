@@ -588,4 +588,20 @@ describe('App', () => {
     await fixture.whenStable();
     expect(main?.querySelector('.destaque')).toBeNull();
   });
+
+  it('should show the books of the 1st year', async () => {
+    const fixture = TestBed.createComponent(App);
+    const main = (fixture.nativeElement as HTMLElement).querySelector('main');
+    await TestBed.inject(Router).navigateByUrl('/turma/1/leitura');
+    await fixture.whenStable();
+    expect(main?.querySelectorAll('.tema').length).toBe(5);
+    expect(main?.querySelectorAll('.livro').length).toBe(13);
+    expect(main?.querySelectorAll('.nota').length).toBe(5);
+
+    // Os outros anos ainda não têm livros
+    await TestBed.inject(Router).navigateByUrl('/turma/2/leitura');
+    await fixture.whenStable();
+    expect(main?.querySelectorAll('.livro').length).toBe(0);
+    expect(main?.textContent).toContain('Em breve');
+  });
 });
