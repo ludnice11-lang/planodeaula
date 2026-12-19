@@ -63,11 +63,60 @@
 
 /* Uma pergunta por linha */
 .cartao label {
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: 12px;
   margin-bottom: 8px;
+  padding: 10px 14px;
+  border-radius: 16px;
+  background-color: #f7efe6;
   cursor: pointer;
+  transition: background-color 0.2s;
 }
 
+/* A linha fica verde clara ao passar o rato e depois de marcada */
+.cartao label:hover,
+.cartao label:has(input:checked) {
+  background-color: #dcebe5;
+}
+
+/* Botão redondo, em vez do quadradinho do navegador */
 .cartao input {
-  accent-color: #2f6f5e;
+  appearance: none;
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 26px;
+  height: 26px;
+  margin: 0;
+  border: 2px solid #2f6f5e;
+  border-radius: 50%;
+  background-color: white;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+/* O visto está sempre lá, mas com tamanho zero */
+.cartao input::before {
+  content: '✓';
+  color: white;
+  font-weight: 800;
+  line-height: 1;
+  transform: scale(0);
+  transition: transform 0.2s;
+}
+
+/* Ao marcar, o botão fica verde e o visto cresce */
+.cartao input:checked {
+  background-color: #2f6f5e;
+}
+
+.cartao input:checked::before {
+  transform: scale(1);
+}
+
+/* Contorno para quem usa o teclado */
+.cartao input:focus-visible {
+  outline: 3px solid #461e09;
+  outline-offset: 2px;
 }
