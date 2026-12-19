@@ -1,10 +1,11 @@
 import { Component, computed, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { EspacoCriar } from '../espaco-criar/espaco-criar';
 import { guias } from './guias';
 import { grupos } from './livros';
 
 @Component({
-  imports: [RouterLink],
+  imports: [EspacoCriar, RouterLink],
   selector: 'app-leitura',
   styleUrl: './leitura.css',
   templateUrl: './leitura.html',

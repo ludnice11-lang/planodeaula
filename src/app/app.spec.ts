@@ -607,6 +607,8 @@ describe('App', () => {
       expect(main?.querySelectorAll('.livro').length).toBe(livros);
       expect(main?.querySelectorAll('.nota').length).toBe(notas);
       expect(main?.querySelector('.dicas')?.textContent).toContain(conselho);
+      expect(main?.querySelector('.criar')?.textContent).toContain(ano + '.º ano');
+      expect(main?.querySelectorAll('.criar article').length).toBe(3);
     }
   });
 });

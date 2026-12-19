@@ -4,6 +4,8 @@
 @if (gruposDoAno().length) {
   <p>{{ introducao() }}</p>
 
+  <app-espaco-criar [ano]="ano()" />
+
   <div class="colunas">
     <div class="lista">
       <!-- Um título por tema, com os seus livros -->

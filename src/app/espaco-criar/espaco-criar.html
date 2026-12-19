@@ -1,0 +1,55 @@
+<!-- "details" abre e fecha sozinho ao clicar no "summary" -->
+<details class="criar">
+  <summary>
+    <span class="lampada" aria-hidden="true"><span class="luz">💡</span></span>
+    <span>
+      <strong class="titulo">Espaço Criar</strong>
+      <span class="convite">Acende a lâmpada e descobre ideias para o {{ ano() }}.º ano</span>
+    </span>
+  </summary>
+
+  <p class="geral">Atividades que servem para qualquer livro.</p>
+
+  <!-- Uma folha por ideia -->
+  <div class="ideias">
+    @for (ideia of ideiasDoAno(); track ideia.nome) {
+      <article class="folha">
+        <h3>{{ ideia.nome }}</h3>
+        <p><strong>Quando:</strong> {{ ideia.quando }}</p>
+        <p><strong>Como:</strong> {{ ideia.como }}</p>
+        <p><strong>Material:</strong> {{ ideia.material }}</p>
+        <ol>
+          @for (passo of ideia.passos; track passo) {
+            <li>{{ passo }}</li>
+          }
+        </ol>
+
+        <!-- Só aparece se a ideia tiver desafios -->
+        @if (ideia.desafios) {
+          <p><strong>Desafios:</strong></p>
+          <ul>
+            @for (desafio of ideia.desafios; track desafio) {
+              <li>{{ desafio }}</li>
+            }
+          </ul>
+        }
+
+        <p><strong>Objetivo:</strong> {{ ideia.objetivo }}</p>
+        <p><strong>Habilidades:</strong> {{ ideia.habilidades }}</p>
+      </article>
+    }
+  </div>
+
+  <!-- Conselhos para todos os anos -->
+  <div class="folha conselhos">
+    <h3>Dicas para os professores</h3>
+    <p><strong>Objetivo geral:</strong> {{ objetivoGeral }}</p>
+    <ul>
+      @for (dica of dicas; track dica.nome) {
+        <li>
+          <strong>{{ dica.nome }}:</strong> {{ dica.texto }}
+        </li>
+      }
+    </ul>
+  </div>
+</details>
