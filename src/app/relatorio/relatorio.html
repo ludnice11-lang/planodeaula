@@ -13,7 +13,15 @@
   <div class="colunas">
     <div class="lista">
       <!-- Um cartão por secção -->
-      @for (seccao of texto.seccoes; track seccao.titulo) {
+      @for (seccao of texto.seccoes; track $index) {
+        <!-- Só aparece quando começa uma parte nova -->
+        @if (seccao.parte) {
+          <h2 class="parte">{{ seccao.parte }}</h2>
+        }
+        @if (seccao.parteTexto) {
+          <p>{{ seccao.parteTexto }}</p>
+        }
+
         <section class="cartao">
           <h3>{{ seccao.titulo }}</h3>
 
@@ -32,12 +40,16 @@
 
           @for (area of seccao.areas; track area.nome) {
             <h4>{{ area.nome }}</h4>
-            <p><strong>Observar:</strong> {{ area.observar }}</p>
+            @if (area.observar) {
+              <p><strong>Observar:</strong> {{ area.observar }}</p>
+            }
             @if (area.comecar) {
               <p><strong>Começar com:</strong> {{ area.comecar }}</p>
             }
             @if (area.exemplos) {
-              <p><strong>Exemplos:</strong></p>
+              @if (area.observar) {
+                <p><strong>Exemplos:</strong></p>
+              }
               <ul>
                 @for (exemplo of area.exemplos; track exemplo) {
                   <li>{{ exemplo }}</li>

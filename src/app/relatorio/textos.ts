@@ -7,7 +7,7 @@ interface Ponto {
 // Uma área a observar na criança
 interface Area {
   nome: string;
-  observar: string;
+  observar?: string;
   comecar?: string;
   exemplos?: string[];
 }
@@ -20,6 +20,9 @@ interface Troca {
 
 // Cada secção é um cartão branco. O "?" quer dizer que pode faltar
 interface Seccao {
+  // Título grande por cima do cartão, quando começa uma parte nova
+  parte?: string;
+  parteTexto?: string;
   titulo: string;
   pontos?: Ponto[];
   areas?: Area[];
@@ -947,6 +950,447 @@ export const textos: TextoRelatorio[] = [
       'Há uma pergunta, uma frase ou uma criação da criança?',
       'Os desafios incluem as estratégias de apoio?',
       'Os próximos passos estão claros?',
+      'O documento segue o modelo da instituição?',
+      'O texto foi relido por outra pessoa?',
+    ],
+  },
+  {
+    sala: 'pre-escolar',
+    introducao:
+      'O relatório conta à família como a criança aprende, participa e evolui. No pré-escolar, a avaliação é descritiva: não há notas nem comparações entre crianças. As áreas seguem as Orientações Curriculares para a Educação Pré-Escolar (OCEPE). Como usar: a Parte A serve para todas as idades. As Partes B, C e D trazem exemplos para cada uma. A Parte E ajuda a rever e a terminar o texto.',
+    seccoes: [
+      {
+        parte: 'Parte A: base comum',
+        titulo: 'Estrutura',
+        pontos: [
+          {
+            nome: 'Identificação',
+            texto: 'nome, idade, sala, período e educador(a). Vai no cabeçalho.',
+          },
+          {
+            nome: 'Introdução',
+            texto: 'integração, bem-estar e forma de participar. Ocupa 1 parágrafo.',
+          },
+          {
+            nome: 'Desenvolvimento',
+            texto: 'aprendizagens por área, com exemplos. Ocupa 1 parágrafo por área.',
+          },
+          {
+            nome: 'Voz da criança',
+            texto: 'uma frase, opinião ou criação sua. Ocupa 1 a 3 linhas.',
+          },
+          {
+            nome: 'Conclusão',
+            texto: 'progressos, próximos passos e mensagem à família. Ocupa 1 parágrafo.',
+          },
+        ],
+      },
+      {
+        titulo: 'O que observar em cada área',
+        pontos: [
+          {
+            nome: 'Formação Pessoal e Social',
+            texto: 'autonomia, autoestima, cooperação, regras, emoções, respeito pela diferença.',
+          },
+          {
+            nome: 'Educação Física',
+            texto: 'equilíbrio, coordenação, jogos, regras, confiança no corpo.',
+          },
+          {
+            nome: 'Educação Artística',
+            texto: 'desenho, pintura, modelagem, teatro, música, dança.',
+          },
+          {
+            nome: 'Linguagem Oral e Abordagem à Escrita',
+            texto:
+              'vocabulário, diálogo, histórias, sons, rimas, interesse pela leitura e pela escrita.',
+          },
+          {
+            nome: 'Matemática',
+            texto: 'contagem, formas, padrões, medidas, resolução de problemas.',
+          },
+          {
+            nome: 'Conhecimento do Mundo',
+            texto: 'experiências, natureza, comunidade, tecnologia, curiosidade.',
+          },
+          {
+            nome: 'Forma de aprender',
+            texto: 'iniciativa, concentração, persistência, criatividade.',
+          },
+        ],
+      },
+      {
+        titulo: 'Perguntas que ajudam a escrever',
+        pontos: [
+          { texto: 'O que escolhe fazer quando pode decidir?' },
+          { texto: 'Com quem brinca, e de que forma?' },
+          { texto: 'O que faz perante uma dificuldade?' },
+          { texto: 'O que já consegue que não conseguia no início do ano?' },
+          { texto: 'Que pergunta ou frase sua me ficou na memória?' },
+        ],
+      },
+      {
+        parte: 'Parte B: 4 anos',
+        parteTexto:
+          'Nesta idade, valorizar: a imaginação, as amizades, as conversas, a participação em grupo e a autonomia.',
+        titulo: 'Ideias de título',
+        pontos: [
+          { texto: 'Imaginar, Criar e Descobrir' },
+          { texto: 'As Minhas Histórias e Amizades' },
+          { texto: 'Quatro Anos, Mil Ideias' },
+        ],
+      },
+      {
+        titulo: 'Como iniciar',
+        pontos: [
+          { texto: '"O/A [Nome] participa com entusiasmo na vida do grupo e..."' },
+          { texto: '"Dotado/a de grande imaginação, o/a [Nome]..."' },
+          { texto: '"Ao longo deste período, o/a [Nome] tem mostrado maior confiança em..."' },
+        ],
+      },
+      {
+        titulo: 'Exemplos por área',
+        areas: [
+          {
+            nome: 'Formação Pessoal e Social',
+            exemplos: [
+              '"Estabelece amizades e procura soluções para pequenos conflitos."',
+              '"Realiza com autonomia as rotinas de higiene e alimentação."',
+            ],
+          },
+          {
+            nome: 'Educação Física',
+            exemplos: [
+              '"Salta, equilibra-se e lança a bola com crescente coordenação."',
+              '"Compreende e respeita regras de jogos simples."',
+            ],
+          },
+          {
+            nome: 'Educação Artística',
+            exemplos: [
+              '"Os seus desenhos apresentam mais pormenores e contam histórias."',
+              '"No faz de conta, cria enredos e distribui papéis pelos colegas."',
+            ],
+          },
+          {
+            nome: 'Linguagem Oral e Abordagem à Escrita',
+            exemplos: [
+              '"Conta vivências com uma sequência cada vez mais clara."',
+              '"Diverte-se com rimas e reconhece o seu nome e o de alguns colegas."',
+            ],
+          },
+          {
+            nome: 'Matemática',
+            exemplos: [
+              "\"Conta objetos e compara quantidades, usando 'mais' e 'menos'.\"",
+              '"Continua padrões simples, como vermelho, azul, vermelho, azul."',
+            ],
+          },
+          {
+            nome: 'Conhecimento do Mundo',
+            exemplos: [
+              '"Faz perguntas, levanta hipóteses e observa os resultados das experiências."',
+              '"Conhece algumas profissões e fala sobre a sua comunidade."',
+            ],
+          },
+        ],
+      },
+      {
+        titulo: 'Próximos passos possíveis',
+        pontos: [
+          { texto: 'Esperar pela sua vez e ouvir os outros.' },
+          { texto: 'Alargar o vocabulário e recontar histórias.' },
+          { texto: 'Experimentar novos materiais e jogos com regras.' },
+        ],
+      },
+      {
+        parte: 'Parte C: 5 anos',
+        parteTexto:
+          'Nesta idade, valorizar: a responsabilidade, o trabalho em projeto, a explicação das ideias e a curiosidade pelas letras e pelos números.',
+        titulo: 'Ideias de título',
+        pontos: [
+          { texto: 'Pensar, Participar e Crescer' },
+          { texto: 'Os Meus Projetos e Descobertas' },
+          { texto: 'Já Tenho Muito para Contar' },
+        ],
+      },
+      {
+        titulo: 'Como iniciar',
+        pontos: [
+          { texto: '"O/A [Nome] revela-se uma criança responsável e participativa, que..."' },
+          { texto: '"Nos projetos do grupo, o/a [Nome] contribui com..."' },
+          { texto: '"Este ano, o/a [Nome] consolidou a sua autonomia e..."' },
+        ],
+      },
+      {
+        titulo: 'Exemplos por área',
+        areas: [
+          {
+            nome: 'Formação Pessoal e Social',
+            exemplos: [
+              '"Assume tarefas na sala e cumpre-as com responsabilidade."',
+              '"Expressa a sua opinião e começa a considerar a dos colegas."',
+            ],
+          },
+          {
+            nome: 'Educação Física',
+            exemplos: [
+              '"Participa em percursos e jogos que exigem coordenação e estratégia."',
+              '"Coopera com a equipa e lida cada vez melhor com a derrota."',
+            ],
+          },
+          {
+            nome: 'Educação Artística',
+            exemplos: [
+              '"Planeia as suas criações e escolhe os materiais."',
+              '"Participa em dramatizações, usando a voz e o corpo com expressividade."',
+            ],
+          },
+          {
+            nome: 'Linguagem Oral e Abordagem à Escrita',
+            exemplos: [
+              '"Explica as suas ideias e faz perguntas para saber mais."',
+              '"Identifica sons iniciais e rimas e divide palavras em sílabas."',
+              '"Escreve o seu nome e mostra interesse em copiar ou tentar escrever palavras."',
+            ],
+          },
+          {
+            nome: 'Matemática',
+            exemplos: [
+              '"Resolve pequenos problemas de juntar e retirar, com apoio de objetos."',
+              '"Identifica formas geométricas e cria os seus próprios padrões."',
+            ],
+          },
+          {
+            nome: 'Conhecimento do Mundo',
+            exemplos: [
+              '"Participa em pesquisas e regista descobertas por meio de desenhos."',
+              '"Revela preocupação com a natureza e separa os resíduos."',
+            ],
+          },
+        ],
+      },
+      {
+        titulo: 'Próximos passos possíveis',
+        pontos: [
+          { texto: 'Concluir tarefas com maior autonomia.' },
+          { texto: 'Argumentar e tomar decisões em grupo.' },
+          { texto: 'Continuar a explorar os sons, as letras e os números a brincar.' },
+        ],
+      },
+      {
+        parte: 'Parte D: 6 anos e transição para o 1.º ciclo',
+        parteTexto:
+          'Nesta idade, valorizar: a autoconfiança, a organização, a iniciativa e a motivação para a nova etapa.',
+        titulo: 'Ideias de título',
+        pontos: [
+          { texto: 'Pronto/a para Novas Aventuras' },
+          { texto: 'O Meu Caminho até à Escola' },
+          { texto: 'Levo na Mochila Tudo o que Aprendi' },
+        ],
+      },
+      {
+        titulo: 'Como iniciar',
+        pontos: [
+          { texto: '"A terminar o seu percurso no pré-escolar, o/a [Nome]..."' },
+          { texto: '"O/A [Nome] mostra-se confiante e curioso/a perante a entrada no 1.º ciclo."' },
+          { texto: '"Ao olhar para o caminho percorrido, destacamos..."' },
+        ],
+      },
+      {
+        titulo: 'Exemplos por área',
+        areas: [
+          {
+            nome: 'Formação Pessoal e Social',
+            exemplos: [
+              '"Organiza os seus materiais e toma iniciativa nas tarefas."',
+              '"Ajuda os colegas e participa na procura de soluções justas."',
+            ],
+          },
+          {
+            nome: 'Educação Física',
+            exemplos: [
+              '"Combina movimentos com coordenação e controla melhor a força e a velocidade."',
+              '"Conhece as regras dos jogos e ajuda a explicá-las."',
+            ],
+          },
+          {
+            nome: 'Educação Artística',
+            exemplos: [
+              '"Representa ideias com pormenor e explica as suas escolhas."',
+              '"Cria histórias, personagens e movimentos em colaboração com os colegas."',
+            ],
+          },
+          {
+            nome: 'Linguagem Oral e Abordagem à Escrita',
+            exemplos: [
+              '"Conta histórias com princípio, meio e fim."',
+              '"Reconhece algumas letras e relaciona-as com os sons."',
+              '"Compreende que a escrita serve para comunicar e usa-a nas brincadeiras."',
+            ],
+          },
+          {
+            nome: 'Matemática',
+            exemplos: [
+              '"Conta, compara e ordena quantidades com segurança."',
+              '"Explica como pensou para resolver um problema."',
+            ],
+          },
+          {
+            nome: 'Conhecimento do Mundo',
+            exemplos: [
+              '"Planeia experiências simples e compara o que previu com o que aconteceu."',
+              '"Usa noções de tempo, como ontem, hoje e amanhã."',
+            ],
+          },
+        ],
+      },
+      {
+        titulo: 'Falar da transição',
+        pontos: [
+          {
+            texto: '"Demonstra interesse pela escola e fala com entusiasmo do que quer aprender."',
+          },
+          {
+            texto:
+              '"Manifesta alguma ansiedade perante a mudança, que temos acolhido através de conversas e histórias."',
+          },
+          {
+            texto:
+              '"Leva consigo a curiosidade e a vontade de aprender, que serão importantes na nova etapa."',
+          },
+        ],
+        nota: 'Atenção: ler e escrever não é requisito para entrar no 1.º ciclo. Se houver dúvidas sobre a entrada na escola, devem ser conversadas com a família e tratadas pelos procedimentos próprios, e não decididas no relatório.',
+      },
+      {
+        parte: 'Parte E: terminar e rever',
+        titulo: 'Banco de palavras',
+        pontos: [
+          {
+            nome: 'Características',
+            texto:
+              'participativo/a, autónomo/a, criativo/a, responsável, cooperante, reflexivo/a, perseverante, comunicativo/a, sensível.',
+          },
+          {
+            nome: 'Verbos',
+            texto:
+              'argumenta, planeia, coopera, investiga, explica, organiza, representa, propõe, resolve.',
+          },
+          {
+            nome: 'Evolução',
+            texto:
+              'consolidou, demonstra crescente autonomia, com regularidade, com apoio pontual, está a desenvolver.',
+          },
+          {
+            nome: 'Ligação entre ideias',
+            texto: 'no que respeita a, relativamente a, neste âmbito, de igual modo, por sua vez.',
+          },
+        ],
+      },
+      {
+        titulo: 'Como falar de momentos desafiantes',
+        trocas: [
+          {
+            evitar: '"É distraído/a."',
+            preferir: '"Mantém-se mais envolvido/a em propostas curtas ou práticas."',
+          },
+          {
+            evitar: '"É conversador/a de mais."',
+            preferir: '"Gosta muito de comunicar e está a aprender a gerir os momentos de escuta."',
+          },
+          {
+            evitar: '"Tem mau perder."',
+            preferir: '"Está a aprender a lidar com a derrota, com o apoio do grupo."',
+          },
+          {
+            evitar: '"É preguiçoso/a."',
+            preferir: '"Precisa de incentivo para iniciar ou concluir algumas tarefas."',
+          },
+          {
+            evitar: '"Não sabe as letras."',
+            preferir: '"Começa a interessar-se pelas letras, sobretudo as do seu nome."',
+          },
+          {
+            evitar: '"Não está preparado/a para a escola."',
+            preferir: '"Continuaremos a apoiar [aspeto concreto], em parceria com a família."',
+          },
+        ],
+      },
+      {
+        titulo: 'Como concluir',
+        pontos: [
+          {
+            nome: 'Progressos',
+            texto: '"Destacamos a evolução em [área], visível quando [exemplo]."',
+          },
+          {
+            nome: 'Próximos passos',
+            texto: '"Continuaremos a promover situações que reforcem..."',
+          },
+          {
+            nome: 'Ligação a casa',
+            texto:
+              '"Sugerimos jogos de tabuleiro, leitura partilhada e pequenas tarefas do dia a dia."',
+          },
+          {
+            nome: 'Despedida',
+            texto:
+              '"Foi um privilégio acompanhar este percurso. Desejamos-lhe muitas descobertas felizes."',
+          },
+          { nome: 'Família', texto: '"Agradecemos a confiança e a colaboração."' },
+        ],
+      },
+      {
+        titulo: 'Modelo para preencher',
+        modelo: [
+          'O/A [Nome], de [idade], é uma criança [duas características]. Está [integração no grupo] e participa [forma de participação].',
+          'Na Formação Pessoal e Social, [autonomia, relações e regras].',
+          'No domínio da linguagem, [comunicação, histórias e escrita]. Na Matemática, [exemplo]. Na Educação Artística, revela preferência por [expressão], e na Educação Física, [conquista].',
+          'No Conhecimento do Mundo, interessou-se por [tema ou projeto], onde [contributo].',
+          'Nas suas palavras: "[frase da criança]".',
+          'Perante os desafios, [reação], e temos apoiado através de [estratégia].',
+          'Destacamos [principal progresso]. Continuaremos a promover [próximo passo]. Agradecemos à família [mensagem].',
+        ],
+        nota: 'Para os finalistas, acrescentar: "Ao iniciar o 1.º ciclo, leva consigo [qualidade ou aprendizagem]. Desejamos-lhe [mensagem]."',
+      },
+    ],
+    cuidados: [
+      {
+        nome: 'Mostrar com exemplos',
+        texto: '"Propôs votar no nome do peixe" diz mais do que "É participativo".',
+      },
+      {
+        nome: 'Comparar só com ela própria',
+        texto: 'referir a evolução desde o período anterior.',
+      },
+      {
+        nome: 'Equilibrar',
+        texto: 'incluir conquistas e aspetos a apoiar, com as estratégias usadas.',
+      },
+      {
+        nome: 'Escrever para a família',
+        texto: 'explicar os termos técnicos ou trocá-los por palavras simples.',
+      },
+      {
+        nome: 'Não sugerir diagnósticos',
+        texto: 'as preocupações conversam-se primeiro com a família, em privado.',
+      },
+      {
+        nome: 'Evitar estereótipos',
+        texto: 'não usar ideias feitas sobre o género, a cultura ou a família.',
+      },
+      {
+        nome: 'Proteger a privacidade',
+        texto: 'não referir o nome nem mostrar a imagem de outras crianças.',
+      },
+    ],
+    verificar: [
+      'O nome, a idade e as datas estão certos?',
+      'Todas as áreas têm um exemplo real?',
+      'A voz da criança está presente?',
+      'Os desafios incluem as estratégias de apoio?',
+      'Os próximos passos estão claros?',
+      'O texto é único, e não uma cópia de outro relatório?',
       'O documento segue o modelo da instituição?',
       'O texto foi relido por outra pessoa?',
     ],

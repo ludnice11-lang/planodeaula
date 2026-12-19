@@ -506,7 +506,7 @@ describe('App', () => {
     expect(main?.querySelector('.dicas')?.textContent).toContain('Evitar rótulos');
     expect(main?.textContent).not.toContain('Em breve');
 
-    await TestBed.inject(Router).navigateByUrl('/relatorios/pre-escolar');
+    await TestBed.inject(Router).navigateByUrl('/relatorios/1-ano');
     await fixture.whenStable();
     expect(main?.textContent).toContain('Em breve');
   });
@@ -548,5 +548,18 @@ describe('App', () => {
     expect(main?.querySelectorAll('.troca').length).toBe(6);
     expect(main?.querySelectorAll('input[type="checkbox"]').length).toBe(7);
     expect(main?.textContent).toContain('Formação Pessoal e Social');
+  });
+
+  // O pré-escolar está dividido em 5 partes
+  it('should show the preschool report ideas in parts', async () => {
+    const fixture = TestBed.createComponent(App);
+    const main = (fixture.nativeElement as HTMLElement).querySelector('main');
+    await TestBed.inject(Router).navigateByUrl('/relatorios/pre-escolar');
+    await fixture.whenStable();
+    expect(main?.querySelector('h2')?.textContent).toBe('Relatórios: Pré-escolar');
+    expect(main?.querySelectorAll('.parte').length).toBe(5);
+    expect(main?.querySelectorAll('.cartao').length).toBe(20);
+    expect(main?.querySelectorAll('input[type="checkbox"]').length).toBe(8);
+    expect(main?.textContent).toContain('Quatro Anos, Mil Ideias');
   });
 });

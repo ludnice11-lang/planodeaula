@@ -19,7 +19,7 @@ export const salas = [
   {
     nome: 'Pré-escolar',
     endereco: 'pre-escolar',
-    descricao: 'Relatórios antes da entrada na escola.',
+    descricao: 'Relatórios para crianças dos 4 aos 6 anos.',
   },
   { nome: '1.º ano', endereco: '1-ano', descricao: 'Relatórios para o início do 1.º ciclo.' },
 ];
