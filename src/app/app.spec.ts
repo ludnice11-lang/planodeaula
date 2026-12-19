@@ -523,4 +523,17 @@ describe('App', () => {
     expect(main?.querySelectorAll('.troca').length).toBe(5);
     expect(main?.textContent).toContain('Empilha blocos');
   });
+
+  // A sala de 2 anos tem os seus próprios textos
+  it('should show the report ideas for 2-year-olds', async () => {
+    const fixture = TestBed.createComponent(App);
+    const main = (fixture.nativeElement as HTMLElement).querySelector('main');
+    await TestBed.inject(Router).navigateByUrl('/relatorios/sala-2-anos');
+    await fixture.whenStable();
+    expect(main?.querySelector('h2')?.textContent).toBe('Relatórios: Sala de 2 anos');
+    expect(main?.querySelectorAll('.cartao').length).toBe(9);
+    expect(main?.querySelectorAll('.troca').length).toBe(6);
+    expect(main?.textContent).toContain('Eu Sou Capaz!');
+    expect(main?.textContent).not.toContain('Já Sei, Já Consigo!');
+  });
 });

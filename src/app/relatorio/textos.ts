@@ -443,4 +443,264 @@ export const textos: TextoRelatorio[] = [
       'O texto foi relido por outra pessoa?',
     ],
   },
+  {
+    sala: 'sala-2-anos',
+    introducao:
+      'Entre os 24 e os 36 meses, a criança fala cada vez mais, brinca ao faz de conta e quer afirmar a sua vontade. O relatório deve mostrar como comunica, se relaciona e conquista autonomia.',
+    seccoes: [
+      {
+        titulo: 'Ideias de título',
+        pontos: [
+          { texto: 'Relatório de Apreciação: Sala dos 2 Anos' },
+          { texto: 'Eu Sou Capaz!' },
+          { texto: 'Crescer a Brincar' },
+          { texto: 'As Minhas Palavras e Descobertas' },
+          { texto: 'Pequenos Exploradores' },
+        ],
+      },
+      {
+        titulo: 'Estrutura',
+        pontos: [
+          {
+            nome: 'Identificação',
+            texto: 'nome, idade, sala, período e educador(a). Vai no cabeçalho.',
+          },
+          {
+            nome: 'Introdução',
+            texto: 'integração no grupo, bem-estar e forma de ser. Ocupa 1 parágrafo.',
+          },
+          {
+            nome: 'Desenvolvimento',
+            texto: 'observações por área, com exemplos. Ocupa 1 parágrafo curto por área.',
+          },
+          {
+            nome: 'Conclusão',
+            texto: 'conquistas, próximos passos e mensagem à família. Ocupa 1 parágrafo.',
+          },
+        ],
+      },
+      {
+        titulo: 'Como iniciar',
+        pontos: [
+          { nome: 'Pela integração', texto: '"O/A [Nome] está bem integrado/a no grupo e..."' },
+          { nome: 'Pela forma de ser', texto: '"O/A [Nome] é uma criança comunicativa, que..."' },
+          {
+            nome: 'Pela autonomia',
+            texto: '"\'Eu faço sozinho/a!\' é uma das frases que melhor descreve..."',
+          },
+          {
+            nome: 'Pelos interesses',
+            texto: '"Nas brincadeiras, o/a [Nome] revela especial interesse por..."',
+          },
+          { nome: 'Pela evolução', texto: '"Ao longo destes meses, o/a [Nome] tem vindo a..."' },
+        ],
+      },
+      {
+        titulo: 'Áreas a observar',
+        areas: [
+          {
+            nome: 'Adaptação e bem-estar',
+            observar: 'chegada, segurança, participação na vida da sala, reação a mudanças.',
+            exemplos: [
+              '"Chega bem-disposto/a e escolhe logo uma brincadeira."',
+              '"Perante situações novas, observa primeiro e participa quando se sente seguro/a."',
+            ],
+          },
+          {
+            nome: 'Relações e emoções',
+            observar:
+              'amizades, partilha, espera, empatia, regras, forma de lidar com a frustração.',
+            exemplos: [
+              '"Procura os colegas para brincar e já revela algumas preferências."',
+              '"Começa a dar nome ao que sente, dizendo que está triste ou zangado/a."',
+              '"Consola os colegas quando os vê chorar."',
+            ],
+          },
+          {
+            nome: 'Identidade e autonomia',
+            observar:
+              'dizer o nome, reconhecer os seus pertences, fazer escolhas, afirmar a vontade.',
+            exemplos: [
+              '"Reconhece o seu cabide e arruma a mochila com ajuda."',
+              '"Gosta de escolher e expressa com clareza o que quer."',
+            ],
+          },
+          {
+            nome: 'Movimento',
+            observar: 'correr, saltar, trepar, equilibrar-se, lançar e chutar.',
+            exemplos: [
+              '"Corre com segurança e começa a saltar com os dois pés."',
+              '"Sobe e desce degraus com apoio."',
+            ],
+          },
+          {
+            nome: 'Motricidade fina (movimentos pequenos das mãos)',
+            observar: 'encaixes, enfiamentos, rasgagem, colagem, modelagem, riscos e círculos.',
+            exemplos: [
+              '"Faz enfiamentos com peças grandes e completa puzzles simples."',
+              '"Rasga e cola papel com crescente precisão."',
+            ],
+          },
+          {
+            nome: 'Comunicação e linguagem',
+            observar:
+              'vocabulário, pequenas frases, perguntas, compreensão, interesse por histórias.',
+            exemplos: [
+              '"Constrói pequenas frases, como \'quero mais água\'."',
+              '"Faz perguntas e conta pequenos acontecimentos do seu dia."',
+              '"Escuta histórias curtas e antecipa partes que já conhece."',
+            ],
+          },
+          {
+            nome: 'Brincadeira e faz de conta',
+            observar: 'imitação do quotidiano, criação de personagens, brincadeira com os outros.',
+            exemplos: [
+              '"Na área da casinha, cozinha, cuida dos bonecos e imita conversas ao telefone."',
+              '"Transforma objetos: um bloco pode ser um telefone ou um carro."',
+            ],
+          },
+          {
+            nome: 'Descoberta do mundo',
+            observar:
+              'cores, tamanhos, quantidades, animais, natureza, relações de causa e efeito.',
+            exemplos: [
+              '"Agrupa objetos por cor ou tamanho."',
+              '"No exterior, observa os insetos e recolhe folhas com entusiasmo."',
+            ],
+          },
+          {
+            nome: 'Música e expressão artística',
+            observar: 'canções, dança, instrumentos, pintura, modelagem.',
+            exemplos: [
+              '"Canta partes das canções e acompanha-as com gestos."',
+              '"Explora a tinta com as mãos e fala sobre o que criou."',
+            ],
+          },
+          {
+            nome: 'Rotinas e cuidados pessoais',
+            observar: 'refeições, sono, higiene, vestir e despir, desfralde.',
+            exemplos: [
+              '"Come sozinho/a com a colher e começa a usar o garfo."',
+              '"Lava as mãos com orientação do adulto."',
+              '"O processo de desfralde decorre ao seu ritmo, em articulação com a família."',
+            ],
+          },
+        ],
+      },
+      {
+        titulo: 'Banco de palavras',
+        pontos: [
+          {
+            nome: 'Características',
+            texto:
+              'comunicativo/a, imaginativo/a, curioso/a, independente, sensível, enérgico/a, decidido/a, atento/a.',
+          },
+          {
+            nome: 'Verbos',
+            texto: 'nomeia, pergunta, constrói, imagina, escolhe, partilha, participa, recria.',
+          },
+          {
+            nome: 'Evolução',
+            texto:
+              'já é capaz de, com crescente autonomia, com orientação, de forma espontânea, tem vindo a.',
+          },
+          {
+            nome: 'Ligação entre ideias',
+            texto: 'para além disso, do mesmo modo, por outro lado, neste momento.',
+          },
+        ],
+      },
+      {
+        titulo: 'Como falar de momentos desafiantes',
+        trocas: [
+          {
+            evitar: '"Faz muitas birras."',
+            preferir:
+              '"Está a aprender a lidar com a frustração e acalma-se com o apoio do adulto."',
+          },
+          {
+            evitar: '"É desobediente."',
+            preferir: '"Afirma a sua vontade e está a compreender as regras do grupo."',
+          },
+          {
+            evitar: '"Bate nos colegas."',
+            preferir:
+              '"Em situações de conflito, por vezes reage com o corpo. Incentivamos o uso das palavras."',
+          },
+          {
+            evitar: '"Fala mal."',
+            preferir:
+              '"Comunica com intenção, e continuamos a apoiar o alargamento do vocabulário."',
+          },
+          {
+            evitar: '"Não para quieto/a."',
+            preferir: '"É uma criança ativa, que prefere propostas com movimento."',
+          },
+          {
+            evitar: '"Ainda usa fralda."',
+            preferir: '"Está a iniciar o desfralde, respeitando os seus sinais."',
+          },
+        ],
+      },
+      {
+        titulo: 'Como concluir',
+        pontos: [
+          {
+            nome: 'Conquistas',
+            texto: '"Destacamos, neste período, a evolução na linguagem e na autonomia."',
+          },
+          {
+            nome: 'Próximos passos',
+            texto: '"Continuaremos a promover momentos de partilha e de brincadeira em grupo."',
+          },
+          {
+            nome: 'Transição',
+            texto: '"Sentimos o/a [Nome] confiante para os desafios da próxima etapa."',
+          },
+          {
+            nome: 'Família',
+            texto: '"Agradecemos a colaboração e a confiança no nosso trabalho."',
+          },
+        ],
+      },
+      {
+        titulo: 'Modelo para preencher',
+        modelo: [
+          'O/A [Nome], de [idade], é uma criança [duas características]. Está [integração no grupo] e mostra-se [bem-estar].',
+          'Na relação com os colegas, [o que se observou]. Perante a frustração, [reação e apoio]. Expressa-se através de [palavras ou frases] e gosta de [histórias, conversas ou canções].',
+          'Nas brincadeiras, prefere [área ou jogo], onde [exemplo de faz de conta]. A nível motor, já [conquista] e revela interesse por [pintura, encaixes ou jogos].',
+          'Nas rotinas, [refeições, sono e higiene], com [grau de autonomia].',
+          'Destacamos [principal conquista]. Continuaremos a apoiar [próximo passo], respeitando o seu ritmo. Agradecemos à família [mensagem].',
+        ],
+      },
+    ],
+    cuidados: [
+      { nome: 'Usar a voz da criança', texto: 'uma frase dita por ela torna o relatório único.' },
+      {
+        nome: 'Descrever antes de interpretar',
+        texto: 'contar o que aconteceu, e em que contexto.',
+      },
+      {
+        nome: 'Respeitar os ritmos',
+        texto: 'a fala e o desfralde variam muito. Não apresentar atrasos nem comparar crianças.',
+      },
+      {
+        nome: 'Não sugerir diagnósticos',
+        texto: 'as preocupações conversam-se primeiro com a família, em privado.',
+      },
+      {
+        nome: 'Evitar estereótipos',
+        texto: 'não associar brincadeiras ou comportamentos a ser menino ou menina.',
+      },
+      { nome: 'Proteger a privacidade', texto: 'não referir o nome de outras crianças.' },
+    ],
+    verificar: [
+      'O nome, a idade e as datas estão certos?',
+      'Cada área tem um exemplo real?',
+      'Há uma frase ou um momento próprio da criança?',
+      'Os desafios incluem o apoio dado pela equipa?',
+      'Os próximos passos estão claros?',
+      'O texto foi relido por outra pessoa?',
+    ],
+  },
 ];
