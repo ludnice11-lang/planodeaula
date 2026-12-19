@@ -596,6 +596,7 @@ describe('App', () => {
     const anos: [number, number, number, string][] = [
       [1, 13, 5, 'Nunca usar um aluno como exemplo'],
       [2, 13, 4, 'Passaporte de leitura'],
+      [3, 12, 6, 'Que escolha mudou tudo?'],
     ];
     for (const [ano, livros, notas, conselho] of anos) {
       await TestBed.inject(Router).navigateByUrl('/turma/' + ano + '/leitura');
@@ -607,7 +608,7 @@ describe('App', () => {
     }
 
     // Os outros anos ainda não têm livros
-    await TestBed.inject(Router).navigateByUrl('/turma/3/leitura');
+    await TestBed.inject(Router).navigateByUrl('/turma/4/leitura');
     await fixture.whenStable();
     expect(main?.querySelectorAll('.livro').length).toBe(0);
     expect(main?.textContent).toContain('Em breve');

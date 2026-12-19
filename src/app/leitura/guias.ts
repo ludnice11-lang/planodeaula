@@ -65,4 +65,36 @@ export const guias: Guia[] = [
       },
     ],
   },
+
+  // 3.º ano
+  {
+    ano: '3',
+    titulo: 'Como trabalhar cada livro',
+    pontos: [
+      { nome: 'Antes', texto: 'investigar o autor e prever a história.' },
+      {
+        nome: 'Durante',
+        texto: 'registar num diário de leitura uma frase, uma dúvida e uma emoção.',
+      },
+      {
+        nome: 'Depois',
+        texto:
+          'fazer um círculo de leitura, em que cada aluno tem uma função: resumir, perguntar, ilustrar ou relacionar com a vida.',
+      },
+      {
+        nome: 'Compromisso',
+        texto: 'transformar o valor numa ação da escola, como uma campanha ou uma exposição.',
+      },
+    ],
+  },
+  {
+    ano: '3',
+    titulo: 'Perguntas para qualquer livro',
+    pontos: [
+      { texto: 'Quem tem voz na história, e quem não tem?' },
+      { texto: 'Que escolha mudou tudo?' },
+      { texto: 'O que farias de outra forma?' },
+      { texto: 'Onde vês esta situação na vida real?' },
+    ],
+  },
 ];

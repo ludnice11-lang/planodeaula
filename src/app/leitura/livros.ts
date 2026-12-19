@@ -367,4 +367,172 @@ export const grupos: Grupo[] = [
       },
     ],
   },
+  // 3.º ano
+  {
+    ano: '3',
+    tema: 'Racismo, migração e direitos',
+    livros: [
+      {
+        nome: 'O Autocarro de Rosa Parks',
+        autoria: 'Fabrizio Silei e Maurizio Quarello (Dinalivro)',
+        temas: 'racismo, segregação (separação das pessoas pela cor da pele)',
+        valores: 'coragem, justiça',
+        sobre:
+          'Um avô conta ao neto o dia em que Rosa Parks se recusou a ceder o lugar no autocarro.',
+        disciplinas: 'Português, Estudo do Meio, Cidadania, Expressão Dramática',
+        conceito: 'Uma lei pode ser injusta, e é possível lutar pela mudança de forma pacífica.',
+        atividade:
+          'Colocar a história numa linha do tempo e escrever: "Uma vez, fui corajoso/a quando..."',
+        cuidado: 'Explicar que o racismo não acabou nem existe só noutros países.',
+      },
+      {
+        nome: 'Migrantes',
+        autoria: 'Issa Watanabe (Orfeu Negro)',
+        temas: 'migração, perda, esperança',
+        valores: 'solidariedade, dignidade',
+        sobre:
+          'Um grupo de animais atravessa uma floresta escura à procura de um lugar seguro. A história é contada pelas imagens.',
+        disciplinas: 'Português, Estudo do Meio, Educação Artística, Cidadania',
+        conceito: 'Por detrás da palavra "migrante" há uma pessoa com uma história.',
+        atividade: 'Em grupos, escrever a voz de uma personagem.',
+        cuidado: 'Inclui a morte. Ver o livro antes e preparar a conversa.',
+      },
+      {
+        nome: 'Os Direitos das Crianças',
+        autoria: 'Luísa Ducla Soares (Porto Editora, a partir dos 6 anos)',
+        temas: 'direitos, proteção, educação',
+        valores: 'justiça, igualdade',
+        sobre: 'Apresenta os direitos que pertencem a todas as crianças.',
+        disciplinas: 'Português, Estudo do Meio, Cidadania',
+        conceito: 'Os direitos são de todos e não precisam de ser merecidos.',
+        atividade: 'Criar um cartaz para cada direito e apresentá-lo a outra turma.',
+      },
+    ],
+  },
+  {
+    ano: '3',
+    tema: 'Bullying e diferenças humanas',
+    livros: [
+      {
+        nome: 'Somos Todos Milagres',
+        autoria: 'R. J. Palacio (Gailivro)',
+        temas: 'bullying, aparência, diferença no rosto',
+        valores: 'aceitação, empatia',
+        sobre:
+          'Auggie tem um rosto diferente e deseja que os outros mudem a forma como olham para ele.',
+        disciplinas: 'Português, Cidadania, Educação Artística',
+        conceito: 'Quem tem de mudar é o olhar, e não a pessoa.',
+        atividade:
+          'Reescrever frases que magoam e combinar o que faz quem assiste: apoiar, não rir e contar a um adulto.',
+      },
+      {
+        nome: 'O Elefante Diferente',
+        autoria: 'Manuela Castro Neves, com ilustrações de Madalena Matoso (Caminho)',
+        temas: 'diferença, identidade',
+        valores: 'aceitação, humor',
+        sobre:
+          'Um elefante tem uma tromba invulgarmente comprida e rebelde, que um dia desaparece.',
+        disciplinas: 'Português, Matemática (comprimentos), Educação Artística',
+        conceito: 'Aquilo que nos distingue faz parte de quem somos.',
+        atividade: 'Medir trombas de papel e escrever uma nova aventura.',
+      },
+    ],
+  },
+  {
+    ano: '3',
+    tema: 'Igualdade de género',
+    livros: [
+      {
+        nome: 'Histórias de Adormecer para Raparigas Rebeldes',
+        autoria: 'Elena Favilli e Francesca Cavallo (Nuvem de Tinta)',
+        temas: 'mulheres na história, sonhos, profissões',
+        valores: 'igualdade, determinação',
+        sobre: 'Reúne pequenas biografias de mulheres de várias épocas e países.',
+        disciplinas: 'Português (biografia), Estudo do Meio, Inglês, Cidadania',
+        conceito: 'O talento e os sonhos não dependem do género.',
+        atividade:
+          'Escolher uma mulher, criar um cartão biográfico e apresentá-la na primeira pessoa.',
+        cuidado: 'Escolher antes as biografias, pois algumas tocam em temas mais duros.',
+      },
+    ],
+  },
+  {
+    ano: '3',
+    tema: 'Amizade, família e empatia',
+    livros: [
+      {
+        nome: 'A Menina do Mar',
+        autoria: 'Sophia de Mello Breyner Andresen (Porto Editora)',
+        temas: 'amizade, curiosidade, mar',
+        valores: 'respeito por mundos diferentes, lealdade',
+        sobre:
+          'Um rapaz da terra e uma menina que vive no mar tornam-se amigos e partilham o que conhecem.',
+        disciplinas: 'Português, Estudo do Meio, Música, Educação Artística',
+        conceito: 'Podemos ser amigos de quem vive de forma muito diferente.',
+        atividade: 'Escolher 3 objetos para explicar a terra a quem nunca a viu.',
+      },
+      {
+        nome: 'O Beijo da Palavrinha',
+        autoria: 'Mia Couto, com ilustrações de Danuta Wojciechowska (Caminho)',
+        temas: 'doença, morte, pobreza, imaginação',
+        valores: 'amor entre irmãos, ternura',
+        sobre: 'Um menino usa a palavra "mar" para levar o mar à irmã doente, que nunca o viu.',
+        disciplinas: 'Português, Estudo do Meio, Educação Artística, EMRC',
+        conceito: 'As palavras podem dar conforto.',
+        atividade: 'Escolher uma palavra e descobrir o que cada letra faz lembrar.',
+        cuidado:
+          'Trata a morte de uma criança. Evitar ou preparar muito bem se houver um luto recente na turma.',
+      },
+      {
+        nome: 'O Gigante Egoísta',
+        autoria: 'Oscar Wilde (muitas vezes editado com O Príncipe Feliz)',
+        temas: 'egoísmo, partilha, mudança',
+        valores: 'generosidade, arrependimento',
+        sobre: 'Um gigante proíbe as crianças de brincar no seu jardim, e o inverno instala-se.',
+        disciplinas: 'Português, Estudo do Meio, Expressão Dramática, EMRC',
+        conceito: 'É possível reconhecer um erro e mudar.',
+        atividade: 'Criar o "antes e depois" do jardim e do gigante.',
+        cuidado: 'O final tem simbolismo cristão e fala da morte.',
+      },
+    ],
+  },
+  {
+    ano: '3',
+    tema: 'Ambiente e paz',
+    livros: [
+      {
+        nome: 'A Árvore Generosa',
+        autoria: 'Shel Silverstein (Bruaá)',
+        temas: 'natureza, dar e receber',
+        valores: 'gratidão, equilíbrio',
+        sobre: 'Uma árvore dá tudo o que tem a um rapaz, ao longo da vida dele.',
+        disciplinas: 'Português, Estudo do Meio, Cidadania',
+        conceito: 'Gostar de alguém também é respeitar os seus limites.',
+        atividade:
+          'Debater: "O rapaz foi justo com a árvore?" e escrever uma carta de agradecimento.',
+      },
+      {
+        nome: 'A Maior Flor do Mundo',
+        autoria: 'José Saramago, com ilustrações de João Caetano (Caminho)',
+        temas: 'natureza, esforço, crescimento',
+        valores: 'persistência, cuidado',
+        sobre: 'Um menino faz um grande esforço para salvar uma flor murcha.',
+        disciplinas: 'Português, Estudo do Meio, Matemática, Cidadania',
+        conceito: 'Um gesto pequeno pode ter um grande efeito.',
+        atividade:
+          'Plantar, medir o crescimento e fazer um gráfico. Reescrever a história por palavras próprias.',
+      },
+      {
+        nome: 'O Inimigo',
+        autoria: 'Davide Calì e Serge Bloch',
+        temas: 'guerra, medo, propaganda (mensagens feitas para convencer)',
+        valores: 'paz, humanidade',
+        sobre: 'Dois soldados, cada um no seu buraco, imaginam o outro como um monstro.',
+        disciplinas: 'Português, Estudo do Meio, Cidadania',
+        conceito: 'É mais fácil odiar quem não conhecemos.',
+        atividade: 'Comparar "o que me disseram dele" e "o que descobri".',
+        cuidado: 'Atenção a alunos que viveram a guerra ou têm família nessa situação.',
+      },
+    ],
+  },
 ];
