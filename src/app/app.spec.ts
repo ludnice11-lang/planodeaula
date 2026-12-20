@@ -623,9 +623,7 @@ describe('App', () => {
       await fixture.whenStable();
       const links = compiled.querySelectorAll<HTMLAnchorElement>('.tipos a');
       expect(links.length).toBe(5);
-      expect(compiled.querySelector('main')?.textContent).toContain(
-        'Atividades Temáticas ou Livres',
-      );
+      expect(compiled.querySelector('main')?.textContent).toContain('Atividade Temática ou Livre');
 
       links[i].click();
       await fixture.whenStable();

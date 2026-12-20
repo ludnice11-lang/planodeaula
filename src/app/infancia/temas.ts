@@ -1,4 +1,4 @@
-// Botões das Atividades Temáticas ou Livres
+// Botões das Atividade Temática ou Livre
 export const temas = [
   { nome: 'Natal', endereco: 'natal' },
   { nome: 'Carnaval', endereco: 'carnaval' },
