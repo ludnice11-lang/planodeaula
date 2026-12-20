@@ -651,17 +651,19 @@ describe('App', () => {
       expect(main?.querySelectorAll('.dicas li').length).toBe(dicas);
     }
 
-    for (let i = 0; i < 10; i++) {
+    for (let i = 0; i < 12; i++) {
       await TestBed.inject(Router).navigateByUrl('/educacao-de-infancia');
       await fixture.whenStable();
       const temas = main?.querySelectorAll<HTMLAnchorElement>('.turmas a');
-      expect(temas?.length).toBe(10);
+      expect(temas?.length).toBe(12);
       const nome = temas?.[i].textContent;
 
       temas?.[i].click();
       await fixture.whenStable();
       expect(main?.querySelector('h2')?.textContent).toBe('Atividades: ' + nome);
-      expect(main?.querySelectorAll('.atividade').length).toBe(5);
+      expect(main?.querySelectorAll('.atividade').length).toBe(
+        nome?.startsWith('Motricidade') ? 0 : 5,
+      );
       for (const etiqueta of main?.querySelectorAll('.etiqueta') ?? []) {
         expect(etiqueta.textContent).toBe(nome);
       }

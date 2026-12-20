@@ -1,7 +1,9 @@
 <a routerLink="/educacao-de-infancia">Voltar à Educação de Infância</a>
 @if (temaEscolhido(); as tema) {
   <h2>Atividades: {{ tema.nome }}</h2>
-  <p>Antes de começar, lê as dicas de segurança na página da sala.</p>
+  @if (atividadesDoTema().length) {
+    <p>Antes de começar, lê as dicas de segurança na página da sala.</p>
+  }
 
   <div class="colunas">
     <div class="lista">
@@ -10,6 +12,8 @@
         <p>
           <a [routerLink]="['/educacao-de-infancia', atividade.sala]">Ver as dicas desta sala</a>
         </p>
+      } @empty {
+        <p>Em breve, atividades para este tema.</p>
       }
     </div>
   </div>

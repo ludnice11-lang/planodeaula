@@ -9,5 +9,7 @@ export const temas = [
   { nome: 'Dia da Criança', endereco: 'dia-da-crianca' },
   { nome: 'Outono', endereco: 'outono' },
   { nome: 'Verão', endereco: 'verao' },
+  { nome: 'Motricidade Fina', endereco: 'motricidade-fina' },
+  { nome: 'Motricidade Grossa', endereco: 'motricidade-grossa' },
   { nome: 'Livres', endereco: 'livres' },
 ];
