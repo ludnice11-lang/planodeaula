@@ -50,6 +50,12 @@ export const routes: Routes = [
       import('./tema-infancia/tema-infancia').then((ficheiro) => ficheiro.TemaInfancia),
   },
 
+  // Músicas para a Educação de Infância
+  {
+    path: 'playlist',
+    loadComponent: () => import('./playlist/playlist').then((ficheiro) => ficheiro.Playlist),
+  },
+
   // Relatórios: primeiro a lista de salas, depois a sala escolhida
   { path: 'relatorios', component: Relatorios },
   { path: 'relatorios/:sala', component: Relatorio },

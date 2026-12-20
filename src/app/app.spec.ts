@@ -669,4 +669,14 @@ describe('App', () => {
       }
     }
   });
+
+  // O menu abre a página das músicas
+  it('should open the playlist page', async () => {
+    const fixture = TestBed.createComponent(App);
+    await fixture.whenStable();
+    const compiled = fixture.nativeElement as HTMLElement;
+    compiled.querySelector<HTMLAnchorElement>('.menu a[href="/playlist"]')?.click();
+    await fixture.whenStable();
+    expect(compiled.querySelector('main h2')?.textContent).toContain('A Minha Playlist');
+  });
 });
