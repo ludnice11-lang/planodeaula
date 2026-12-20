@@ -1,7 +1,34 @@
 <a routerLink="/educacao-de-infancia">Voltar à Educação de Infância</a>
 @if (salaEscolhida(); as sala) {
   <h2>Educação de Infância: {{ sala.nome }}</h2>
-  <p>Em breve, ideias para esta sala.</p>
 } @else {
   <h2>Sala não encontrada</h2>
+}
+
+@if (guia(); as guia) {
+  <p>{{ guia.introducao }}</p>
+
+  <div class="colunas">
+    <div class="lista">
+      <!-- Atividades da sala -->
+      @for (atividade of atividadesDaSala(); track atividade.nome) {
+        <app-cartao-atividade [atividade]="atividade" />
+      }
+    </div>
+
+    <!-- Objetivo geral e dicas, ao lado -->
+    <aside class="dicas">
+      <h3>Dicas importantes</h3>
+      <p><strong>Objetivo geral:</strong> {{ guia.objetivoGeral }}</p>
+      <ul>
+        @for (dica of guia.dicas; track dica.nome) {
+          <li>
+            <strong>{{ dica.nome }}:</strong> {{ dica.texto }}
+          </li>
+        }
+      </ul>
+    </aside>
+  </div>
+} @else if (salaEscolhida()) {
+  <p>Em breve, ideias para esta sala.</p>
 }

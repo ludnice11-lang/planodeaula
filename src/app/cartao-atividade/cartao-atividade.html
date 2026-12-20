@@ -1,0 +1,22 @@
+<article class="atividade">
+  <p class="etiqueta">{{ tema() }}</p>
+  <h3>{{ atividade().nome }}</h3>
+  <p><strong>Sala:</strong> {{ sala() }}</p>
+  <p><strong>Idade:</strong> {{ atividade().idade }}</p>
+  <p><strong>Material:</strong> {{ atividade().material }}</p>
+
+  <h4>Como fazer</h4>
+  <ol>
+    @for (passo of atividade().passos; track passo) {
+      <li>{{ passo }}</li>
+    }
+  </ol>
+
+  <!-- Só aparece se a atividade tiver cuidados -->
+  @if (atividade().cuidado) {
+    <p class="nota"><strong>Cuidado:</strong> {{ atividade().cuidado }}</p>
+  }
+
+  <p><strong>Objetivo:</strong> {{ atividade().objetivo }}</p>
+  <p><strong>Desenvolve:</strong> {{ atividade().desenvolve }}</p>
+</article>

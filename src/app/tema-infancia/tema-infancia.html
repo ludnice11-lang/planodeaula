@@ -1,0 +1,18 @@
+<a routerLink="/educacao-de-infancia">Voltar à Educação de Infância</a>
+@if (temaEscolhido(); as tema) {
+  <h2>Atividades: {{ tema.nome }}</h2>
+  <p>Antes de começar, lê as dicas de segurança na página da sala.</p>
+
+  <div class="colunas">
+    <div class="lista">
+      @for (atividade of atividadesDoTema(); track atividade.nome) {
+        <app-cartao-atividade [atividade]="atividade" />
+        <p>
+          <a [routerLink]="['/educacao-de-infancia', atividade.sala]">Ver as dicas desta sala</a>
+        </p>
+      }
+    </div>
+  </div>
+} @else {
+  <h2>Tema não encontrado</h2>
+}

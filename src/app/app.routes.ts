@@ -22,6 +22,7 @@ import { Relatorios } from './relatorios/relatorios';
 import { SalaDeAula } from './sala-de-aula/sala-de-aula';
 import { SalaInfancia } from './sala-infancia/sala-infancia';
 import { Tabuleiro } from './tabuleiro/tabuleiro';
+import { TemaInfancia } from './tema-infancia/tema-infancia';
 import { Turma } from './turma/turma';
 
 // Liga cada endereço à sua página
@@ -38,6 +39,7 @@ export const routes: Routes = [
   // Educação de Infância: primeiro a lista de salas, depois a sala escolhida
   { path: 'educacao-de-infancia', component: Infancia },
   { path: 'educacao-de-infancia/:sala', component: SalaInfancia },
+  { path: 'educacao-de-infancia/tema/:tema', component: TemaInfancia },
 
   // Relatórios: primeiro a lista de salas, depois a sala escolhida
   { path: 'relatorios', component: Relatorios },

@@ -632,4 +632,29 @@ describe('App', () => {
       expect(compiled.querySelector('main h2')?.textContent).toBe('Educação de Infância: ' + nome);
     }
   });
+
+  // As atividades da creche aparecem na sala e também em cada tema
+  it('should show the nursery activities by room and by theme', async () => {
+    const fixture = TestBed.createComponent(App);
+    const main = (fixture.nativeElement as HTMLElement).querySelector('main');
+    await TestBed.inject(Router).navigateByUrl('/educacao-de-infancia/creche');
+    await fixture.whenStable();
+    expect(main?.querySelectorAll('.atividade').length).toBe(10);
+    expect(main?.querySelectorAll('.nota').length).toBe(3);
+    expect(main?.querySelectorAll('.dicas li').length).toBe(7);
+
+    for (let i = 0; i < 10; i++) {
+      await TestBed.inject(Router).navigateByUrl('/educacao-de-infancia');
+      await fixture.whenStable();
+      const temas = main?.querySelectorAll<HTMLAnchorElement>('.turmas a');
+      expect(temas?.length).toBe(10);
+      const nome = temas?.[i].textContent;
+
+      temas?.[i].click();
+      await fixture.whenStable();
+      expect(main?.querySelector('h2')?.textContent).toBe('Atividades: ' + nome);
+      expect(main?.querySelectorAll('.atividade').length).toBe(1);
+      expect(main?.querySelector('.etiqueta')?.textContent).toBe(nome);
+    }
+  });
 });
