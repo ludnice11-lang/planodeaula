@@ -1,6 +1,9 @@
 <a routerLink="/educacao-de-infancia">Voltar à Educação de Infância</a>
 @if (temaEscolhido(); as tema) {
   <h2>Atividades: {{ tema.nome }}</h2>
+  @if (guia(); as guia) {
+    <p>{{ guia.introducao }}</p>
+  }
   @if (atividadesDoTema().length) {
     <p>Antes de começar, lê as dicas de segurança na página da sala.</p>
   }
@@ -16,6 +19,21 @@
         <p>Em breve, atividades para este tema.</p>
       }
     </div>
+
+    <!-- Só aparece nos temas com dicas próprias -->
+    @if (guia(); as guia) {
+      <aside class="dicas">
+        <h3>Dicas importantes</h3>
+        <p><strong>Objetivo geral:</strong> {{ guia.objetivoGeral }}</p>
+        <ul>
+          @for (dica of guia.dicas; track dica.nome) {
+            <li>
+              <strong>{{ dica.nome }}:</strong> {{ dica.texto }}
+            </li>
+          }
+        </ul>
+      </aside>
+    }
   </div>
 } @else {
   <h2>Tema não encontrado</h2>

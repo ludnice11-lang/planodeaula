@@ -635,18 +635,18 @@ describe('App', () => {
   it('should show the activities by room and by theme', async () => {
     const fixture = TestBed.createComponent(App);
     const main = (fixture.nativeElement as HTMLElement).querySelector('main');
-    // Sala, cuidados e dicas
-    const salas: [string, number, number][] = [
-      ['creche', 3, 7],
-      ['sala-1-ano', 1, 6],
-      ['sala-2-anos', 2, 6],
-      ['sala-3-anos', 1, 6],
-      ['pre-escolar', 0, 6],
+    // Sala, atividades, cuidados e dicas
+    const salas: [string, number, number, number][] = [
+      ['creche', 12, 4, 7],
+      ['sala-1-ano', 13, 2, 6],
+      ['sala-2-anos', 15, 2, 6],
+      ['sala-3-anos', 15, 1, 6],
+      ['pre-escolar', 15, 1, 6],
     ];
-    for (const [sala, cuidados, dicas] of salas) {
+    for (const [sala, total, cuidados, dicas] of salas) {
       await TestBed.inject(Router).navigateByUrl('/educacao-de-infancia/' + sala);
       await fixture.whenStable();
-      expect(main?.querySelectorAll('.atividade').length).toBe(10);
+      expect(main?.querySelectorAll('.atividade').length).toBe(total);
       expect(main?.querySelectorAll('.nota').length).toBe(cuidados);
       expect(main?.querySelectorAll('.dicas li').length).toBe(dicas);
     }
@@ -662,7 +662,7 @@ describe('App', () => {
       await fixture.whenStable();
       expect(main?.querySelector('h2')?.textContent).toBe('Atividades: ' + nome);
       expect(main?.querySelectorAll('.atividade').length).toBe(
-        nome?.startsWith('Motricidade') ? 0 : 5,
+        nome?.startsWith('Motricidade') ? 10 : 5,
       );
       for (const etiqueta of main?.querySelectorAll('.etiqueta') ?? []) {
         expect(etiqueta.textContent).toBe(nome);
