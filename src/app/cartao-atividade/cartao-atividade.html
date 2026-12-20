@@ -2,7 +2,10 @@
   <p class="etiqueta">{{ tema() }}</p>
   <h3>{{ atividade().nome }}</h3>
   <p><strong>Sala:</strong> {{ sala() }}</p>
-  <p><strong>Idade:</strong> {{ atividade().idade }}</p>
+  <!-- Só aparece se a atividade tiver idade -->
+  @if (atividade().idade) {
+    <p><strong>Idade:</strong> {{ atividade().idade }}</p>
+  }
   <p><strong>Material:</strong> {{ atividade().material }}</p>
 
   <h4>Como fazer</h4>

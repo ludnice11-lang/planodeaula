@@ -1,4 +1,31 @@
-// Introdução, objetivo geral e dicas de cada sala
+// Objetivo e dicas iguais da Sala de 1 ano ao Pré-escolar
+const objetivoGeral =
+  'Proporcionar experiências criativas, sensoriais e afetivas, ligadas aos momentos do ano, respeitando o ritmo e os interesses de cada criança e fortalecendo a relação com a família e a comunidade.';
+
+const dicas = [
+  {
+    nome: 'Segurança',
+    texto:
+      'até aos 3 anos, não usar peças pequenas, balões, missangas ou fios compridos. Nas outras salas, vigiar sempre estes materiais.',
+  },
+  {
+    nome: 'Água',
+    texto: 'nunca deixar as crianças sozinhas e esvaziar os recipientes logo no fim.',
+  },
+  { nome: 'Alergias', texto: 'confirmar antes de usar alimentos, tintas, massas ou plantas.' },
+  {
+    nome: 'Obra da criança',
+    texto: 'não corrigir nem "compor" o trabalho. Cada um deve ficar diferente.',
+  },
+  {
+    nome: 'Todas as famílias',
+    texto:
+      'no Dia do Pai e no Dia da Mãe, permitir que a criança dedique o trabalho a quem cuida dela.',
+  },
+  { nome: 'Fotografias', texto: 'pedir autorização antes de as tirar, expor ou publicar.' },
+];
+
+// Introdução, objetivo geral e dicas de cada sala. A creche tem os seus próprios
 export const guias = [
   {
     sala: 'creche',
@@ -29,5 +56,29 @@ export const guias = [
       },
       { nome: 'Fotografias', texto: 'pedir autorização antes de as tirar ou expor.' },
     ],
+  },
+  {
+    sala: 'sala-1-ano',
+    introducao: 'Atividades para crianças dos 12 aos 24 meses.',
+    objetivoGeral,
+    dicas,
+  },
+  {
+    sala: 'sala-2-anos',
+    introducao: 'Atividades para crianças dos 24 aos 36 meses.',
+    objetivoGeral,
+    dicas,
+  },
+  {
+    sala: 'sala-3-anos',
+    introducao: 'Atividades para crianças de 3 anos.',
+    objetivoGeral,
+    dicas,
+  },
+  {
+    sala: 'pre-escolar',
+    introducao: 'Atividades para crianças dos 4 aos 6 anos.',
+    objetivoGeral,
+    dicas,
   },
 ];

@@ -9,7 +9,6 @@ import { EscolherTurma } from './escolher-turma/escolher-turma';
 import { EstudoDoMeio } from './estudo-do-meio/estudo-do-meio';
 import { Expressoes } from './expressoes/expressoes';
 import { Grupo } from './grupo/grupo';
-import { Infancia } from './infancia/infancia';
 import { Ingles } from './ingles/ingles';
 import { Inicio } from './inicio/inicio';
 import { Jogos } from './jogos/jogos';
@@ -20,9 +19,7 @@ import { Portugues } from './portugues/portugues';
 import { Relatorio } from './relatorio/relatorio';
 import { Relatorios } from './relatorios/relatorios';
 import { SalaDeAula } from './sala-de-aula/sala-de-aula';
-import { SalaInfancia } from './sala-infancia/sala-infancia';
 import { Tabuleiro } from './tabuleiro/tabuleiro';
-import { TemaInfancia } from './tema-infancia/tema-infancia';
 import { Turma } from './turma/turma';
 
 // Liga cada endereço à sua página
@@ -36,10 +33,22 @@ export const routes: Routes = [
     data: { titulo: categoria.nome, categoria: categoria.endereco },
   })),
 
-  // Educação de Infância: primeiro a lista de salas, depois a sala escolhida
-  { path: 'educacao-de-infancia', component: Infancia },
-  { path: 'educacao-de-infancia/:sala', component: SalaInfancia },
-  { path: 'educacao-de-infancia/tema/:tema', component: TemaInfancia },
+  // Educação de Infância: primeiro a lista de salas, depois a sala escolhida.
+  // loadComponent só descarrega a página quando alguém a abre
+  {
+    path: 'educacao-de-infancia',
+    loadComponent: () => import('./infancia/infancia').then((ficheiro) => ficheiro.Infancia),
+  },
+  {
+    path: 'educacao-de-infancia/:sala',
+    loadComponent: () =>
+      import('./sala-infancia/sala-infancia').then((ficheiro) => ficheiro.SalaInfancia),
+  },
+  {
+    path: 'educacao-de-infancia/tema/:tema',
+    loadComponent: () =>
+      import('./tema-infancia/tema-infancia').then((ficheiro) => ficheiro.TemaInfancia),
+  },
 
   // Relatórios: primeiro a lista de salas, depois a sala escolhida
   { path: 'relatorios', component: Relatorios },
